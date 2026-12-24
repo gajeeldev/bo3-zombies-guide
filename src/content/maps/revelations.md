@@ -1,0 +1,200 @@
+---
+title: Revelations
+order: 6
+game: Black Ops 3
+accent: "#c58bff"
+summary: Fragmentos de mapas clásicos flotan alrededor de un Apothicon gigante. Es el cierre de la historia de Primis.
+quest: For the Good of All
+players: 1 a 4
+power: Cuatro Corruption Engines, 500 puntos cada uno
+pack: Dentro del Apothicon
+sources:
+  - { name: "Brand Andrew: Revelations", url: "https://brand-andrew.github.io/BO3/R.html" }
+  - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-3/revelations/" }
+  - { name: "Accelerated Ideas: secretos", url: "https://www.accelerated-ideas.com/news/zombies-revelations-side-easter-eggs.aspx" }
+  - { name: "SegmentNext: escudo", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/revelations/dragon-shield" }
+---
+
+## Preparación
+
+### Corruption Engines
+
+Hay cuatro: inicio, Verrückt, Mob of the Dead y Der Eisendrache. Paga 500 puntos en la mesa del centro y resiste unos 30 segundos. Cada uno da energía y abre el paso a otra zona.
+
+### Pack-a-Punch
+
+1. Sube a la planta alta de Nacht der Untoten y busca el panel de cuatro pantallas verdes.
+2. Espera a que el Apothicon volador quede sobre la trampa eléctrica y actívalo. Cae y abre la boca.
+3. Entra y dispara a los órganos amarillos que sujetan la máquina.
+
+> En el foso de ácido aparece gas cada pocos minutos. No te quedes abajo.
+
+## Misión principal
+
+**Antes de empezar:** Apothicon Servant y Lil' Arnies de la caja misteriosa.
+
+### 1. Las lápidas
+
+Dispara a las cuatro lápidas del cementerio inicial en este orden: **Richtofen, Dempsey, Takeo, Nikolai**. De izquierda a derecha son la 2, la 3, la 1 y la 4. Dos se ven a la derecha de Quick Revive y las otras desde el salto hacia Origins. Se puede hacer desde la ronda 1.
+
+### 2. Primera cinta: el Keeper Protector
+
+1. Monta e invoca al Keeper Protector (ver Artículos).
+2. Llévalo a la plataforma de salto que tenga una pequeña roca puntiaguda detrás. Puede estar en Shangri-La, Mob of the Dead o Verrückt.
+3. Defiéndelo entre dos y tres minutos mientras hace el ritual. Mata a los Panzer en cuanto aparezcan.
+4. Recoge la cinta y ponla en el reproductor junto a Juggernog, en Nacht.
+
+### 3. Segunda cinta: los huesos de Sophia
+
+1. Mejora el Apothicon Servant a **Estulla Astoth** (ver Armas especiales).
+2. En cada lugar, dispara a la roca con otra arma mejorada para soltar el hueso y absórbelo con el Servant.
+3. Vuelve a Nacht y dispara el Servant al montón de huesos junto a Juggernog. Dispara otra vez al cuerpo.
+4. Pon la cinta que suelta en el reproductor de la excavación de Origins.
+
+Los seis huesos:
+
+- **Shangri-La:** en lo alto, frente a Stamin-Up.
+- **Origins:** junto a una huella de robot gigante, fuera del mapa.
+- **Verrückt:** fuera del mapa, junto a la cascada.
+- **Inicio:** entre los restos flotantes de la iglesia.
+- **Nacht:** bajo el techo de piedra lejano, sobre el portal de Der Eisendrache.
+- **Der Eisendrache:** en la tercera pared de la ruta de la perk gratis.
+
+### 4. Tercera cinta: los Lil' Arnies
+
+1. Dentro del Apothicon, lanza un Lil' Arnie en cada uno de los nueve agujeros de las paredes. Túmbate delante para acertar.
+2. Cada tres salen tres Margwas. No salgas hasta matarlos o ese grupo se reinicia.
+3. Recoge la cinta en el puente superior y ponla en el reproductor de Kino, a la derecha del escenario.
+
+> Una guía lista estas cintas en otro orden. La más reciente indica que cada una debe colocarse antes de la siguiente. <mark>Por verificar</mark>
+
+### 5. Despertar a S.O.P.H.I.A.
+
+Sube a la torreta de cada Corruption Engine y apunta el rayo al cristal alargado, más claro que las demás rocas. Si aciertas, la torreta te expulsa. Con las cuatro, S.O.P.H.I.A. vuela a Kino.
+
+### 6. El Kronorium
+
+1. En Kino, usad todos el teletransportador que abre S.O.P.H.I.A. para entrar en la casa de Samantha.
+2. Recoge el Kronorium de la cama y ponlo en el atril del escenario.
+
+### 7. Huevos, gusanos y runas
+
+1. Busca un huevo amarillo de Apothicon. Hay muchos puntos posibles en todas las zonas.
+2. Déjalo en un nido junto al foso del Apothicon y haz unas 15 bajas dentro del foso para que nazca un Gateworm.
+3. Lleva el gusano por las islas. Un pitido se acelera al acercarte a una **runa** enterrada; pulsa donde suene más rápido.
+4. Repite hasta tener las cuatro runas.
+
+### 8. La sala de símbolos
+
+1. En la sala del proyector de Kino, pisa el símbolo morado.
+2. Mira el libro y memoriza el orden de los cuatro símbolos. Cambia en cada partida.
+3. En el lado opuesto, interactúa cuando aparezca cada uno en ese orden. Si fallas, espera a la siguiente ronda.
+4. Supera cuatro fases en cualquier orden. **Fuego:** evita el suelo ardiendo. **Rayos:** no pares de moverte. **Muros:** no te dejes encerrar. **Antigravedad:** quédate en los focos de luz.
+5. Recoge la **Summoning Key**.
+
+### 9. Siete lanzamientos
+
+Lanza la llave a cada objeto y espera a que vuelva:
+
+1. **Kino:** la gran lámpara.
+2. **Der Eisendrache:** el reloj sobre el Corruption Engine.
+3. **Shangri-La:** la Focusing Stone, arriba a la izquierda.
+4. **Origins:** la lápida en lo alto de la excavación.
+5. **Mob of the Dead:** el póster dentro de la celda.
+6. **Nacht:** el barril rojo junto al camión.
+7. **Verrückt:** la fuente a la izquierda del Corruption Engine o la ametralladora MG42; las guías no coinciden. <mark>Por verificar</mark>
+
+### 10. El Shadowman
+
+1. Vuelve al teletransportador de Kino. Coloca la llave en una luz verde y cárgala con bajas.
+2. Lánzala a S.O.P.H.I.A. en el centro para que rompa el escudo del Shadowman. Dispárale.
+3. Repite hasta que quede en la boca del Apothicon.
+4. Interactúa con el libro para terminar.
+
+## Armas especiales
+
+### Apothicon Servant y Estulla Astoth
+
+El Servant sale de la caja misteriosa. Para mejorarlo:
+
+1. Dispara el Servant a cinco piedras azules que flotan fuera del mapa: sobre el templo de Shangri-La, desde la planta alta de Nacht, encima del Corruption Engine de Mob of the Dead, desde la plataforma de salto de Verrückt y desde su Corruption Engine, a la derecha. La guía de Codex cita el inicio en vez de Nacht. <mark>Por verificar</mark>
+2. Mejóralo en Pack-a-Punch.
+
+### Katana de Takeo
+
+1. Ten completadas las misiones de los cinco mapas anteriores y avanza hasta abrir el cuarto de Samantha.
+2. Recoge la luz azul de los faros del camión del inicio.
+3. Entra en el cuarto e interactúa con la caja del signo de interrogación.
+4. Recoge la katana en la pared de lo alto de las escaleras de Shangri-La.
+
+### M1927
+
+Mueve estas frases escritas en las paredes:
+
+| Frase | Destino |
+|---|---|
+| Knowledge itself is for the taking | Kino, pared tras el teletransportador |
+| Ascend from darkness | Nacht, escalera de caracol |
+| Salvation lies above | Nacht, la otra escalera |
+| A soul alone can follow the path | Mob of the Dead, sobre la cafetería |
+| Wish hard and often and your wishing well will run | Verrückt, suelo de la sala de energía |
+
+También se activa la mesa de Nacht para pasar armas a compañeros.
+
+## Artículos
+
+### Keeper Protector
+
+Reúne tres piezas y móntalo en un altar de Verrückt, Shangri-La, Origins o Kino. Invocarlo cuesta 5.000 puntos. Pelea contigo y revive.
+
+- **Cráneo:** Verrückt, en la estantería junto a Speed Cola o en las sillas de ruedas de arriba.
+- **Gema morada:** templo de Shangri-La, pirámide de Der Eisendrache o mesa junto al salto de Kino.
+- **Bandera:** cafetería de Mob of the Dead u Origins, junto al altar o en lo alto de la excavación.
+
+### Dragon Shield
+
+Hay una pieza en Origins (trincheras), otra en Verrückt (cocina, sala de la silla de ruedas o Speed Cola) y otra en Der Eisendrache, en las paredes con antigravedad. Se monta junto a la escalera de caracol de Nacht y ya viene mejorado.
+
+### Perk gratis
+
+En Der Eisendrache, activa la antigravedad y corre por las paredes **hacia arriba** hasta salir de la sala. Sigue saltando entre los muros rotos hasta la botella del final.
+
+### Cascos
+
+Se recogen en el escenario de Kino.
+
+| Casco | Requisito | Ventaja |
+|---|---|---|
+| Margwa | Mata dos Margwas con una bala por ojo | La mitad de su daño y más carrera |
+| Keeper | 25 bajas del Keeper Protector | Un golpe extra |
+| Caballero | Más de 30 bajas con las trampas de Origins y Verrückt, y un Panzer | La mitad del daño de jefes |
+| Furia | Más de 10 Furies de un tiro en la cabeza | Un golpe extra |
+| Lobo | Granada a la tumba de lo alto en Der Eisendrache y bajas con antigravedad | Más carrera |
+| Vikingo | Reloj de Der Eisendrache en orden 9, 3, 5 y cuatro urnas con tiros en la cabeza | Un golpe extra |
+| Dios Apothicon | Con gas dentro del Apothicon: 5 Keepers, 10 Furies, 20 arañas, 50 zombies, 2 Margwas elementales con el escudo y 1 Panzer | Golpe extra, más carrera y 50 % más de daño |
+
+Las cifras vienen de una sola guía. <mark>Por verificar</mark>
+
+### Armas contrarreloj
+
+Se recogen en lo alto de las escaleras de Shangri-La: **Nunchucks** (ronda 5 en 5 minutos), **Skull Splitter** (10 en 12), **Buzz Cut** (15 en 19) y **Nightbreaker** (20 en 32).
+
+## Secretos y canciones
+
+### «The Gift»
+
+Tres osos: taburete del túnel entre Mob of the Dead y Origins, silla de ruedas de la sala de la KN-44 en Verrückt y primera fila de Kino.
+
+### La radio de Nacht
+
+Pulsa rápido cuatro botones de Nacht: esquina junto al portal de Der Eisendrache, pared de la sala de bobinas, arriba de la escalera de la mesa de armas y esquina junto a la L-CAR 9. Aparece una radio; dispárale para cambiar de canción.
+
+### Súper easter egg
+
+Si has completado todas las misiones anteriores y el Gateworm de The Giant, terminar este mapa da la recompensa **A Better Tomorrow**: empiezas con la RK5 y recibes experiencia.
+
+## Curiosidades
+
+- Las zonas son trozos de Nacht der Untoten, Verrückt, Kino, Shangri-La, Origins, Mob of the Dead y Der Eisendrache.
+- El sombrero de Al está sobre el retrete de una celda de Mob of the Dead. Se puede llevar, pero no da ventajas.
+- El orden de las lápidas es el mismo en que se recogen las almas durante la historia.

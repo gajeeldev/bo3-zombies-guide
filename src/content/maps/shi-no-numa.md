@@ -1,0 +1,77 @@
+---
+title: Shi No Numa
+order: 9
+game: Zombies Chronicles
+accent: "#a8b545"
+summary: El pantano japonés que estrenó a los cuatro protagonistas, los Hellhounds y la Wunderwaffe DG-2.
+quest: No tiene; solo secretos
+players: 1 a 4
+power: No hace falta
+pack: No hay máquina
+sources:
+  - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/shi_no_numa/shi_no_numa_guide" }
+  - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/shi-no-numa/" }
+  - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+---
+
+## Preparación
+
+No hay interruptor de energía ni Pack-a-Punch. El edificio central conecta con cuatro cabañas, y cada una se abre por 750 puntos:
+
+- **Fishing Hut:** sureste. Es la más amplia y buena para correr en círculos.
+- **Doctor's Quarters:** suroeste. Tiene la tirolina.
+- **Storage Hut:** noroeste. Es la más pequeña.
+- **Comm Room:** noreste. Tiene el teléfono de la canción.
+
+Las perks se reparten al azar entre las cabañas en cada partida. Ábrelas de una en una hasta dar con Juggernog. Mule Kick está siempre en el edificio central.
+
+## Misión principal
+
+No hay misión principal. El secreto con premio es la búsqueda de muñecas de la Fishing Hut, que da un Max Ammo.
+
+Para rondas altas, corre en círculos en la Fishing Hut y usa el Flogger cada vez que esté listo.
+
+## Armas especiales
+
+### Wunderwaffe DG-2
+
+Sale solo de la caja misteriosa. Su rayo salta de un zombie a otro. Guarda la munición para hileras completas o emergencias.
+
+## Artículos
+
+### Flogger
+
+Es la trampa de troncos giratorios del camino a la Fishing Hut. Cuesta 750 puntos. Quédate en el lado seguro y no cruces hasta que los troncos se paren.
+
+### Tirolina
+
+Une Doctor's Quarters con la planta alta del edificio central por 1.500 puntos. Caben cuatro jugadores. También derriba a quien esté debajo.
+
+### Trampas eléctricas
+
+Cada cabaña tiene la suya por 1.000 puntos. No bloquees la única ruta hasta un compañero caído.
+
+## Secretos y canciones
+
+### «The One»
+
+En la segunda sala de la Comm Room, interactúa tres veces seguidas con el teléfono negro de la mesa iluminada. Espera a que acabe el sonido cada vez.
+
+### «Samantha's Sorrow»
+
+1. Conserva la pistola inicial.
+2. En la Fishing Hut, dispara con ella a las cuatro sartenes de la pared.
+3. Interactúa con la muñeca de Samantha. Una guía la sitúa fuera, en la basura con pescado junto a la entrada; otra, en el suelo de la sala del fondo a la izquierda. <mark>Por verificar</mark>
+4. Dispara a las muñecas que van apareciendo en los postes del puente de madera.
+5. Vuelve a la primera muñeca y recoge el Max Ammo.
+
+### Las radios de Peter
+
+Activa tres radios del edificio central: barril junto a la Arisaka del mapa original, estante de la escalera bloqueada y caja al otro lado de la sala. Forman un mensaje para el agente Peter McCain. Las armas de pared son otras en esta versión. <mark>Por verificar</mark>
+
+## Curiosidades
+
+- El nombre significa «pantano de la muerte» en japonés.
+- Pasada la caseta del camino al Storage Hut hay un meteorito rojo de Elemento 115. Dispárale para oír un comentario de tu personaje.
+- Interactúa con la estantería de Doctor's Quarters, ligada al diario de Richtofen, para oír una risa.
+- Una radio nueva en la zona inicial tiene un mensaje del doctor Monty sobre los perros.

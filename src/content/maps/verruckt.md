@@ -1,0 +1,73 @@
+---
+title: Verrückt
+order: 8
+game: Zombies Chronicles
+accent: "#e0574f"
+summary: Un manicomio que separa al equipo en dos alas hasta que alguien da la energía. Aquí nacieron las perks.
+quest: No tiene; solo secretos
+players: 1 a 4
+power: Interruptor en la sala central
+pack: No hay máquina
+sources:
+  - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/verruckt/verruckt_guide" }
+  - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/verruckt/" }
+  - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+---
+
+## Preparación
+
+### Energía
+
+1. En cooperativo, el equipo puede empezar repartido entre el ala americana y la alemana.
+2. Abre camino por cualquiera de las dos hasta el fondo del edificio.
+3. Acciona el interruptor de la sala de energía. Enciende las perks y las trampas y abre la puerta que separa las alas.
+
+### Perks
+
+Compra Juggernog primero: los zombies corren pronto y pueden golpearte a través de las ventanas. Der Wunderfizz está fuera de la sala de energía. No hay Pack-a-Punch, así que las mejoras dependen de los GobbleGums.
+
+## Misión principal
+
+No hay misión principal. Los dos secretos importantes son las canciones de los retretes; la segunda da un Max Ammo.
+
+Para rondas altas, haz un circuito entre las dos alas y pasa por las trampas eléctricas cada vez que estén listas.
+
+## Armas especiales
+
+No hay ninguna que montar. La **Ray Gun** y las demás armas potentes salen de la caja misteriosa, que tiene uno de sus puntos en la sala de energía.
+
+## Artículos
+
+### Trampas eléctricas
+
+1. Reúne a todo el equipo en el mismo lado: la corriente también os derriba.
+2. Paga 1.000 puntos en el interruptor del pasillo.
+3. Atrae a los zombies hacia el campo eléctrico.
+4. Espera a que el zumbido pare del todo antes de cruzar.
+
+## Secretos y canciones
+
+### «Lullaby for a Dead Man»
+
+En el baño junto a la sala de energía, tira tres veces de la cadena del retrete **izquierdo**. Espera a que acabe cada descarga.
+
+### «Samantha's Sorrow»
+
+1. En los mismos retretes, tira de la cadena para formar 935: **derecho 9 veces, centro 3 e izquierdo 5**. Un grito confirma el código.
+2. Interactúa con la muñeca del suelo, a la izquierda de Der Wunderfizz.
+3. Sigue la música y dispara a cinco muñecas, de una en una. Pueden estar en la fuente, la barandilla de Speed Cola, una olla de la cocina, un cajón de la morgue, la silla del dentista o el techo de la sala de Mule Kick.
+4. Vuelve a la primera muñeca para conseguir el Max Ammo.
+
+Si oyes una risita, se acabó el tiempo: empieza otra vez desde la primera muñeca.
+
+### La fuente que vomita sangre
+
+Dispara un arma explosiva a la estatua de la fuente del patio central.
+
+## Curiosidades
+
+- El nombre significa «loco» en alemán.
+- Es el mapa donde aparecieron por primera vez las perks y la energía.
+- Con la energía dada, una voz recita cerca del interruptor 4, 8, 15, 16, 23 y 42, los números de la serie *Lost*.
+- Una radio nueva junto a Juggernog reproduce un comentario del doctor Monty sobre el manicomio.
+- Agáchate junto a la silla del dentista e interactúa para oír el taladro.

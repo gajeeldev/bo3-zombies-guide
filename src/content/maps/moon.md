@@ -1,0 +1,145 @@
+---
+title: Moon
+order: 13
+game: Zombies Chronicles
+accent: "#b9c6d6"
+summary: Una base en la Luna, un paso por el Área 51 y la misión que destruye la Tierra.
+quest: Cryogenic Slumber Party y Big Bang Theory
+players: 1 a 4 en esta versión
+power: Interruptor frente a la pirámide
+pack: Área 51, disponible desde el inicio
+sources:
+  - { name: "Accelerated Ideas: Moon", url: "https://www.accelerated-ideas.com/news/moon-easter-egg-steps-zombies-chronicles-dlc-5.aspx" }
+  - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/moon/" }
+  - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+---
+
+## Preparación
+
+### Área 51
+
+La partida empieza aquí con zombies casi sin pausa, Pack-a-Punch y una máquina de perk. Mata a cuchillo hasta que suene la alarma y ve al teletransportador. Se puede volver desde la Luna cuando quieras.
+
+### Oxígeno
+
+En la Luna, ponte el **P.E.S.** nada más llegar: sin él te asfixias en las zonas sin aire. Ocupa el mismo espacio que el Hacker, así que solo puedes llevar uno.
+
+### Energía
+
+Sal de Receiving Bay por el túnel 6 o el túnel 11 y sigue hasta la sala de la pirámide. El interruptor está en el generador que hay delante de ella.
+
+## Misión principal
+
+**Antes de empezar:** Wave Gun, Gersch Device, Quantum Entanglement Device (QED) y Hacker. La segunda parte necesita que alguien juegue como **Richtofen**, que en esta versión ya empieza con los objetos de la historia.
+
+> Las fuentes dicen que en Chronicles se puede hacer entera en solitario, aunque una de ellas conserva una frase del juego original que pide equipo desde la segunda parte. <mark>Por verificar</mark>
+
+### 1. Simon Says
+
+En los cuatro terminales fuera de Receiving Bay, interactúa con uno para empezar. Repite la secuencia de colores. De izquierda a derecha: **rojo, verde, azul y amarillo**. Son cinco rondas y un fallo reinicia el juego.
+
+### 2. Hackear el laboratorio
+
+1. Recoge el Hacker en el laboratorio; busca los papeles amarillos.
+2. En la planta media, hackea uno de los cuatro botones de la pared por 500 puntos. Empieza una cuenta de unos 60 segundos.
+3. Hackea los cuatro terminales de luz verde repartidos por las tres plantas.
+4. Vuelve y pulsa los cuatro botones.
+
+### 3. La excavadora Pi
+
+1. Espera a que se anuncie la excavadora **Pi** y deja que rompa el **túnel 6**.
+2. Después, usa el Hacker en su terminal de Receiving Bay para retirarla.
+
+### 4. La esfera
+
+1. En el túnel 6, golpea la esfera oscura y síguela. Golpéala cada vez que se pare y abre las puertas que la bloqueen.
+2. Cuando se atasque en la antena exterior, dispárale con la **Wave Gun** en su forma unida.
+3. Si vuelve a quedar en un techo, empújala con cualquier arma hasta que llegue a la base de la pirámide.
+
+### 5. Abrir la pirámide
+
+1. Mata 25 zombies junto al recipiente que sale de la base.
+2. Acciona el interruptor. Samantha aparece y todos reciben una Death Machine de 90 segundos. Aquí termina **Cryogenic Slumber Party**.
+
+### 6. Las placas
+
+1. En el Área 51, mira fuera del mapa por el lado del teletransportador. Tira con granadas las dos placas hexagonales de la estantería.
+2. Lanza una Gersch Device para llevarlas al teletransportador y viaja con ellas.
+3. En Receiving Bay, lanza una QED a las placas, junto a Quick Revive, para moverlas a la máquina del rincón opuesto.
+
+### 7. Cargar la vara
+
+1. Busca el cable en el laboratorio o sus alrededores: suelo, mesas y esquinas.
+2. Colócalo entre el ordenador y la máquina de las placas.
+3. Richtofen pone la vara dorada y pulsa el ordenador varias veces hasta que la pantalla quede en verde. Después la recoge.
+
+### 8. El cambio de almas
+
+1. Interactúa con la pirámide y llena los cuatro recipientes de las esquinas con 25 bajas cada uno.
+2. Richtofen inserta la vara. Intercambia su cuerpo con Samantha y recibe todas las perks.
+
+### 9. Destruir la Tierra
+
+1. Lanza una QED a la esfera de la base de la pirámide para devolverla a los terminales.
+2. Supera otra vez Simon Says. Suelen ser tres juegos más largos, uno por cohete.
+3. Con los tres cohetes listos, lanza una Gersch Device a la esfera, junto a los terminales.
+4. Los cohetes destruyen la Tierra y todos reciben todas las perks. Termina **Big Bang Theory**.
+
+## Armas especiales
+
+### Wave Gun
+
+Sale de la caja misteriosa. Funciona como dos **Zap Guns** o unida en un rifle que infla a los zombies hasta reventarlos. Es obligatoria para la misión.
+
+### Ray Gun
+
+También sale de la caja misteriosa.
+
+## Artículos
+
+### Hacker
+
+Abre puertas más baratas, vuelve a tirar de la caja, convierte potenciadores en Max Ammo y detiene excavadoras por 1.000 puntos de premio. Mientras lo llevas no tienes oxígeno.
+
+### Quantum Entanglement Device
+
+Es una granada de efecto aleatorio, de la caja misteriosa. En la misión mueve objetos.
+
+### Gersch Device
+
+Agujero negro de la caja misteriosa. No se puede llevar a la vez que la QED.
+
+### Excavadoras
+
+Pi rompe el túnel 6, Omicron el túnel 11 y Epsilon el Biodome. Las zonas rotas se quedan sin aire. Hackea su terminal de Receiving Bay a tiempo.
+
+## Secretos y canciones
+
+### «Coming Home»
+
+Tres osos con casco: cajas bajo Receiving Bay, esclusa junto a la sala de energía y pared rota cerca de Stamin-Up. Una lista sitúa el último en el Biodome. <mark>Por verificar</mark>
+
+### Música en los ordenadores
+
+Interactúa con el ordenador del laboratorio junto a la puerta del Biodome, la consola del túnel 11 y el ordenador de la planta baja del laboratorio. Suenan versiones de «Damned», «Coming Home» y «Pareidolia».
+
+### Nana de Samantha
+
+1. Da la energía y date la vuelta hacia los altavoces del escritorio.
+2. Numéralos del 1 al 4 e interactúa en este orden: **3 1 1 4 4 1 4 2 4 2 4 1 1 2 3**.
+3. Interactúa con la muñeca de los escombros de la misma sala.
+4. Dispara a las siete muñecas que rodean la pirámide.
+5. Vuelve a la primera muñeca.
+
+### El perro espacial
+
+1. Con la Wave Gun, mata a un perro en el Área 51.
+2. Dispara al juguete junto a los cuencos rojo y azul del laboratorio, a los osos de las cuatro cajas misteriosas y al hueso que hay fuera, a la derecha del teletransportador.
+3. Hackea los cuencos y llénalos con bajas cercanas hasta oír un ladrido.
+4. Busca al perro con casco saltando fuera del mapa, cerca del teletransportador.
+
+## Curiosidades
+
+- El perro espacial nació como un rumor de 2011 y Treyarch lo hizo realidad en esta versión.
+- En el juego original, la segunda parte exigía haber completado Call of the Dead y Shangri-La. Aquí ya no.
+- Tras lanzar los cohetes, la Tierra se ve en llamas el resto de la partida.

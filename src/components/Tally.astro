@@ -1,0 +1,17 @@
+---
+// Los números de los mapas imitan el contador de rondas: palotes en grupos de cinco.
+const { n } = Astro.props as { n: number };
+const groups = Array.from({ length: Math.ceil(n / 5) }, (_, g) => Math.min(5, n - g * 5));
+const width = groups.length * 34;
+---
+
+<svg viewBox={`0 0 ${width} 32`} class="h-8 w-auto" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" aria-hidden="true">
+  {groups.map((count, g) => (
+    <g transform={`translate(${g * 34} 0)`}>
+      {Array.from({ length: Math.min(count, 4) }, (_, i) => (
+        <path d={`M${5 + i * 6} ${3 + (i % 2)} L${4 + i * 6.3} ${28 - (i % 2)}`} />
+      ))}
+      {count === 5 && <path d="M1 24 L28 8" />}
+    </g>
+  ))}
+</svg>

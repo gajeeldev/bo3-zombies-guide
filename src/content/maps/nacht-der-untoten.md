@@ -1,0 +1,78 @@
+---
+title: Nacht der Untoten
+order: 7
+game: Zombies Chronicles
+accent: "#c9b79a"
+summary: El búnker donde empezó todo. Es un mapa de pura supervivencia con un par de canciones y secretos exclusivos de esta versión.
+quest: No tiene; solo secretos
+players: 1 a 4
+power: No hace falta
+pack: No hay máquina
+sources:
+  - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/nacht_der_untoten/nacht_der_untoten_guide" }
+  - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/nacht-der-untoten/" }
+  - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+---
+
+## Preparación
+
+No hay interruptor de energía ni Pack-a-Punch. Las perks funcionan desde el principio.
+
+- **Mule Kick** está en la sala inicial.
+- **Der Wunderfizz** está arriba, en la sala del armario de francotirador. Reparte las demás perks.
+- Hay máquinas de GobbleGum al inicio y en la planta alta. Los chicles que dan armas mejoradas son la única forma de tenerlas aquí.
+
+La sala de la caja misteriosa se abre por 1.000 puntos. Desde ahí o desde el inicio se sube a la planta alta.
+
+## Misión principal
+
+Este mapa no tiene misión principal ni escena final. El secreto más completo es la búsqueda de muñecas, explicada en «Secretos y canciones», que da un Max Ammo gratis.
+
+Para aguantar muchas rondas:
+
+1. Quédate en la sala inicial mientras basten el cuchillo y la pistola.
+2. Abre la sala de la caja misteriosa y consigue un arma fuerte.
+3. Compra perks en Der Wunderfizz.
+4. No abras más puertas de las necesarias: cada una añade entradas de zombies.
+
+## Armas especiales
+
+### Caja misteriosa
+
+Está en la sala «Help», al otro lado de la puerta de 1.000 puntos. De ella salen la **Ray Gun** y las demás armas potentes.
+
+### Armario de francotirador
+
+En la planta alta, detrás del pilar central, hay un armario alto que parece decorado. Interactúa para comprar el rifle que guarda. Lleva en la mano un arma que no te importe perder.
+
+## Artículos
+
+No hay objetos que montar: ni escudo ni piezas. Los únicos recursos son la caja, las armas de pared, los GobbleGums y los barriles explosivos de fuera.
+
+## Secretos y canciones
+
+### «Samantha's Lullaby»
+
+1. Pulsa cuatro botones:
+   - Bajo la estantería al pie de las escaleras de la caja misteriosa; túmbate para verlo.
+   - En el techo sobre la escalera de caracol del inicio; salta para tocarlo.
+   - En lo alto de la pared a la izquierda de Mule Kick.
+   - Arriba, en la pared frente a la Argus.
+2. Tras el trueno, interactúa con la muñeca del suelo frente a la RK5.
+3. Sigue la música de cajita y dispara a la muñeca que gira. Suelen estar fuera del mapa: tejado roto, postes, camión, tanque o generador.
+4. Repite con cinco o seis muñecas.
+5. Vuelve a la primera y recoge el Max Ammo.
+
+### «Undone»
+
+Dispara a **todos** los barriles rojos que rodean el búnker. Basta con dañarlos. Las guías cuentan 28 o 30. <mark>Por verificar</mark>
+
+### La radio
+
+Dispara o acuchilla la radio de la mesa junto a la caja misteriosa. Cada golpe cambia de canción.
+
+## Curiosidades
+
+- El mapa original salió con World at War en 2008 y fue el primero del modo Zombies.
+- En la puerta de la sala «Help» la palabra se lee como «Hell», porque la P quedó sin terminar.
+- En Black Ops bastaban tres barriles para «Undone»; en esta versión hacen falta todos.

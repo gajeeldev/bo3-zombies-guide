@@ -1,0 +1,208 @@
+---
+title: Origins
+order: 14
+game: Zombies Chronicles
+accent: "#e5903a"
+summary: Trincheras de la Primera Guerra Mundial, tres robots gigantes y cuatro bastones elementales.
+quest: Little Lost Girl
+players: 1 a 4; muy difícil en solitario
+power: Seis generadores
+pack: Los seis generadores activos
+sources:
+  - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-2/origins/" }
+  - { name: "Accelerated Ideas: misión principal", url: "https://www.accelerated-ideas.com/news/all-easter-egg-steps--black-ops-2-origins-zombies.aspx" }
+  - { name: "Accelerated Ideas: bastón de fuego", url: "https://www.accelerated-ideas.com/news/origins-fire-staff-upgrade-steps-zombies-chronicles.aspx" }
+  - { name: "Accelerated Ideas: bastón de hielo", url: "https://www.accelerated-ideas.com/news/origins-ice-staff-upgrade-steps-zombies-chronicles-dlc.aspx" }
+  - { name: "Accelerated Ideas: bastón de rayo", url: "https://www.accelerated-ideas.com/news/origins-lightning-staff-upgrade-steps-zombies-chronicles.aspx" }
+  - { name: "Accelerated Ideas: bastón de viento", url: "https://www.accelerated-ideas.com/news/origins-wind-staff-upgrade-steps-zombies-chronicles.aspx" }
+  - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-2/maps/origins/easter-egg" }
+---
+
+## Preparación
+
+### Generadores y Pack-a-Punch
+
+1. Paga en un generador, quédate dentro del círculo y mata a los templarios hasta que se llene. Cada uno da energía a su zona.
+2. Activa los **seis**. Pack-a-Punch, en lo alto de la excavación, empieza a funcionar.
+3. Defiéndelos: a veces los templarios vuelven para apagarlos.
+
+### La cámara de los bastones
+
+1. Recoge el **gramófono** en la excavación, un nivel por debajo de la entrada.
+2. Busca el **disco negro**: caja en la rampa del lado del generador 2, caja junto a la salida a la iglesia o carretilla junto a Pack-a-Punch.
+3. Coloca ambos en la mesa de la excavación para abrir la cámara inferior. Recoge el gramófono para llevarlo a los túneles.
+
+### Robots gigantes
+
+Tres robots cruzan el mapa: **Thor** (generadores 2 y 3), **Odin** (centro) y **Freya** (iglesia). Sus pisadas te derriban. Si un pie tiene luces en la planta, dispárale con un arma de balas y ponte debajo para entrar en la cabeza.
+
+### Pala
+
+Recoge una y cava en los montones de tierra. Da armas, potenciadores y piezas.
+
+## Misión principal
+
+**Antes de empezar:** los cuatro bastones mejorados, G-Strike, Maxis Drone y One Inch Punch para cada jugador.
+
+### 1. Ascend from Darkness
+
+Coloca los bastones mejorados: **hielo** en la cabeza de Freya, **viento** en la de Odin, **rayo** en la de Thor y **fuego** en el nuevo pedestal de la cámara inferior. Luego vuelven a sus pedestales; recógelos.
+
+### 2. Rain Fire
+
+1. Espera a que los tres robots caminen a la vez y entra en Odin.
+2. Pulsa el botón rojo de la cabeza.
+3. Enseguida, otro jugador lanza un G-Strike sobre el sello de hormigón agrietado junto al generador 5. En solitario hay que hacerlo todo en segundos.
+
+### 3. Unleash the Horde
+
+Suelta el Maxis Drone junto al agujero. Mata a todos los Panzersoldat que salgan, unos dos por jugador.
+
+### 4. Skewer the Winged Beast
+
+1. Con **Zombie Blood** activo, busca el avión rojo brillante que rodea la excavación y derríbalo a balazos.
+2. Con Zombie Blood otra vez, persigue al zombie claro que corre alrededor de la excavación y mátalo.
+3. Recoge el Maxis Drone que suelta.
+
+### 5. Wield a Fist of Iron
+
+En la cámara inferior, mata a puñetazos a unos 20 templarios de brazos brillantes y recoge la mejora. Cada jugador debe hacer su cuenta.
+
+### 6. Raise Hell y Freedom
+
+1. En Crazy Place, coloca los cuatro bastones en sus pedestales.
+2. Mata unos 100 zombies cerca del centro. Las almas abren un portal en el techo.
+3. Suelta el Maxis Drone hacia la luz e interactúa en el centro para ver el final. Esto **termina la partida**; si quieres seguir jugando, espera.
+
+## Armas especiales
+
+### Montar los bastones
+
+Cada bastón necesita su disco, tres piezas y un cristal. Para el cristal, lleva el gramófono al túnel indicado, abre el portal y recógelo en el pedestal de su color en Crazy Place. Se monta en la cámara inferior de la excavación. Cada jugador lleva un solo bastón.
+
+| Bastón | Portal | Disco |
+|---|---|---|
+| Fuego (rojo) | Túnel del lado de Speed Cola, cerca del inicio | Iglesia: tras el tanque, banco de arriba o junto al generador 6 |
+| Hielo (azul) | Túnel del generador 6 | Edificio del generador 2 |
+| Rayo (morado) | Túnel del generador 5 | Zona del generador 4: carro, mesa junto al Wunderfizz o fondo del túnel |
+| Viento (amarillo) | Túnel del generador 4 | Zona del generador 5: muro junto a Stamin-Up, caja a su izquierda o banco del túnel |
+
+#### Piezas de fuego
+
+- La suelta el primer Panzersoldat, desde la ronda 8 aproximadamente.
+- Cofre de recompensa del generador 6.
+- Avión en llamas sobre la excavación: derríbalo y busca la pieza en el suelo.
+
+#### Piezas de hielo
+
+Cava mientras **nieva**. Hay una pieza por zona: generadores 2 y 3, generadores 4 y 5, e iglesia.
+
+#### Piezas de rayo
+
+Se cogen saltando desde el tanque:
+
+- Tras pasar el generador 4, a mitad del camino de barro, salta a la plataforma de la derecha.
+- Saliendo de la estación del tanque, salta a la izquierda al llegar a la excavación.
+- Antes de llegar a la iglesia, salta a la derecha, a la pasarela nevada.
+
+#### Piezas de viento
+
+Hay una en la cabeza de cada robot. Entra por el pie iluminado.
+
+### Mejorar los bastones
+
+Los cuatro tienen el mismo final: en la cámara inferior, gira los anillos con las palancas hasta que todas las gemas sean de su color y dispara al orbe. Luego deja el bastón en su pedestal de Crazy Place y mata entre 20 y 30 zombies cerca.
+
+#### Fuego: Kagutsuchi's Blood
+
+1. En Crazy Place, mata zombies con este bastón sobre las rejillas de los cuatro calderos hasta encenderlos.
+2. En la planta alta de la iglesia hay siete símbolos y cuatro iluminados. De derecha a izquierda valen **11, 5, 9, 7, 6, 3 y 4**. <mark>Por verificar</mark>
+3. Abajo, dispara a las antorchas con esos números. La que está sobre la mancha de sangre es siempre el 4.
+
+#### Hielo: Ull's Arrow
+
+1. En Crazy Place, dispara a la losa del techo que tenga el mismo valor que el símbolo azul de la pared. Repite hasta girar las seis. Un error las reinicia; salen al azar.
+2. Congela con el bastón y rompe con otra arma tres lápidas mojadas: cerca del generador 4, en el camino entre la excavación y ese generador, y detrás del generador 2.
+
+#### Rayo: Kimat's Bite
+
+1. En Crazy Place, usa solo los triángulos de la fila de **abajo**, numerados del 1 al 7. Dispara **1-3-6**, después **3-5-7** y después **2-4-6**.
+2. Gira siete paneles eléctricos hasta que dejen de soltar chispas:
+
+| Panel | Posición |
+|---|---|
+| Generador 5, frente a Stamin-Up | Abajo |
+| Iglesia, tras el tanque | Derecha |
+| Iglesia, planta alta | Arriba |
+| Entrada del túnel de viento | Arriba |
+| Escaleras del inicio | Izquierda |
+| Puerta trasera de la estación del tanque | Abajo |
+| Entre la excavación y la iglesia | Arriba |
+
+#### Viento: Boreas' Fury
+
+1. En Crazy Place, dispara a los cuatro anillos sobre el portal hasta que los símbolos queden alineados. La solución es siempre la misma; una guía la describe como la palabra FILL. <mark>Por verificar</mark>
+2. Dispara a tres bolas de piedra humeantes para que el humo apunte a la excavación: tierra de nadie detrás de la iglesia, generador 4 y generador 5.
+
+## Artículos
+
+### One Inch Punch
+
+Llena los cofres de almas de las huellas de los robots con unas 30 bajas cercanas cada uno. Si un robot pisa uno sin terminar, se vacía. Recoge el premio en un cofre de los Rituals of the Ancients. Es individual.
+
+### G-Strike
+
+1. Recoge una tablilla de piedra en la mesa de la Tank Station.
+2. Ponla en la pila de agua de la iglesia y haz unas 20 bajas cuerpo a cuerpo.
+3. Llévala de vuelta **sin pisar barro**. Viajar en el tanque ayuda.
+4. Colócala en la mesa y haz otras 20 bajas cuerpo a cuerpo.
+
+### Maxis Drone
+
+Lleva el cerebro, que está en la mesa del nivel bajo del inicio, junto con el armazón y el rotor, a una mesa de trabajo. Las posiciones de esas dos piezas y las del escudo zombie están <mark>Por verificar</mark>
+
+### Rituals of the Ancients
+
+Son los cofres de desafíos de cada personaje. Dan un arma mejorada, Double Tap, el One Inch Punch y otros premios.
+
+### Zombie Blood
+
+Te hace invisible para los zombies y revela objetos ocultos. Además de caer al azar, puedes conseguirlo una vez por ronda, si no llueve, apagando con el bastón de hielo los tres carros en llamas de la excavación.
+
+### Pala dorada y casco dorado
+
+1. Cava unos 30 montones para mejorar la pala.
+2. Con Zombie Blood activo, cava en los puntos brillantes: dan botellas vacías que amplían el límite de perks.
+3. Sigue cavando hasta conseguir el **casco dorado**, que evita que las pisadas de los robots te derriben.
+
+### Der Wunderfizz
+
+Da una perk al azar por 1.500 puntos y cambia de sitio. Un rayo marca dónde está.
+
+## Secretos y canciones
+
+### «Archangel»
+
+Tres rocas verdes de 115: junto a las literas del inicio, bajo una cama de la segunda planta del taller y en el andamio a la izquierda de la entrada a la excavación.
+
+### «Shepherd of Fire»
+
+Tres radios rojas: pasarela inferior de la excavación o encima de las piezas del dron, según la guía <mark>Por verificar</mark>; zona de fuego de Crazy Place; e interior de la cabeza de Freya.
+
+### «Aether»
+
+Interactúa tumbado con los dos paneles del suelo marcados con un 1 en el generador 1 y con el marcado con un 5 en el generador 5. Forman 115.
+
+### «Remember Forever»
+
+1. Monta los cuatro bastones y consigue Zombie Blood.
+2. En la cámara inferior, busca los orbes bajo los anillos. Dispara al panel que hay detrás de cada uno con el bastón de su color.
+3. En Crazy Place, dispara a la muñeca del suelo junto al círculo central.
+4. Dispara con balas a las seis que aparecen alrededor. Recibes un Max Ammo.
+
+## Curiosidades
+
+- **Susto en la iglesia:** desde lo alto de la excavación, apunta con un francotirador al fuego de la torre y espera.
+- Una radio del inicio reproduce un mensaje del doctor Monty sobre el orden de los sucesos de la historia.
+- El 935 y el 115, el grupo de científicos y el elemento de los zombies, aparecen en códigos de casi todos los mapas.
+- Aquí se presenta la versión joven del grupo, conocida como **Primis**.

@@ -1,0 +1,52 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Tally from '../components/Tally.astro';
+
+const maps = (await getCollection('maps')).sort((a, b) => a.data.order - b.data.order);
+const groups = [
+  { id: 'bo3', name: 'Black Ops 3', note: 'La historia de Primis y el ciclo de Shadows of Evil a Revelations.' },
+  { id: 'chronicles', name: 'Zombies Chronicles', note: 'Ocho mapas clásicos remasterizados, con secretos que no estaban en los originales.' },
+];
+const base = `${import.meta.env.BASE_URL}/`.replace('//', '/');
+---
+
+<Base
+  title="Guía Zombies BO3: easter eggs, armas y secretos"
+  description="Los 14 mapas de Black Ops 3 y Zombies Chronicles paso a paso: easter eggs, armas especiales, artículos y curiosidades."
+>
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="py-14 sm:py-20">
+      <h1 class="font-display max-w-4xl text-5xl leading-[0.95] font-bold text-balance sm:text-7xl">
+        Easter eggs de Black Ops 3 y Zombies Chronicles, paso a paso
+      </h1>
+      <p class="text-ash mt-6 max-w-2xl text-lg">
+        Elige un mapa para ver cómo dar la energía, abrir Pack-a-Punch, completar la misión principal y montar cada arma.
+      </p>
+    </div>
+
+    {groups.map((group) => (
+      <section id={group.id} class="scroll-mt-4 pb-14">
+        <h2 class="font-display text-4xl font-bold">{group.name}</h2>
+        <p class="text-ash mt-2">{group.note}</p>
+        <ol class="border-line mt-6 border-t">
+          {maps.filter((map) => map.data.game === group.name).map((map) => (
+            <li class="border-line border-b" style={`--accent:${map.data.accent}`}>
+              <a href={`${base}mapas/${map.id}/`} class="group hover:bg-slab grid gap-x-6 gap-y-2 py-6 sm:grid-cols-[8rem_1fr] sm:px-3 md:grid-cols-[8rem_1fr_15rem]">
+                <span class="text-(--accent)"><Tally n={map.data.order} /></span>
+                <span>
+                  <span class="font-display block text-4xl leading-none font-bold group-hover:text-(--accent)">{map.data.title}</span>
+                  <span class="text-ash mt-2 block max-w-xl">{map.data.summary}</span>
+                </span>
+                <span class="text-sm sm:col-start-2 md:col-start-3">
+                  <span class="block font-semibold">{map.data.quest}</span>
+                  <span class="text-ash block">{map.data.players}</span>
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+  </div>
+</Base>

@@ -1,0 +1,81 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Tally from '../../components/Tally.astro';
+
+export async function getStaticPaths() {
+  const maps = (await getCollection('maps')).sort((a, b) => a.data.order - b.data.order);
+  return maps.map((map, i) => ({ params: { id: map.id }, props: { map, prev: maps[i - 1], next: maps[i + 1] } }));
+}
+
+const { map, prev, next } = Astro.props;
+const { data } = map;
+const { Content, headings } = await render(map);
+const base = `${import.meta.env.BASE_URL}/`.replace('//', '/');
+const toc = [
+  ...headings.filter((h) => h.depth <= 3),
+  ...(data.videos.length ? [{ depth: 2, slug: 'videos', text: 'Videos' }] : []),
+  { depth: 2, slug: 'fuentes', text: 'Fuentes' },
+];
+const facts = [
+  ['Misión principal', data.quest],
+  ['Jugadores', data.players],
+  ['Energía', data.power],
+  ['Pack-a-Punch', data.pack],
+];
+---
+
+<Base title={`${data.title}: guía de easter eggs y armas`} description={data.summary}>
+  <article class="mx-auto max-w-6xl px-4 sm:px-6" style={`--accent:${data.accent}`}>
+    <header class="py-12 sm:py-16">
+      <div class="text-(--accent)"><Tally n={data.order} /></div>
+      <h1 class="font-display mt-5 text-6xl leading-[0.9] font-bold text-balance sm:text-8xl">{data.title}</h1>
+      <p class="text-ash mt-3">{data.game}</p>
+      <p class="mt-5 max-w-2xl text-lg">{data.summary}</p>
+      <dl class="border-line mt-10 grid gap-x-8 gap-y-6 border-t pt-6 sm:grid-cols-2 lg:grid-cols-4">
+        {facts.map(([term, value]) => (
+          <div>
+            <dt class="text-ash text-sm">{term}</dt>
+            <dd class="mt-1 font-medium">{value}</dd>
+          </div>
+        ))}
+      </dl>
+    </header>
+
+    <div class="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)] lg:gap-14">
+      <nav aria-label="Contenido de la guía" class="mb-12 lg:mb-0">
+        <details open id="indice" class="[scrollbar-width:thin] bg-slab rounded p-4 lg:sticky lg:top-4 lg:max-h-[calc(100dvh-2rem)] lg:overflow-y-auto lg:bg-transparent lg:p-0">
+          <summary class="cursor-pointer font-semibold">En esta guía</summary>
+          <ul class="mt-3 text-sm">
+            {toc.map((h) => (
+              <li class={h.depth === 3 ? 'pl-4' : 'mt-2 font-semibold'}>
+                <a class:list={['block py-1 hover:text-(--accent)', h.depth === 3 && 'text-ash']} href={`#${h.slug}`}>{h.text}</a>
+              </li>
+            ))}
+          </ul>
+        </details>
+        <script is:inline>if (matchMedia("(width < 64rem)").matches) document.getElementById("indice").open = false;</script>
+      </nav>
+
+      <div class="guide max-w-3xl">
+        <Content />
+        {data.videos.length > 0 && <h2 id="videos">Videos</h2>}
+        {data.videos.map((video) => (
+          <iframe class="aspect-video w-full rounded" src={`https://www.youtube-nocookie.com/embed/${video.id}`} title={video.title} loading="lazy" allowfullscreen />
+        ))}
+        <h2 id="fuentes">Fuentes</h2>
+        <p>
+          La guía está redactada a partir de estas páginas. La marca <mark>Por verificar</mark> señala lo que solo dice una fuente o en lo que no coinciden.
+        </p>
+        <ul>
+          {data.sources.map((source) => <li><a href={source.url} rel="noopener">{source.name}</a></li>)}
+        </ul>
+      </div>
+    </div>
+
+    <nav aria-label="Otros mapas" class="border-line mt-20 flex flex-wrap justify-between gap-6 border-t pt-6">
+      {prev && <a class="group" href={`${base}mapas/${prev.id}/`}><span class="text-ash block text-sm">Mapa anterior</span><span class="font-display text-2xl font-semibold group-hover:text-(--accent)">{prev.data.title}</span></a>}
+      {next && <a class="group ml-auto text-right" href={`${base}mapas/${next.id}/`}><span class="text-ash block text-sm">Mapa siguiente</span><span class="font-display text-2xl font-semibold group-hover:text-(--accent)">{next.data.title}</span></a>}
+    </nav>
+  </article>
+</Base>

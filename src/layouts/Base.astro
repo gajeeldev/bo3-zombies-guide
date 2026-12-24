@@ -1,0 +1,47 @@
+---
+import '../styles/global.css';
+import { Font } from 'astro:assets';
+
+interface Props {
+  title: string;
+  description: string;
+}
+const { title, description } = Astro.props;
+const home = `${import.meta.env.BASE_URL}/`.replace('//', '/');
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="theme-color" content="#12130f" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href={`${home}favicon.svg`} />
+    <Font cssVariable="--font-saira" preload />
+    <Font cssVariable="--font-public" preload />
+  </head>
+  <body class="bg-ink text-bone font-body min-h-dvh antialiased">
+    <a href="#contenido" class="bg-bone text-ink sr-only z-10 px-4 py-2 focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Ir al contenido</a>
+    <header class="border-line border-b">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+        <a href={home} class="font-display py-4 text-2xl leading-none font-bold">Guía Zombies BO3</a>
+        <nav aria-label="Principal" class="text-ash flex gap-5 text-sm">
+          <a class="hover:text-bone py-4" href={`${home}#bo3`}>Black Ops 3</a>
+          <a class="hover:text-bone py-4" href={`${home}#chronicles`}>Chronicles</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido"><slot /></main>
+    <footer class="border-line text-ash mt-20 border-t">
+      <p class="mx-auto max-w-6xl px-4 py-8 text-sm sm:px-6">
+        Guía hecha por fans, sin relación con Activision ni Treyarch. Call of Duty y sus mapas pertenecen a sus dueños.
+      </p>
+    </footer>
+  </body>
+</html>

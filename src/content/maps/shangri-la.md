@@ -1,0 +1,124 @@
+---
+title: Shangri-La
+order: 12
+game: Zombies Chronicles
+accent: "#3fd0b6"
+summary: Un templo perdido en la selva que se resuelve viajando en el tiempo durante un eclipse.
+quest: Time Travel Will Tell
+players: 4 para la misión
+power: Dos interruptores en la mina
+pack: Placas de presión y escalera de 60 segundos
+sources:
+  - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/BO1/shangri_la/shangri_la_guide?version=bo3" }
+  - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/shangri-la/" }
+  - { name: "Accelerated Ideas: Shangri-La", url: "https://www.accelerated-ideas.com/news/shangrila-easter-egg-steps-zombies-chronicles-dlc-5.aspx" }
+---
+
+## Preparación
+
+### Energía
+
+Los dos interruptores están en la sala de la mina, debajo del inicio. Acciona ambos.
+
+### Pack-a-Punch
+
+1. Busca las placas de presión levantadas, delante de las estatuas giratorias. Hay una por jugador.
+2. Situaos cada uno en una placa a la vez.
+3. Sube por la escalera que aparece frente a Quick Revive. Dura **60 segundos**; al acabar te empuja abajo y pierdes el arma que siga en la máquina.
+
+Las placas pueden estar frente a Quick Revive, al pie del puente de cuerda, entre los dos interruptores o a mitad del túnel de la vagoneta.
+
+## Misión principal
+
+**Antes de empezar:** cuatro jugadores, energía y la 31-79 JGb215 de la caja misteriosa.
+
+Para entrar en el **eclipse**, los cuatro pulsan a la vez los botones de las esquinas de Quick Revive. Dura cinco minutos. Todos los pasos se hacen dentro del eclipse salvo que se indique lo contrario. Al completar una fase, el eclipse termina y aparece un cristal.
+
+### Cristal 1: las baldosas
+
+1. Pulsa el botón de la estructura de ladrillo junto al arma de pared del lado de la vagoneta.
+2. Salen 24 baldosas: 12 en ese lado y 12 en el del puente. El símbolo solo se ve al pisarlas.
+3. Dos jugadores, uno por lado, deben pisar a la vez las que tengan **el mismo símbolo**. Repetid con las 12 parejas. Un error las reinicia todas.
+
+### Cristal 2: el tobogán
+
+1. Tres jugadores se colocan en la rejilla al final del tobogán de agua.
+2. El cuarto se desliza y acciona la palanca de la derecha al bajar.
+
+### Cristal 3: encoger la bola
+
+1. Derriba con un explosivo la bola de cristal que hay sobre el tobogán.
+2. Encógela con la JGb215 y empújala a cuchillo por el tobogán.
+3. Ponte sobre el géiser donde cae para lanzarla hacia arriba.
+
+### Cristal 4: encender el gas
+
+1. Gira cuatro veces la válvula del túnel, junto al inicio de la vagoneta.
+2. Atrae a un zombie de napalm, sin acercarte demasiado, y hazlo pasar junto a tres fugas: a la derecha de la válvula, sobre la caja misteriosa de la sala de la Kuda y sobre la KN-44 subterránea.
+3. Con las tres encendidas, tira de la palanca junto a la válvula.
+
+### Cristal 5: tapar los agujeros
+
+1. Compra Trip Mines en la sala de energía.
+2. Detona una frente a cada uno de los cuatro agujeros de la pared izquierda, en el túnel que baja a la cascada.
+3. Pulsa el ladrillo de la pared del estanque, bajo la cascada.
+
+### Cristal 6: los diales
+
+1. Golpea las 12 baldosas con símbolos que hay ahora en las paredes del mapa hasta que brillen: tres por la vagoneta, cuatro por el inicio, dos por la sala de barro, dos por la cascada y una junto al interruptor izquierdo.
+2. Vuela con un explosivo la tienda que se ve fuera del mapa, junto al inicio de la vagoneta. El eclipse termina; vuelve a entrar.
+3. En la sala de barro, empieza por el dial izquierdo viniendo del inicio y sigue en sentido horario: **4, 3, 16, 1**. Cuenta el símbolo de arriba. Un punto vale 1, la barra 5 y el corchete 10.
+
+### La dinamita y la Focusing Stone
+
+1. Mejora la JGb215 a **Fractalizer**.
+2. Golpea los cuatro gongs correctos de los ocho del mapa. Cambian en cada partida y se buscan por ensayo y error; uno incorrecto apaga los demás.
+3. Con los cristales dorados, dispara el Fractalizer al que está sobre el géiser de la vagoneta. Ponte debajo y atrapa la **dinamita** al caer.
+4. Con los gongs aún activos, dispara al cristal sobre la sala de barro. El rayo rebota por todos y encoge el meteorito gigante.
+5. Activad la escalera de Pack-a-Punch. Arriba habrá un muro: escucha la conversación y entrega la dinamita por el hueco. Bajad corriendo.
+6. **Fuera del eclipse**, sube otra vez y recoge la **Focusing Stone**.
+
+Quien la recoge conserva todas las perks el resto de la partida. Se puede repetir la misión para que las gane otro jugador.
+
+## Armas especiales
+
+### 31-79 JGb215
+
+Sale de la caja misteriosa. Encoge a los zombies para matarlos de una patada. En Pack-a-Punch se convierte en **The Fractalizer**. Es obligatoria para la misión.
+
+## Artículos
+
+### Trip Mines
+
+Se compran en la pared de la sala de energía. Sustituyen a las Spikemores del mapa original.
+
+### Vagoneta, tobogán y géiseres
+
+La vagoneta, el tobogán y los géiseres sirven para escapar de un grupo grande. La vagoneta sale desde el lado de la mina.
+
+### Perk gratis de los monos
+
+1. Deja un **Max Ammo** en el suelo hasta que un mono lo robe. El potenciador empezará a cambiar en sus manos.
+2. Mátalo justo cuando muestre la botella de perk. Solo se ve un cuarto de segundo por ciclo.
+3. Recógela antes de que venga otro mono. Funciona aunque ya tengas cuatro perks.
+
+## Secretos y canciones
+
+### «Pareidolia»
+
+Tres meteoritos rojos: zona de Quick Revive en el inicio, lado del puente de cuerda y sala de los raíles, junto al alambre de espino.
+
+### «Samantha's Sorrow»
+
+1. Conserva la pistola 1911: no se puede recuperar.
+2. Golpea los cuatro gongs correctos para que suenen a la vez. Cada uno dura un minuto.
+3. Antes de 60 segundos, ve a las cinco sartenes de la pared al final del tobogán. Dispara dos veces a la primera por la izquierda y una a la quinta.
+4. Interactúa con la muñeca junto al cartel de peligro, al inicio de la vagoneta.
+5. Dispara a cinco muñecas por el recorrido de la vagoneta, en orden: primera viga del túnel, farol sobre la sala de energía, viga de salida de esa sala, última viga y muro de la cascada.
+6. Vuelve a la primera para recibir el Max Ammo.
+
+## Curiosidades
+
+- Los zombies de napalm explotan al morir y los Shriekers te ciegan con su grito. Este mapa los estrenó.
+- Las voces de la misión son de Brock y Gary, dos exploradores atrapados en un bucle temporal.
+- La Focusing Stone es la pieza que usa Richtofen en Moon.
