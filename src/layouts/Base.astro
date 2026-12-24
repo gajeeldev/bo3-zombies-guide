@@ -29,12 +29,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   </head>
   <body class="bg-ink text-bone font-body min-h-dvh antialiased">
     <a href="#contenido" class="bg-bone text-ink sr-only z-20 px-4 py-2 focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Ir al contenido</a>
-    <header id="cabecera" class="border-line bg-ink not-has-[:focus-visible]:data-hidden:-translate-y-full sticky top-0 z-10 border-b transition-transform duration-200 motion-reduce:transition-none">
-      <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
-        <a href={home} class="font-display py-4 text-xl sm:text-2xl leading-none font-bold">Guía Zombies BO3</a>
+    <header id="cabecera" class="border-line bg-slab/75 not-has-[:focus-visible]:data-hidden:-translate-y-[calc(100%+1rem)] sticky top-3 z-10 mx-auto mt-3 w-[calc(100%-1.5rem)] max-w-6xl rounded-full border shadow-lg shadow-black/40 backdrop-blur-md transition-transform duration-300 motion-reduce:transition-none">
+      <div class="flex items-center justify-between gap-4 px-5 sm:px-6">
+        <a href={home} class="font-display py-3 text-xl sm:text-2xl leading-none font-bold">Guía Zombies BO3</a>
         <nav aria-label="Principal" class="text-ash flex items-center gap-3 text-sm sm:gap-5">
-          <a class="hover:text-bone py-4 max-[22rem]:hidden" href={`${home}#bo3`}>Black Ops 3</a>
-          <a class="hover:text-bone py-4 max-[22rem]:hidden" href={`${home}#chronicles`}>Chronicles</a>
+          <a class="hover:text-bone py-3 max-[22rem]:hidden" href={`${home}#bo3`} aria-label="Black Ops 3"><span class="sm:hidden">BO3</span><span class="max-sm:hidden">Black Ops 3</span></a>
+          <a class="hover:text-bone py-3 max-[22rem]:hidden" href={`${home}#chronicles`}>Chronicles</a>
           <Search />
         </nav>
       </div>
