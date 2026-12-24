@@ -1,6 +1,7 @@
-// Comprueba el sitio compilado: enlaces internos, anclas y secciones de cada mapa.
+// Comprueba el sitio compilado: enlaces internos, anclas, secciones de cada mapa y búsqueda.
 import { existsSync, globSync, readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
+import { search } from '../src/lib/search.ts';
 
 const base = '/bo3-zombies-guide/';
 const sections = ['preparación', 'misión-principal', 'armas-especiales', 'artículos', 'secretos-y-canciones', 'curiosidades', 'fuentes'];
@@ -25,6 +26,20 @@ for (const [page, text] of Object.entries(html)) {
   }
 }
 
+const index = JSON.parse(readFileSync('dist/buscar.json', 'utf8'));
+for (const { url } of index) {
+  const [path, hash] = url.split('#');
+  const page = html[`dist/${path.slice(base.length)}index.html`];
+  if (!page || (hash && !page.includes(`id="${hash}"`))) errors.push(`búsqueda: ${url} no existe`);
+}
+
 assert.deepEqual(errors, []);
+const first = (query) => search(index, query)[0]?.url.slice(base.length);
+assert.equal(first('arco de rayo'), 'mapas/der-eisendrache/#storm-bow-rayo');
+assert.equal(first('BASTÓNES origins')?.split('#')[0], 'mapas/origins/');
+assert.equal(first('sophia')?.split('#')[0], 'mapas/gorod-krovi/');
+assert.equal(first('moon'), 'mapas/moon/');
+assert.deepEqual(search(index, '  ¿?'), []);
+assert.deepEqual(search(index, 'xyzxyz'), []);
 assert.equal(pages.filter((p) => p.includes('mapas')).length, 14, 'deben existir 14 mapas');
 console.log(`Enlaces y secciones correctos en ${pages.length} páginas.`);

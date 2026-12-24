@@ -1,0 +1,82 @@
+<button id="abrir-busqueda" type="button" aria-haspopup="dialog" class="hover:text-bone flex cursor-pointer items-center gap-2 py-4">
+  <svg aria-hidden="true" viewBox="0 0 24 24" class="size-5 fill-none stroke-current stroke-2"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+  <span class="max-sm:sr-only">Buscar</span>
+</button>
+
+<dialog id="busqueda" closedby="any" aria-label="Buscar en la guía" class="bg-slab text-bone border-line mx-auto mt-[10dvh] w-[min(40rem,calc(100%-2rem))] rounded border backdrop:bg-black/70">
+  <form role="search" class="border-line flex items-center gap-3 border-b p-4">
+    <input type="search" autocomplete="off" aria-label="Arma, pieza, paso o mapa" placeholder="Arma, pieza, paso o mapa" class="placeholder:text-ash min-w-0 flex-1 bg-transparent text-lg" />
+    <button type="button" class="text-ash hover:text-bone cursor-pointer py-1 text-sm">Cerrar</button>
+  </form>
+  <p role="status" class="text-ash px-4 pt-3 text-sm"></p>
+  <ul class="max-h-[60dvh] overflow-y-auto p-1"></ul>
+</dialog>
+
+<script>
+  import { search, type Entry } from '../lib/search';
+
+  const MAX = 20;
+  const dialog = document.querySelector<HTMLDialogElement>('#busqueda')!;
+  const input = dialog.querySelector('input')!;
+  const status = dialog.querySelector('[role=status]')!;
+  const list = dialog.querySelector('ul')!;
+  let index: Promise<Entry[]> | undefined;
+
+  const load = () =>
+    (index ??= fetch(`${import.meta.env.BASE_URL}/buscar.json`.replace('//', '/')).then((res) => {
+      if (!res.ok) throw new Error(`buscar.json: ${res.status}`);
+      return res.json();
+    }));
+
+  async function show() {
+    const query = input.value;
+    try {
+      const entries = await load();
+      if (query !== input.value) return;
+      const found = search(entries, query);
+      const shown = found.slice(0, MAX);
+      status.textContent = !query.trim()
+        ? 'Prueba con «arco de rayo» o «bastones Origins».'
+        : !found.length
+          ? 'Sin resultados. Prueba con menos palabras o con el nombre en inglés.'
+          : found.length > MAX
+            ? `Los ${MAX} mejores de ${found.length} resultados`
+            : `${found.length} ${found.length === 1 ? 'resultado' : 'resultados'}`;
+      list.replaceChildren(
+        ...shown.map((entry) => {
+          const link = document.createElement('a');
+          link.href = entry.url;
+          link.className = 'hover:bg-ink focus-visible:bg-ink block rounded px-3 py-2';
+          const place = document.createElement('span');
+          place.className = 'text-ash block text-sm';
+          place.textContent = entry.title === entry.map ? entry.section : `${entry.map} · ${entry.section}`;
+          link.append(entry.title, place);
+          const item = document.createElement('li');
+          item.append(link);
+          return item;
+        }),
+      );
+    } catch {
+      index = undefined;
+      list.replaceChildren();
+      status.textContent = 'No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a escribir.';
+    }
+  }
+
+  document.querySelector('#abrir-busqueda')!.addEventListener('click', () => {
+    dialog.showModal();
+    input.select();
+    show();
+  });
+  input.addEventListener('input', show);
+  dialog.querySelector('button')!.addEventListener('click', () => dialog.close());
+  dialog.querySelector('form')!.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    await show();
+    list.querySelector('a')?.click();
+  });
+  // Un resultado de la misma página no recarga, así que hay que cerrar a mano.
+  list.addEventListener('click', (event) => {
+    if ((event.target as Element).closest('a')) dialog.close();
+  });
+</script>

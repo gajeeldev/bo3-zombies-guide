@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { Font } from 'astro:assets';
+import Search from '../components/Search.astro';
 
 interface Props {
   title: string;
@@ -30,10 +31,11 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <a href="#contenido" class="bg-bone text-ink sr-only z-10 px-4 py-2 focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Ir al contenido</a>
     <header class="border-line border-b">
       <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
-        <a href={home} class="font-display py-4 text-2xl leading-none font-bold">Guía Zombies BO3</a>
-        <nav aria-label="Principal" class="text-ash flex gap-5 text-sm">
-          <a class="hover:text-bone py-4" href={`${home}#bo3`}>Black Ops 3</a>
-          <a class="hover:text-bone py-4" href={`${home}#chronicles`}>Chronicles</a>
+        <a href={home} class="font-display py-4 text-xl sm:text-2xl leading-none font-bold">Guía Zombies BO3</a>
+        <nav aria-label="Principal" class="text-ash flex items-center gap-3 text-sm sm:gap-5">
+          <a class="hover:text-bone py-4 max-[22rem]:hidden" href={`${home}#bo3`}>Black Ops 3</a>
+          <a class="hover:text-bone py-4 max-[22rem]:hidden" href={`${home}#chronicles`}>Chronicles</a>
+          <Search />
         </nav>
       </div>
     </header>

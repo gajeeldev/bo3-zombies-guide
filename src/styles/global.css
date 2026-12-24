@@ -59,6 +59,26 @@
     color: var(--accent);
     scroll-margin-top: 1rem;
   }
+  .compartir {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-left: 0.3rem;
+    padding: 0.4rem;
+    color: var(--color-ash);
+    font: 400 0.875rem/1 var(--font-body);
+    vertical-align: middle;
+    cursor: pointer;
+  }
+  .compartir:hover {
+    color: var(--color-bone);
+  }
+  .compartir svg {
+    width: 1.25rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
   .guide h4 {
     margin-top: 1.75rem;
     font-weight: 700;

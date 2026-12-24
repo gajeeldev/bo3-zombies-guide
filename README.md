@@ -3,7 +3,7 @@
 Guía en español de los mapas de Black Ops 3 y Zombies Chronicles: https://gajeeldev.github.io/bo3-zombies-guide/
 
 - `pnpm install` y `pnpm dev` para trabajar en local.
-- `pnpm build` compila y comprueba enlaces y secciones.
+- `pnpm build` compila y comprueba enlaces, secciones y búsqueda.
 - Cada mapa es un archivo de `src/content/maps/`. Los videos se añaden en su cabecera:
 
 ```yaml
