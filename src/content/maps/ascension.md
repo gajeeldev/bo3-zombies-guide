@@ -22,6 +22,7 @@ sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/ascension/" }
   - { name: "Accelerated Ideas: Ascension", url: "https://www.accelerated-ideas.com/news/ascension-easter-egg-steps-zombies-chronicles-black.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Ascension" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/ascension/" }
 ---
 
 ## Preparación
@@ -38,6 +39,65 @@ El interruptor está en el último piso del edificio central.
 4. Baja a la zona de lanzamiento. La sala de Pack-a-Punch queda abierta para siempre.
 
 > Destruye el cohete a tiros mientras sube y soltará un Double Points.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Centrifuge Room, planta baja → laboratorios | 750 |
+| Centrifuge Room, balcón → túnel de acceso | 750 |
+| Laboratorios → exterior de la energía | 1.250 |
+| Estación de Speed Cola → Patio de la base | 1.250 |
+| Túnel de acceso → almacenes | 1.000 |
+| Almacenes → estación de Stamin-Up | 1.250 |
+| Patio de la base → Zona de lanzamiento | 1.250 |
+| Sala de energía → tejado | 1.000 |
+| Tejado → pasarela | 1.250 |
+| Pasarela → estación de Widow's Wine | 1.250 |
+
+Cada viaje en módulo lunar cuesta 250.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Centrifuge Room |
+| Juggernog | 2.500 | Laboratorios, bajando las escaleras |
+| Speed Cola | 3.000 | Módulo Б |
+| Stamin-Up | 2.000 | Módulo Ф |
+| Widow's Wine | 4.000 | Módulo Д |
+| Mule Kick | 4.000 | Bajo la sala de Speed Cola |
+| Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
+
+Double Tap II y Deadshot Daiquiri solo salen al azar en Der Wunderfizz.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Centrifuge Room y camino del módulo Д |
+| Sheiva | 500 | Centrifuge Room |
+| L-CAR 9 | 750 | Edificio de energía, planta más baja |
+| Argus | 1.100 | Edificio de energía, segunda planta |
+| Kuda | 1.250 | Fuera del edificio de energía |
+| Vesper | 1.250 | Camino del módulo Ф |
+| VMP | 1.300 | Edificio de energía, primer sótano |
+| KN-44 | 1.400 | Camino de la Zona de lanzamiento |
+| ICR-1 | 1.500 | Módulo Ф |
+| HVK-30 | 1.600 | Camino del módulo Б |
+| Trip Mine | 1.000 | Módulo Ф |
+| Granadas de fragmentación | 250 | Módulo Д |
+| Sickle | 3.000 | Módulo Б |
+
+Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: VMP, Weevil, Pharo, Man-O-War, HVK-30, Sheiva, ICR-1, 205 Brecci, Argus, Haymaker 12, Dingo, BRM, 48 Dredge, Gorgon, RPK, Locus, Drakon, SVG-100, XM-53, KN-44, Vesper, Kuda, AK-74u, M8A7, L-CAR 9, Galil, FFAR, KRM-262, M16, Ray Gun, Ray Gun Mark II, Thundergun, Annihilator, Gersch Device, Matryoshka Doll.
 
 ## Misión principal
 

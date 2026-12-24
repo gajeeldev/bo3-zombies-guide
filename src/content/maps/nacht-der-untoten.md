@@ -18,6 +18,7 @@ sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/nacht-der-untoten/" }
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Nacht_der_Untoten" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/nacht-der-untoten/" }
 ---
 
 ## Preparación
@@ -29,6 +30,47 @@ No hay interruptor de energía ni Pack-a-Punch. Las perks funcionan desde el pri
 - Hay máquinas de GobbleGum al inicio y en la planta alta. Los chicles que dan armas mejoradas son la única forma de tenerlas aquí.
 
 La sala de la caja misteriosa se abre por 1.000 puntos. Desde ahí o desde el inicio se sube a la planta alta.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Sala inicial → Sala «Help» | 1.000 |
+| Sala inicial → Planta alta | 1.000 |
+| Sala «Help» → Planta alta | 1.000 |
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Mule Kick | 4.000 | Sala inicial |
+| Der Wunderfizz | 1.500 | Planta alta |
+
+Juggernog, Quick Revive, Speed Cola, Double Tap II, Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
+
+### Armas de pared
+
+| Arma | Costo |
+| --- | --- |
+| RK5 | 500 |
+| Sheiva | 500 |
+| Pharo | 700 |
+| KRM-262 | 750 |
+| Argus | 1.100 |
+| Kuda | 1.250 |
+| KN-44 | 1.400 |
+| Granadas de fragmentación | 250 |
+| Locus (planta alta, armario de francotirador) | 5.000 |
+
+Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: L-CAR 9, Vesper, VMP, Kuda, Pharo, Weevil, Bootlegger, MP40, AK-74u, ICR-1, KN-44, M8A7, Sheiva, HVK-30, Man-O-War, STG-44, MX Garand, KRM-262, Argus, 205 Brecci, Haymaker 12, BRM, Dingo, 48 Dredge, Gorgon, RPK, Locus, Drakon, SVG-100, XM-53, Ray Gun, Ray Gun Mark II, Thundergun, Annihilator, Monkey Bombs.
 
 ## Misión principal
 

@@ -25,6 +25,7 @@ sources:
   - { name: "Accelerated Ideas: escudo", url: "https://www.accelerated-ideas.com/news/zombies-gorod-krovi-dragon-shield-zombie-shield-part.aspx" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-3/gorod-krovi/" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Gorod_Krovi" }
+  - { name: "ZFRR: zonas", url: "https://zfrr.me/hub/gorod-krovi-areas/" }
 ---
 
 ## Preparación
@@ -41,6 +42,69 @@ Entra en Dragon Command y acciona el interruptor de la planta baja, junto a la g
 4. Coloca los tres circuitos en la máquina del Operations Bunker.
 5. Llama a un dragón por 500 puntos desde una plataforma y súbete por el cuello. Te deja en el Hatchery, donde está Pack-a-Punch.
 6. Para volver, usa la entrada de la alcantarilla.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Belinski Square → Department Store | 500 |
+| Department Store, tercera planta | 750 |
+| Tercera planta → Infirmary | 1.000 |
+| Tercera planta → Armory | 1.000 |
+| Operations Bunker → Infirmary | 1.000 |
+| Operations Bunker → Armory | 1.000 |
+| Infirmary o Armory → Dragon Command | 1.250 |
+| Entrada a Tank Factory | 1.500 |
+| Entrada a Supply Depot | 1.500 |
+
+En cooperativo cada puerta sube 250 puntos. Tomo los de la tabla como precios en solitario, aunque la guía no lo dice. <mark>Por verificar</mark>
+
+Llamar al dragón para ir a la Hatchery cuesta 500.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Belinski Square |
+| Juggernog | 2.500 | Department Store, segunda planta |
+| Mule Kick | 4.000 | Operations Bunker |
+| Stamin-Up | 2.000 | Infirmary, planta alta |
+| Double Tap II | 2.000 | Tank Factory |
+| Speed Cola | 3.000 | Supply Depot, balcón |
+| Der Wunderfizz | 1.500 | Supply Depot, Dragon Command o tercera planta de Department Store |
+
+Deadshot Daiquiri, Electric Cherry y Widow's Wine no tienen máquina: salen de Der Wunderfizz, de una botella al azar o de las pruebas de las lápidas.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Belinski Square |
+| Sheiva | 500 | Belinski Square |
+| Pharo | 700 | Department Store, segunda planta |
+| L-CAR 9 | 750 | Department Store, segunda planta |
+| KRM-262 | 750 | Department Store, planta baja |
+| Argus | 1.100 | Infirmary, planta alta |
+| Kuda | 1.250 | Department Store, tercera planta |
+| Vesper | 1.250 | Operations Bunker |
+| VMP | 1.300 | Armory, segundo nivel |
+| KN-44 | 1.400 | Tank Factory, planta alta |
+| M8A7 | 1.500 | Dragon Command |
+| ICR-1 | 1.500 | Supply Depot, planta alta |
+| HVK-30 | 1.600 | Mitad del puente |
+| Bowie Knife | 3.000 | Dragon Command |
+| Wrench | 100 | Premio por llegar rápido a la ronda 5 |
+| Malice | 200 | Premio por llegar rápido a la ronda 10 |
+| Slash N' Burn | 300 | Premio por llegar rápido a la ronda 15 |
+| Fury's Song | 500 | Premio por llegar rápido a la ronda 20 |
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: SVG-100, Locus, Drakon, MX Garand, Sheiva, Man-O-War, ICR-1, M8A7, HVK-30, FFAR, Argus, 205 Brecci, Haymaker 12, Dingo, BRM, 48 Dredge, Gorgon, RPK, Pharo, Weevil, VMP, HG 40, PPSh-41, L4 Siege, XM-53, NX ShadowClaw, Ray Gun, Monkey Bombs, GKZ-45 Mk3.
 
 ## Misión principal
 

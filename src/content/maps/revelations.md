@@ -25,6 +25,7 @@ sources:
   - { name: "Accelerated Ideas: secretos", url: "https://www.accelerated-ideas.com/news/zombies-revelations-side-easter-eggs.aspx" }
   - { name: "SegmentNext: escudo", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/revelations/dragon-shield" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Revelations_(Map)" }
+  - { name: "ZFRR: zonas", url: "https://zfrr.me/hub/revelations-areas/" }
 ---
 
 ## Preparación
@@ -40,6 +41,70 @@ Hay cuatro: inicio, Verrückt, Mob of the Dead y Der Eisendrache. Paga 500 punto
 3. Entra y dispara a los órganos amarillos que sujetan la máquina.
 
 > En el foso de ácido aparece gas cada pocos minutos. No te quedes abajo.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Inicio → Origins | 500 |
+| Inicio → Shangri-La | 750 |
+| Trincheras de Origins → generador 3 | 750 |
+| Generador 3 → montículo | 1.000 |
+| Shangri-La → Der Eisendrache | 750 |
+| Der Eisendrache, estatuas → sala de la pirámide | 1.250 |
+| Nacht der Untoten, planta alta | 750 |
+| Verrückt, planta baja → Corruption Engine | 1.250 |
+
+En cooperativo cada puerta sube 250 puntos. Tomo los de la tabla como precios en solitario, aunque las guías no lo dicen. <mark>Por verificar</mark>
+
+Activar cada Corruption Engine cuesta 500.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio |
+| Juggernog | 2.500 | Nacht der Untoten |
+| Double Tap II | 2.000 | Origins, junto al generador 3 |
+| Mule Kick | 4.000 | Mob of the Dead |
+| Speed Cola | 3.000 | Verrückt, planta baja |
+| Stamin-Up | 2.000 | Shangri-La |
+| Widow's Wine | 4.000 | Kino der Toten |
+| Der Wunderfizz | 1.500 | Kino, Verrückt u Origins |
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Inicio |
+| Sheiva | 500 | Inicio |
+| Pharo | 700 | Origins, trincheras |
+| L-CAR 9 | 750 | Nacht der Untoten y Shangri-La |
+| KRM-262 | 750 | Origins, trincheras, y Shangri-La |
+| Argus | 1.100 | Mob of the Dead |
+| Kuda | 1.250 | Der Eisendrache |
+| Vesper | 1.250 | Nacht der Untoten y Origins |
+| VMP | 1.300 | Origins y Der Eisendrache |
+| KN-44 | 1.400 | Origins, túnel del montículo, y Verrückt, planta alta |
+| M8A7 | 1.500 | Der Eisendrache |
+| ICR-1 | 1.500 | Kino der Toten |
+| HVK-30 | 1.600 | Mob of the Dead y Verrückt, planta baja |
+| M1927 | 1.750 | Der Eisendrache, tras el secreto de las tizas |
+| Trip Mine | 1.000 | Verrückt, planta alta |
+| Bowie Knife | 3.000 | Kino der Toten |
+| Nunchucks | 100 | Shangri-La, premio de la ronda 5 |
+| Skull Splitter | 200 | Shangri-La, premio de la ronda 10 |
+| Buzz Cut | 300 | Shangri-La, premio de la ronda 15 |
+| Nightbreaker | 500 | Shangri-La, premio de la ronda 20 |
+| Path of Sorrows | 500 | Shangri-La, premio final |
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: SVG-100, Locus, Drakon, Sheiva, Man-O-War, ICR-1, M8A7, HVK-30, Peacekeeper MK2, Argus, 205 Brecci, Haymaker 12, Banshii, Dingo, BRM, Gorgon, 48 Dredge, Pharo, Weevil, VMP, M1927, XM-53, Ray Gun, Thundergun, Apothicon Servant, Li'l Arnie.
 
 ## Misión principal
 

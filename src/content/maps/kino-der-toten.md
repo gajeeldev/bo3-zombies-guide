@@ -25,6 +25,7 @@ sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/kino-der-toten/" }
   - { name: AllThings.How, url: "https://allthings.how/kino-der-toten-every-side-easter-egg-in-bo1-bo3/" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Kino_der_Toten" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/kino-der-toten-rooms/" }
 ---
 
 ## Preparación
@@ -40,6 +41,64 @@ Avanza por cualquiera de los dos lados hasta el escenario. El interruptor está 
 3. Vuelve al escenario y usa el teletransportador. Llegarás a la sala de proyección con Pack-a-Punch.
 4. Recoge tu arma antes de que el tiempo se acabe: el juego te expulsa.
 5. Al salir puedes pasar por una sala del pasado. El teletransportador tarda alrededor de un minuto en recargarse y hay que enlazarlo de nuevo.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Lobby → Upper Hall | 750 |
+| Upper Hall → Foyer | 1.000 |
+| Foyer → Dressing Room | 1.250 |
+| Dressing Room → Stage | 1.250 |
+| Lobby → Lower Hall | 750 |
+| Lower Hall → Alley | 1.000 |
+| Alley → Storage Room | 1.250 |
+| Storage Room → Stage | 1.250 |
+| Theater → Lobby y Stage | Gratis, con la energía |
+
+Llegar a la energía cuesta 4.250 puntos por cualquiera de los dos lados.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Lobby |
+| Juggernog | 2.500 | Theater |
+| Speed Cola | 3.000 | Foyer |
+| Double Tap II | 2.000 | Alley |
+| Mule Kick | 4.000 | Upper Hall, junto a la puerta del Foyer |
+| Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
+
+Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Lobby, arriba |
+| Sheiva | 500 | Lobby, abajo |
+| Pharo | 700 | Upper Hall |
+| L-CAR 9 | 750 | Lower Hall |
+| Argus | 1.100 | Foyer, arriba |
+| Vesper | 1.250 | Entre Upper Hall y Foyer |
+| VMP | 1.300 | Alley |
+| MP40 | 1.300 | Foyer, abajo |
+| KN-44 | 1.400 | Dressing Room |
+| M8A7 | 1.500 | Storage Room |
+| ICR-1 | 1.500 | Stage |
+| Trip Mine | 1.000 | Stage |
+| Granadas de fragmentación | 250 | Projector Room |
+| Bowie Knife | 3.000 | Theater |
+
+Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: VMP, Weevil, Pharo, Man-O-War, HVK-30, Sheiva, ICR-1, 205 Brecci, Haymaker 12, Dingo, BRM, 48 Dredge, Gorgon, RPK, Locus, Drakon, SVG-100, XM-53, KN-44, Vesper, Kuda, AK-74u, M8A7, L-CAR 9, MP40, Galil, FFAR, KRM-262, M16, Ray Gun, Ray Gun Mark II, Thundergun, Annihilator, Monkey Bombs.
 
 ## Misión principal
 

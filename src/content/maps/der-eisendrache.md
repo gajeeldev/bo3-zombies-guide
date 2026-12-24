@@ -28,6 +28,8 @@ sources:
   - { name: "SegmentNext: arcos", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/der-eisendrache/ancient-bow-upgrades" }
   - { name: "Accelerated Ideas: Wrath of the Ancients", url: "https://www.accelerated-ideas.com/news/zombies-der-eisendrache-how-to-get-wrath-of-the-ancients.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Der_Eisendrache" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/der-eisendrache/" }
+  - { name: "SegmentNext: energía", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/der-eisendrache/power" }
 ---
 
 ## Preparación
@@ -58,6 +60,59 @@ Las esferas te lanzan a una zona de aterrizaje. Activa antes la plataforma de de
 | Zona del cohete | Inicio |
 | Upper Courtyard | Gatehouse |
 | Death Ray | Zona del cohete |
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Gondola Station → Gatehouse | 750 |
+| Gatehouse → Lower Courtyard | 1.000 |
+| Escombros azules de Living Quarters | 1.250 |
+| Puerta de la Armory, donde está la energía | 1.500 |
+
+Es la ruta más corta a la energía: 4.500 puntos. No encontré ninguna fuente fiable con el precio de los caminos por Trophy Room, Upper Courtyard, Clocktower, Church y Undercroft. <mark>Por verificar</mark>
+
+Cada viaje en teletransportador o en Wundersphere cuesta 500.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Gondola Station |
+| Double Tap II | 2.000 | Gatehouse |
+| Mule Kick | 4.000 | Túnel que sube de la estación a la Clocktower |
+| Juggernog | 2.500 | Entre la estación y la Undercroft |
+| Speed Cola | 3.000 | Church |
+| Stamin-Up | 2.000 | Armory, junto a la energía |
+| Der Wunderfizz | 1.500 | Varios sitios |
+
+Electric Cherry, Widow's Wine y Deadshot Daiquiri solo salen al azar en Der Wunderfizz.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Gondola Station |
+| Sheiva | 500 | Gondola Station |
+| L-CAR 9 | 750 | Túnel de Mule Kick y sala sobre Double Tap |
+| KRM-262 | 750 | Junto a Double Tap y camino de Trophy Room |
+| Kuda | 1.250 | Upper Courtyard |
+| Vesper | 1.250 | Lower Courtyard, almacén |
+| VMP | 1.300 | Rocket Pad y balcón cerca de los dormitorios |
+| KN-44 | 1.400 | Sala de Juggernog y habitación de Samantha |
+| M8A7 | 1.500 | Church, cerca de Speed Cola |
+| HVK-30 | 1.600 | Interior del castillo |
+| BRM | 1.800 | Undercroft, tras su secreto |
+| Trip Mine | 1.000 | Rocket Pad |
+| Bowie Knife | 3.000 | Armory |
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: SVG-100, Locus, Drakon, Dingo, 48 Dredge, BRM, Gorgon, RPK, Argus, 205 Brecci, Haymaker 12, HVK-30, Man-O-War, ICR-1, Sheiva, VMP, Pharo, Weevil, XM-53, Ray Gun, Monkey Bombs.
 
 ## Misión principal
 

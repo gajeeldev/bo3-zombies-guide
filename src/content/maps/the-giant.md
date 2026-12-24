@@ -24,6 +24,8 @@ sources:
   - { name: "Brand Andrew: The Giant", url: "https://brand-andrew.github.io/BO3/TG.html" }
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/the-giant/easter-egg" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/The_Giant" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/the-giant/" }
+  - { name: "Wiki de r/CODZombies", url: "https://www.reddit.com/r/CODZombies/wiki/the-giant" }
 ---
 
 ## Preparación
@@ -40,6 +42,61 @@ Abre camino hasta el patio del fondo, junto al teletransportador C, y acciona el
 4. Tras el tercer enlace se abre la puerta. Cada mejora cuesta 5.000 puntos.
 
 > Cada enlace suelta un potenciador. Despeja la zona antes de activarlo.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Mainframe → pasillo izquierdo | 750 |
+| Mainframe → pasillo derecho | 750 |
+| Pasillo izquierdo → Animal Testing | 750 <mark>Por verificar</mark> |
+| Pasillo derecho → Garage | 750 <mark>Por verificar</mark> |
+| Escaleras a la segunda planta, en cada lado | 1.000 |
+| Animal Testing → Teletransportador A | 1.250 |
+| Garage → Teletransportador B | 750 <mark>Por verificar</mark> |
+| Patio → Teletransportador C | 1.250 |
+
+Una guía da 1.000 puntos para la segunda puerta de cada lado en vez de 750. El precio del Teletransportador B viene de Der Riese, el mapa original. El puente baja gratis con la energía.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Sitio al azar |
+| Juggernog | 2.500 | Sitio al azar |
+| Speed Cola | 3.000 | Sitio al azar |
+| Double Tap II | 2.000 | Sitio al azar |
+| Mule Kick | 4.000 | Sitio al azar |
+| Stamin-Up | 2.000 | Bajo la nieve del inicio, si te toca |
+| Deadshot Daiquiri | 1.500 | Bajo la nieve del inicio, si te toca |
+
+Las cinco primeras se reparten entre cinco sitios en cada partida. Bajo la nieve solo hay una de las otras dos, y se libera con un secreto.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Mainframe |
+| Sheiva | 500 | Mainframe |
+| L-CAR 9 | 750 | Fuera de Animal Testing |
+| KRM-262 | 750 | Garage |
+| Kuda | 1.250 | Animal Testing |
+| Vesper | 1.250 | Patio, junto a la energía |
+| VMP | 1.300 | Garage, frente al horno |
+| KN-44 | 1.400 | Teletransportador C |
+| M8A7 | 1.500 | Teletransportador A |
+| HVK-30 | 1.600 | Teletransportador B |
+| Trip Mine | 1.000 | Animal Testing, planta alta |
+| Granadas de fragmentación | 250 | Teletransportador B |
+| Bowie Knife | 3.000 | Fuera del Teletransportador C |
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: VMP, Weevil, Pharo, Man-O-War, HVK-30, Sheiva, ICR-1, 205 Brecci, Argus, Haymaker 12, Dingo, BRM, 48 Dredge, Gorgon, RPK, Locus, Drakon, SVG-100, XM-53, Ray Gun, Wunderwaffe DG-2, Monkey Bombs.
 
 ## Misión principal
 

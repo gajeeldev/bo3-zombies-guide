@@ -31,6 +31,8 @@ sources:
   - { name: "Accelerated Ideas: misión principal", url: "https://www.accelerated-ideas.com/news/zombies-zetsubou-no-shima-all-easter-egg-steps.aspx" }
   - { name: "Accelerated Ideas: Skull of Nan Sapwe", url: "https://www.accelerated-ideas.com/news/zombies-zetsubou-no-shima-how-to-get-the-skull-of-nan.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Zetsubou_No_Shima" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/zetsubou-no-shima/" }
+  - { name: "Wiki de r/CODZombies", url: "https://www.reddit.com/r/CODZombies/wiki/zetsubou-no-shima" }
 ---
 
 ## Preparación
@@ -55,6 +57,64 @@ Busca tres piezas en las zonas inundadas y colócalas en las tres válvulas de l
 ### Agua y oxígeno
 
 Hay agua azul (Lab A), verde (detrás de Lab B) y morada (búnker). Bajo el agua, dispara a las esporas naranjas para respirar.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Inicio → Jungla | 500 |
+| Inicio → Pantano | 500 |
+| Zona extra de cada camino | 750 <mark>Por verificar</mark> |
+| Puerta hacia la zona de cada laboratorio | 1.000 <mark>Por verificar</mark> |
+| Búnker | Gratis, con energía en Lab A y Lab B |
+| Búnker → AA Platform | 1.500 <mark>Por verificar</mark> |
+| Escombros de la AA Platform hacia Lab B | 500 |
+
+Las puertas de 1.250 y 1.500 cuestan 250 menos en solitario. No encontré el precio de las demás puertas del búnker. <mark>Por verificar</mark>
+
+La tirolina cuesta 250 y la tubería, 500.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Avión de carga en solitario; búnker en cooperativo |
+| Juggernog | 2.500 | Búnker en solitario; avión de carga en cooperativo |
+| Speed Cola | 3.000 | Al azar: agua azul, agua verde o avión |
+| Double Tap II | 2.000 | Al azar: agua azul, agua verde o avión |
+| Stamin-Up | 2.000 | Al azar: agua azul, agua verde o avión |
+| Mule Kick | 4.000 | Antes de los túneles inundados del búnker |
+| Widow's Wine | Gratis | Spider Lair, al matar a la araña gigante |
+
+Electric Cherry y Deadshot Daiquiri no tienen máquina: salen de una botella al azar o de la fruta de una planta.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Inicio |
+| Sheiva | 500 | Inicio |
+| Pharo | 700 | Junto al avión estrellado |
+| L-CAR 9 | 750 | Ruinas, camino de Lab B |
+| KRM-262 | 750 | Primer tramo hacia Lab A |
+| Argus | 1.100 | Zona del altar de las calaveras |
+| Kuda | 1.250 | Bajo Lab A |
+| Vesper | 1.250 | Fuera de Lab B |
+| VMP | 1.300 | Puerta del búnker |
+| KN-44 | 1.400 | AA Platform |
+| M8A7 | 1.500 | Dentro de Lab B |
+| ICR-1 | 1.500 | Agua verde, detrás de Lab B |
+| HVK-30 | 1.600 | Lab A |
+| Trip Mine | 1.000 | Fuera de Lab B |
+| Bowie Knife | 3.000 | Fuera del búnker |
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: SVG-100, Locus, Drakon, MX Garand, Sheiva, KN-44, Man-O-War, ICR-1, M8A7, HVK-30, Marshal 16, Argus, 205 Brecci, Haymaker 12, Dingo, BRM, Gorgon, 48 Dredge, Pharo, Weevil, HG 40, Razorback, VMP, XM-53, Ray Gun, Monkey Bombs, KT-4 (tras fabricarla).
 
 ## Misión principal
 

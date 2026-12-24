@@ -24,6 +24,7 @@ sources:
   - { name: "Brand Andrew: Shadows of Evil", url: "https://brand-andrew.github.io/BO3/SOE.html" }
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/shadows-of-evil/easter-egg" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Shadows_of_Evil" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/shadows-of-evil/" }
 ---
 
 ## Preparación
@@ -61,6 +62,54 @@ No hay interruptor general: cada máquina tiene su caja al lado. Mule Kick, Wido
 ### Portales rápidos
 
 Canals, Waterfront y Footlight tienen un portal cada uno, oculto tras una puerta que se rompe en modo bestia. Los tres llevan al Underground.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Easy Street → Junction | 500 |
+
+No encontré ninguna fuente fiable con el precio de las demás: las puertas de Canal, Waterfront y Footlight y las que hay dentro de cada distrito. <mark>Por verificar</mark>
+
+Las escaleras eléctricas y las puertas con cadenas no cuestan puntos: se abren en forma de Bestia.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Easy Street, a la derecha de la RK5 |
+| Stamin-Up | 2.000 | Junction |
+| Juggernog | 2.500 | Canal, Waterfront o Footlight, al azar |
+| Speed Cola | 3.000 | Canal, Waterfront o Footlight, al azar |
+| Double Tap II | 2.000 | Canal, Waterfront o Footlight, al azar |
+| Mule Kick | 4.000 | Underground |
+| Widow's Wine | 4.000 | Underground |
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Easy Street |
+| Sheiva | 500 | Easy Street |
+| L-CAR 9 | 750 | Junction |
+| KRM-262 | 750 | Junction |
+| Kuda | 1.250 | Calles altas de Canal, Waterfront y Footlight |
+| Vesper | 1.250 | Footlight y bajo la Junction |
+| VMP | 1.300 | Canal, escalera de la calle alta |
+| KN-44 | 1.400 | Canal, calle alta, y Footlight |
+| M8A7 | 1.500 | Fuera del Ruby Rabbit y calle alta de Waterfront |
+| HVK-30 | 1.600 | Fuera de The Anvil y calle alta de Footlight |
+| Bootlegger | 2.000 | Tranvía |
+| Trip Mine | 1.000 | Fuera de The Anvil |
+| Bowie Knife | 3.000 | Dentro de The Anvil |
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: Bootlegger, Weevil, Pharo, Man-O-War, HVK-30, ICR-1, 205 Brecci, Argus, Haymaker 12, Dingo, BRM, 48 Dredge, Gorgon, Locus, Drakon, SVG-100, XM-53, Ray Gun, Apothicon Servant (tras fabricarlo), Li'l Arnie.
 
 ## Misión principal
 

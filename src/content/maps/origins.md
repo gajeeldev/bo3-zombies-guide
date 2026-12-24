@@ -29,6 +29,8 @@ sources:
   - { name: "Accelerated Ideas: bastón de viento", url: "https://www.accelerated-ideas.com/news/origins-wind-staff-upgrade-steps-zombies-chronicles.aspx" }
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-2/maps/origins/easter-egg" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Origins" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/origins/" }
+  - { name: "Game Creation Blueprint (Black Ops 2)", url: "https://gamecreationblueprint.blogspot.com/2017/04/the-ultimate-guide-to-black-ops-2.html" }
 ---
 
 ## Preparación
@@ -52,6 +54,67 @@ Tres robots cruzan el mapa: **Thor** (generadores 2 y 3), **Odin** (centro) y **
 ### Pala
 
 Recoge una y cava en los montones de tierra. Da armas, potenciadores y piezas.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Inicio → trinchera del generador 2 | 750 |
+| Inicio → trinchera del generador 3 | 750 |
+| Segunda puerta de cada trinchera | 1.000 <mark>Por verificar</mark> |
+| Entrada al Workshop | 1.250 <mark>Por verificar</mark> |
+| Workshop → Tierra de nadie | 1.500 <mark>Por verificar</mark> |
+| Barrera de la iglesia | 1.500 <mark>Por verificar</mark> |
+| Excavación | 2.500 <mark>Por verificar</mark> |
+
+En solitario, cada puerta de 750 o más cuesta 250 menos. Los precios marcados vienen de una guía de la versión de Black Ops 2, y no encontré el de los escombros del generador 5.
+
+Activar un generador cuesta 200 por jugador y montar en el tanque, 500.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio, generador 1 |
+| Speed Cola | 3.000 | Generador 3 |
+| Juggernog | 2.500 | Generador 4 |
+| Stamin-Up | 2.000 | Generador 5 |
+| Mule Kick | 4.000 | Interior de la Excavación |
+| Der Wunderfizz | 1.500 | Un sitio por generador |
+
+Double Tap II, Deadshot Daiquiri, Electric Cherry y Widow's Wine solo salen al azar en Der Wunderfizz; Double Tap II también puede ser premio de los Rituals of the Ancients.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Inicio |
+| Sheiva | 500 | Inicio |
+| L-CAR 9 | 750 | Trinchera del generador 3 |
+| KRM-262 | 750 | Trinchera del generador 2 |
+| Argus | 1.100 | Workshop, planta alta, y generador 6 |
+| Kuda | 1.250 | Generador 3 |
+| Vesper | 1.250 | Túnel del hielo y Crazy Place |
+| VMP | 1.300 | Tank Station |
+| MP40 | 1.300 | Tierra de nadie |
+| KN-44 | 1.400 | Cerca del generador 4 |
+| STG-44 | 1.400 | Iglesia y Crazy Place |
+| M8A7 | 1.500 | Montículo de la Excavación |
+| ICR-1 | 1.500 | Parada del tanque en la iglesia |
+| HVK-30 | 1.600 | Túnel del rayo |
+| M1927 | 1.750 | Excavación |
+| Trip Mine | 1.000 | Trincheras, iglesia y generador 4 |
+| Granadas de fragmentación | 250 | Generador 5 |
+
+Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: VMP, Weevil, Pharo, AK-74u, Man-O-War, HVK-30, Sheiva, ICR-1, M14, 205 Brecci, Haymaker 12, Dingo, BRM, 48 Dredge, Gorgon, RPK, Locus, Drakon, XM-53, KN-44, Vesper, Kuda, M8A7, L-CAR 9, MP40, STG-44, KRM-262, M1927, MG-08/15, L4 Siege, Ray Gun, Ray Gun Mark II, Annihilator, Monkey Bombs.
 
 ## Misión principal
 

@@ -24,6 +24,7 @@ sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/verruckt/" }
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Verr%C3%BCckt" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/verruckt-first-rooms/" }
 ---
 
 ## Preparación
@@ -37,6 +38,66 @@ sources:
 ### Perks
 
 Compra Juggernog primero: los zombies corren pronto y pueden golpearte a través de las ventanas. Der Wunderfizz está fuera de la sala de energía. No hay Pack-a-Punch, así que las mejoras dependen de los GobbleGums.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Inicio alemán → Balcón izquierdo | 1.000 |
+| Balcón izquierdo → Planta alta izquierda | 750 |
+| Planta alta izquierda → Sala de energía | 750 <mark>Por verificar</mark> |
+| Inicio americano → Sala trasera | 750 |
+| Inicio americano → Pasillo derecho | 750 |
+| Pasillo derecho → Balcón derecho | 1.000 |
+| Balcón derecho → Planta alta derecha | 750 |
+| Planta alta derecha → cocina | 1.000 |
+| Cocina → Sala de energía | 750 <mark>Por verificar</mark> |
+| Puerta eléctrica entre los dos inicios | Gratis, con la energía |
+
+La wiki da 1.000 puntos para entrar en la sala de energía por el lado alemán; los datos del mapa original, 750.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Juggernog | 2.500 | Inicio alemán |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio americano |
+| Double Tap II | 2.000 | Balcón izquierdo |
+| Mule Kick | 4.000 | Pasillo derecho, junto a la escalera |
+| Speed Cola | 3.000 | Planta alta derecha |
+| Der Wunderfizz | 1.500 | Fuera de la sala de energía |
+
+Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
+
+### Armas de pared
+
+| Arma | Costo |
+| --- | --- |
+| RK5 (dos sitios) | 500 |
+| Sheiva (dos sitios) | 500 |
+| L-CAR 9 | 750 |
+| KRM-262 (dos sitios) | 750 |
+| Kuda | 1.250 |
+| Vesper | 1.250 |
+| MP40 | 1.300 |
+| STG-44 | 1.400 |
+| ICR-1 | 1.500 |
+| HVK-30 | 1.600 |
+| Bootlegger | 5.000 <mark>Por verificar</mark> |
+| Trip Mine | 1.000 |
+| Granadas de fragmentación | 250 |
+
+En Shadows of Evil la Bootlegger cuesta 2.000; el precio de aquí solo lo da una wiki.
+
+Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: L-CAR 9, Vesper, VMP, Kuda, Pharo, Weevil, Bootlegger, MP40, PPSh-41, AK-74u, ICR-1, KN-44, M8A7, Sheiva, HVK-30, Man-O-War, STG-44, MX Garand, KRM-262, Argus, 205 Brecci, Haymaker 12, BRM, Dingo, 48 Dredge, Gorgon, RPK, Locus, Drakon, SVG-100, XM-53, Ray Gun, Ray Gun Mark II, Wunderwaffe DG-2, Annihilator, Monkey Bombs.
 
 ## Misión principal
 

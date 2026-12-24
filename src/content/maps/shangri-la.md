@@ -24,6 +24,7 @@ sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/shangri-la/" }
   - { name: "Accelerated Ideas: Shangri-La", url: "https://www.accelerated-ideas.com/news/shangrila-easter-egg-steps-zombies-chronicles-dlc-5.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Shangri-La" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/shangri-la/" }
 ---
 
 ## Preparación
@@ -39,6 +40,64 @@ Los dos interruptores están en la sala de la mina, debajo del inicio. Acciona a
 3. Sube por la escalera que aparece frente a Quick Revive. Dura **60 segundos**; al acabar te empuja abajo y pierdes el arma que siga en la máquina.
 
 Las placas pueden estar frente a Quick Revive, al pie del puente de cuerda, entre los dos interruptores o a mitad del túnel de la vagoneta.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Inicio → Entrada de la mina | 750 |
+| Inicio → Sala de barro | 750 |
+| Entrada de la mina → Túneles de la mina | 1.000 |
+| Puerta entre los túneles de la mina | 1.000 |
+| Túneles de la mina → Sala de energía | 1.250 |
+| Puente de cuerda → Cascada | 1.000 |
+| Cascada → Cuevas del agua | 1.000 |
+| Cuevas del agua → Sala de energía | 1.250 |
+
+Hay otro paso entre los túneles y las Cuevas del agua del que no encontré el precio. <mark>Por verificar</mark>
+
+Montar en la vagoneta cuesta 250.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio |
+| Juggernog | 2.500 | Junto a la sala de barro o a la mina, al azar |
+| Speed Cola | 3.000 | El sitio que deja libre Juggernog |
+| Double Tap II | 2.000 | Túneles, al azar entre cuatro sitios |
+| Stamin-Up | 2.000 | Túneles, al azar entre cuatro sitios |
+| Deadshot Daiquiri | 1.500 | Túneles, al azar entre cuatro sitios |
+| Widow's Wine | 4.000 | Túneles, al azar entre cuatro sitios |
+| Mule Kick | 4.000 | Cascada |
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Inicio, lado de la sala de barro |
+| Sheiva | 500 | Inicio, lado de la mina |
+| Pharo | 700 <mark>Por verificar</mark> | Zona de la vagoneta |
+| L-CAR 9 | 750 | Salida de la sala de barro |
+| Kuda | 1.250 | Sala donde termina el tobogán de agua |
+| VMP | 1.300 | Túnel que baja a la cascada |
+| KN-44 | 1.400 | Sala anterior a la energía, lado de la mina |
+| ICR-1 | 1.500 | Entre la cascada y la energía |
+| Trip Mine | 1.000 | Sala de energía |
+| Granadas de fragmentación | 250 | Tras la sala del tobogán |
+| Bowie Knife | 3.000 | Sala de energía |
+
+La wiki da 750 puntos para la Pharo aquí, pero en los demás mapas cuesta 700.
+
+Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: L-CAR 9, Vesper, VMP, Kuda, AK-74u, Weevil, Pharo, KN-44, Man-O-War, HVK-30, Sheiva, ICR-1, FFAR, Galil, M16, KRM-262, 205 Brecci, Argus, Haymaker 12, Dingo, BRM, 48 Dredge, Gorgon, RPK, Locus, Drakon, SVG-100, L4 Siege, XM-53, Ray Gun, Ray Gun Mark II, 31-79 JGb215, Annihilator, Monkey Bombs.
 
 ## Misión principal
 

@@ -20,6 +20,7 @@ sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/shi-no-numa/" }
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Shi_No_Numa" }
+  - { name: "ZFRR", url: "https://zfrr.me/hub/shi-no-numa-perks-and-huts/" }
 ---
 
 ## Preparación
@@ -32,6 +33,62 @@ No hay interruptor de energía ni Pack-a-Punch. El edificio central conecta con 
 - **Comm Room:** noreste. Tiene el teléfono de la canción.
 
 Las perks se reparten al azar entre las cabañas en cada partida. Ábrelas de una en una hasta dar con Juggernog. Mule Kick está siempre en el edificio central.
+
+## Costos
+
+Todos los precios son en puntos.
+
+### Puertas
+
+| Puerta | Costo |
+| --- | --- |
+| Escaleras del edificio central | 1.000 |
+| Valla de la planta alta | 1.000 |
+| Camino hacia cada cabaña (son cuatro) | 1.000 |
+| Puerta de cada cabaña (son cuatro) | 750 |
+
+Llegar a una cabaña cuesta 1.750 puntos desde la planta baja. La tirolina cuesta 1.500.
+
+### Bebidas (perks)
+
+| Bebida | Costo | Dónde |
+| --- | --- | --- |
+| Mule Kick | 4.000 | Edificio central, planta alta |
+| Juggernog | 2.500 | Una de las cabañas, al azar |
+| Quick Revive | 500 en solitario, 1.500 en cooperativo | Una de las cabañas, al azar |
+| Speed Cola | 3.000 | Una de las cabañas, al azar |
+| Double Tap II | 2.000 | Una de las cabañas, al azar |
+| Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
+
+Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
+
+### Armas de pared
+
+| Arma | Costo | Dónde |
+| --- | --- | --- |
+| RK5 | 500 | Edificio central, planta alta |
+| Sheiva | 500 | Edificio central, planta alta |
+| Pharo | 700 | Edificio central, planta alta |
+| L-CAR 9 | 750 | Edificio central, planta baja |
+| KRM-262 | 750 | Edificio central, planta baja |
+| Argus | 1.100 | Caminos de Comm Room y Fishing Hut |
+| Kuda | 1.250 | Camino de Storage Hut |
+| Vesper | 1.250 | Camino de Doctor's Quarters |
+| VMP | 1.300 | Camino de Comm Room |
+| MP40 | 1.300 | Fishing Hut |
+| KN-44 | 1.400 | Doctor's Quarters |
+| STG-44 | 1.400 | Comm Room |
+| M8A7 | 1.500 | Storage Hut |
+| ICR-1 | 1.500 | <mark>Por verificar</mark> |
+| HVK-30 | 1.600 | <mark>Por verificar</mark> |
+| Trip Mine | 1.000 | Fuera del edificio central |
+| Granadas de fragmentación | 250 | Edificio central, planta alta |
+
+Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
+
+### Caja misteriosa
+
+Cada tirada cuesta 950 y te da al azar una de estas: L-CAR 9, Vesper, VMP, Kuda, Pharo, Weevil, Bootlegger, MP40, PPSh-41, AK-74u, ICR-1, KN-44, M8A7, Sheiva, HVK-30, Man-O-War, STG-44, MX Garand, KRM-262, Argus, 205 Brecci, Haymaker 12, BRM, Dingo, 48 Dredge, Gorgon, RPK, Locus, Drakon, SVG-100, XM-53, Ray Gun, Ray Gun Mark II, Wunderwaffe DG-2, Annihilator, Monkey Bombs.
 
 ## Misión principal
 
