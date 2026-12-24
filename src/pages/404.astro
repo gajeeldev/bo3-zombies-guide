@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+
+const home = `${import.meta.env.BASE_URL}/`.replace('//', '/');
+const gif = 'https://media.giphy.com/media/rYLl8SLY9t0FG';
+---
+
+<Base title="404: página no encontrada | Guía Zombies BO3" description="Esta página no existe en la guía.">
+  <section class="mx-auto grid max-w-6xl items-center gap-10 px-4 py-12 sm:px-6 sm:py-20 lg:grid-cols-2 lg:gap-14">
+    <div>
+      <p class="font-display text-blood text-8xl leading-none font-bold sm:text-9xl">404</p>
+      <h1 class="font-display mt-4 text-5xl leading-none font-bold text-balance sm:text-6xl">Esta página no sobrevivió a la ronda</h1>
+      <p class="text-ash mt-5 max-w-md text-lg">El enlace está roto o la página cambió de sitio. Vuelve a los mapas o usa «Buscar», arriba.</p>
+      <a href={home} class="bg-bone text-ink mt-8 inline-block rounded px-5 py-3 font-semibold hover:bg-white">Ver todos los mapas</a>
+    </div>
+    <figure>
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset={`${gif}/giphy_s.gif`} />
+        <img src={`${gif}/giphy.webp`} width="288" height="161" alt="Un oficial con gorra militar se ríe a carcajadas, con el subtítulo «evil laughter»" class="h-auto w-full rounded" />
+      </picture>
+      <figcaption class="text-ash mt-2 text-sm">GIF de <a class="hover:text-bone underline" href="https://giphy.com/gifs/call-of-duty-non-disney-cod-zombies-rYLl8SLY9t0FG" rel="noopener">GIPHY</a></figcaption>
+    </figure>
+  </section>
+</Base>
