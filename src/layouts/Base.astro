@@ -28,8 +28,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <Font cssVariable="--font-public" preload />
   </head>
   <body class="bg-ink text-bone font-body min-h-dvh antialiased">
-    <a href="#contenido" class="bg-bone text-ink sr-only z-10 px-4 py-2 focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Ir al contenido</a>
-    <header class="border-line border-b">
+    <a href="#contenido" class="bg-bone text-ink sr-only z-20 px-4 py-2 focus:not-sr-only focus:fixed focus:top-3 focus:left-3">Ir al contenido</a>
+    <header id="cabecera" class="border-line bg-ink not-has-[:focus-visible]:data-hidden:-translate-y-full sticky top-0 z-10 border-b transition-transform duration-200 motion-reduce:transition-none">
       <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
         <a href={home} class="font-display py-4 text-xl sm:text-2xl leading-none font-bold">Guía Zombies BO3</a>
         <nav aria-label="Principal" class="text-ash flex items-center gap-3 text-sm sm:gap-5">
@@ -45,5 +45,21 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         Guía hecha por fans, sin relación con Activision ni Treyarch. Call of Duty y sus mapas pertenecen a sus dueños.
       </p>
     </footer>
+    <script>
+      const header = document.querySelector<HTMLElement>('#cabecera')!;
+      let last = scrollY;
+      addEventListener(
+        'scroll',
+        () => {
+          // El rebote de iOS da posiciones negativas.
+          const y = Math.max(0, scrollY);
+          // Ignora temblores de pocos píxeles, salvo al llegar arriba del todo.
+          if (y > header.offsetHeight && Math.abs(y - last) < 8) return;
+          header.toggleAttribute('data-hidden', y > last && y > header.offsetHeight);
+          last = y;
+        },
+        { passive: true },
+      );
+    </script>
   </body>
 </html>

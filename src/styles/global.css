@@ -21,6 +21,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    /* Hueco para el nav, que puede estar a la vista al saltar a un ancla. */
+    scroll-padding-top: 3.5rem;
     color-scheme: dark;
   }
   :focus-visible {
