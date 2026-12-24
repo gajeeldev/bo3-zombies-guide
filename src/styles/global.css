@@ -11,6 +11,13 @@
   --font-body: var(--font-public);
 }
 
+/* Transición nativa entre páginas; los navegadores sin soporte navegan como siempre. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;

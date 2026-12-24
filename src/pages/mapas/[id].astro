@@ -29,7 +29,7 @@ const facts = [
   <article class="mx-auto max-w-6xl px-4 sm:px-6" style={`--accent:${data.accent}`}>
     <header class="py-12 sm:py-16">
       <div class="text-(--accent)"><Tally n={data.order} /></div>
-      <h1 class="font-display mt-5 text-6xl leading-[0.9] font-bold text-balance sm:text-8xl">{data.title}</h1>
+      <h1 style={`view-transition-name:mapa-${map.id}`} class="font-display mt-5 w-fit text-6xl leading-[0.9] font-bold text-balance sm:text-8xl">{data.title}</h1>
       <p class="text-ash mt-3">{data.game}</p>
       <p class="mt-5 max-w-2xl text-lg">{data.summary}</p>
       <dl class="border-line mt-10 grid gap-x-8 gap-y-6 border-t pt-6 sm:grid-cols-2 lg:grid-cols-4">
