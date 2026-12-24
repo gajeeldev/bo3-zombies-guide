@@ -34,6 +34,49 @@
   }
 }
 
+/* Buscador: entra y sale con transición, y los resultados nuevos aparecen escalonados. */
+@media (prefers-reduced-motion: no-preference) {
+  #busqueda,
+  #busqueda::backdrop {
+    opacity: 0;
+    transition:
+      opacity 0.18s ease-in,
+      transform 0.18s ease-in,
+      overlay 0.18s allow-discrete,
+      display 0.18s allow-discrete;
+  }
+  #busqueda {
+    transform: translateY(-1rem) scale(0.97);
+  }
+  #busqueda[open],
+  #busqueda[open]::backdrop {
+    opacity: 1;
+    transition-duration: 0.25s;
+    transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  #busqueda[open] {
+    transform: none;
+  }
+  @starting-style {
+    #busqueda[open],
+    #busqueda[open]::backdrop {
+      opacity: 0;
+    }
+    #busqueda[open] {
+      transform: translateY(-1rem) scale(0.97);
+    }
+  }
+  .resultado-nuevo {
+    animation: resultado 0.22s ease-out backwards;
+  }
+  @keyframes resultado {
+    from {
+      opacity: 0;
+      transform: translateY(0.5rem);
+    }
+  }
+}
+
 /* Texto de las guías: viene de Markdown, así que se estiliza por etiqueta. */
 @layer components {
   .guide {
