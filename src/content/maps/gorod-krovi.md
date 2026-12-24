@@ -8,11 +8,23 @@ quest: Love and War
 players: 1 a 4
 power: Interruptor en Dragon Command
 pack: Tres circuitos y un viaje en dragón
+zones:
+  - { id: start, name: "Belinski Square", at: [1, 0], text: "Plaza inicial, con Quick Revive." }
+  - { id: store, name: "Department Store", at: [1, 1], text: "Grandes almacenes de varias plantas. Es la única salida del inicio y abre paso a los dos lados." }
+  - { id: inf, name: "Infirmary", at: [0, 2], text: "Enfermería, con Stamin-Up encima. Un puente con energía la une también con la Armory." }
+  - { id: ops, name: "Operations Bunker", at: [1, 2], text: "Búnker con la máquina de los circuitos, la caja fuerte y la mesa del escudo." }
+  - { id: arm, name: "Armory", at: [2, 2], text: "Armería, con el control del puente." }
+  - { id: tank, name: "Tank Factory", at: [0, 3], text: "Fábrica de tanques, con Double Tap. Tiene plataforma de dragón." }
+  - { id: dragon, name: "Dragon Command", at: [1, 3], text: "Centro de mando de S.O.P.H.I.A. Tiene plataforma de dragón." }
+  - { id: supply, name: "Supply Depot", at: [2, 3], text: "Depósito con el tren y Speed Cola. Tiene plataforma de dragón." }
+  - { id: hatch, name: "Hatchery", at: [1, 4], text: "Criadero con Pack-a-Punch. Solo se llega volando en dragón." }
+paths: [start-store, store-inf, store-arm, store-ops, ops-inf, ops-arm, inf-dragon, arm-dragon, inf-tank, arm-supply, dragon~hatch, tank~hatch, supply~hatch]
 sources:
   - { name: "Accelerated Ideas: misión principal", url: "https://www.accelerated-ideas.com/news/zombies-gorod-krovi-all-easter-eggs-steps.aspx" }
   - { name: "Accelerated Ideas: secretos", url: "https://www.accelerated-ideas.com/news/zombies-gorod-krovi-side-easter-eggs.aspx" }
   - { name: "Accelerated Ideas: escudo", url: "https://www.accelerated-ideas.com/news/zombies-gorod-krovi-dragon-shield-zombie-shield-part.aspx" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-3/gorod-krovi/" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Gorod_Krovi" }
 ---
 
 ## Preparación

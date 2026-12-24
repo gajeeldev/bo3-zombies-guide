@@ -8,10 +8,22 @@ quest: Time Travel Will Tell
 players: 4 para la misión
 power: Dos interruptores en la mina
 pack: Placas de presión y escalera de 60 segundos
+zones:
+  - { id: start, name: "Inicio", at: [1, 0], text: "Pie del templo, con Quick Revive." }
+  - { id: pap, name: "Pack-a-Punch", at: [0, 0], text: "Lo alto del templo. La escalera aparece al pisar las placas de presión." }
+  - { id: mine, name: "Entrada de la mina", at: [0, 1], text: "Lado de la vagoneta, con una de las placas de presión." }
+  - { id: mud, name: "Sala de barro", at: [2, 1], text: "Laberinto cuyas paredes suben y bajan al pisar las placas." }
+  - { id: tunnels, name: "Túneles de la mina", at: [0, 2], text: "Cuevas que bajan hacia la energía." }
+  - { id: bridge, name: "Puente de cuerda", at: [2, 2], text: "Paso de madera entre la sala de barro y la cascada." }
+  - { id: power, name: "Sala de energía", at: [0, 3], text: "Los dos interruptores, debajo del inicio." }
+  - { id: water, name: "Cuevas del agua", at: [1, 3], text: "Galería entre la cascada y la energía." }
+  - { id: fall, name: "Cascada", at: [2, 3], text: "Estanque bajo la cascada, con Mule Kick. Se baja por el túnel del puente." }
+paths: [start~pap, start-mine, start-mud, mine-tunnels, tunnels-power, mud-bridge, bridge-fall, fall-water, water-power]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/BO1/shangri_la/shangri_la_guide?version=bo3" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/shangri-la/" }
   - { name: "Accelerated Ideas: Shangri-La", url: "https://www.accelerated-ideas.com/news/shangrila-easter-egg-steps-zombies-chronicles-dlc-5.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Shangri-La" }
 ---
 
 ## Preparación

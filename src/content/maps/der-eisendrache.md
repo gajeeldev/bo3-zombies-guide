@@ -8,11 +8,26 @@ quest: My Brother's Keeper
 players: 1 a 4
 power: Interruptor en la Armory, junto a Stamin-Up
 pack: Toca dos de sus tres piezas
+zones:
+  - { id: start, name: "Gondola Station", at: [1.5, 0], text: "Estación del teleférico, donde empieza la partida." }
+  - { id: gate, name: "Gatehouse", at: [0, 1], text: "Caseta de la entrada, con Double Tap y mesa de fabricación." }
+  - { id: trophy, name: "Trophy Room", at: [3, 1], text: "Sala circular bajo la torre del reloj, con la KRM-262." }
+  - { id: lower, name: "Lower Courtyard", at: [0, 2], text: "Patio inferior, entre la Gatehouse y los cuarteles." }
+  - { id: under, name: "Undercroft", at: [1.5, 2], text: "Cripta de la pirámide, la baja gravedad y el teletransportador que lleva a la zona del cohete." }
+  - { id: upper, name: "Upper Courtyard", at: [3, 2], text: "Patio superior, con la Kuda y una plataforma de aterrizaje." }
+  - { id: bastion, name: "Bastion", at: [0, 3], text: "Muralla con la trampa Death Ray. Su Wundersphere lleva a la zona del cohete." }
+  - { id: living, name: "Living Quarters", at: [1, 3], text: "Dormitorios, con la KN-44 y la habitación de Samantha cerca." }
+  - { id: church, name: "Church", at: [2, 3], text: "Iglesia, con la sala Mission Control, uno de los dragones y mesa de fabricación." }
+  - { id: clock, name: "Clocktower", at: [3, 3], text: "Torre del reloj. Se sube desde el patio superior." }
+  - { id: rocket, name: "Rocket Pad", at: [0, 4], text: "Plataforma del cohete, al pie de la montaña. Se llega por el teletransportador o por la Wundersphere." }
+  - { id: armory, name: "Armory", at: [1, 4], text: "Armería con el interruptor de energía y Stamin-Up. Con energía se puede salir por los tejados hasta el Bastion." }
+paths: [start-gate, start-trophy, start-under, gate-lower, lower-under, lower-living, lower-bastion, trophy-upper, upper-clock, upper-church, church-under, church-armory, living-armory, bastion-armory, bastion~rocket]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/BO3/der_eisendrache/der_eisendrache_guide" }
   - { name: "Brand Andrew: Der Eisendrache", url: "https://brand-andrew.github.io/BO3/DE.html" }
   - { name: "SegmentNext: arcos", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/der-eisendrache/ancient-bow-upgrades" }
   - { name: "Accelerated Ideas: Wrath of the Ancients", url: "https://www.accelerated-ideas.com/news/zombies-der-eisendrache-how-to-get-wrath-of-the-ancients.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Der_Eisendrache" }
 ---
 
 ## Preparación

@@ -8,6 +8,18 @@ quest: Little Lost Girl
 players: 1 a 4; muy difícil en solitario
 power: Seis generadores
 pack: Los seis generadores activos
+zones:
+  - { id: g1, name: "Inicio (generador 1)", at: [1, 0], text: "Trincheras iniciales." }
+  - { id: g3, name: "Generador 3", at: [0, 1], text: "Trinchera de Speed Cola. El túnel del fuego está en este lado, cerca del inicio." }
+  - { id: work, name: "Workshop", at: [1, 1], text: "Taller de dos plantas entre los generadores 2 y 3." }
+  - { id: g2, name: "Tank Station (generador 2)", at: [2, 1], text: "Estación del tanque, que viaja hasta la iglesia y vuelve." }
+  - { id: nml, name: "Tierra de nadie", at: [1, 2], text: "Campo de barro abierto que cruzan los tres robots." }
+  - { id: g5, name: "Generador 5", at: [0, 3], text: "Zona de Stamin-Up, con el túnel del rayo." }
+  - { id: dig, name: "Excavación", at: [1, 3], text: "Montículo central. Arriba está Pack-a-Punch y debajo, la cámara de los bastones." }
+  - { id: g4, name: "Generador 4", at: [2, 3], text: "Zona abierta, con el túnel del viento." }
+  - { id: g6, name: "Iglesia (generador 6)", at: [1, 4], text: "Iglesia de dos plantas, con el túnel del hielo y la otra parada del tanque." }
+  - { id: crazy, name: "Crazy Place", at: [1, 5], text: "Dimensión de los cuatro pedestales. Se entra por los portales de los cuatro túneles, incluido el del fuego." }
+paths: [g1-g3, g1-g2, g3-work, work-g2, g3-nml, g2-nml, nml-g5, nml-g4, nml-dig, dig-g6, g5-g6, g4-g6, g6~crazy, g5~crazy, g4~crazy]
 sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-2/origins/" }
   - { name: "Accelerated Ideas: misión principal", url: "https://www.accelerated-ideas.com/news/all-easter-egg-steps--black-ops-2-origins-zombies.aspx" }
@@ -16,6 +28,7 @@ sources:
   - { name: "Accelerated Ideas: bastón de rayo", url: "https://www.accelerated-ideas.com/news/origins-lightning-staff-upgrade-steps-zombies-chronicles.aspx" }
   - { name: "Accelerated Ideas: bastón de viento", url: "https://www.accelerated-ideas.com/news/origins-wind-staff-upgrade-steps-zombies-chronicles.aspx" }
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-2/maps/origins/easter-egg" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Origins" }
 ---
 
 ## Preparación

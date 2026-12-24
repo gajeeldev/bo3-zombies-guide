@@ -8,10 +8,22 @@ quest: No tiene; solo secretos
 players: 1 a 4
 power: Interruptor en la sala central
 pack: No hay máquina
+zones:
+  - { id: ger, name: "Inicio alemán", at: [0, 0], text: "Sala de Juggernog. La puerta eléctrica que da al otro inicio se abre con la energía." }
+  - { id: usa, name: "Inicio americano", at: [2, 0], text: "Sala de Quick Revive." }
+  - { id: lbal, name: "Balcón izquierdo", at: [0, 1], text: "Ala alemana, con Double Tap y una trampa eléctrica." }
+  - { id: back, name: "Sala trasera", at: [1, 1], text: "Cuarto pequeño del lado americano, sin otra salida." }
+  - { id: hall, name: "Pasillo derecho", at: [2, 1], text: "Ala americana, con una escalera hacia el balcón." }
+  - { id: lup, name: "Planta alta izquierda", at: [0, 2], text: "Última sala del ala alemana antes de la energía." }
+  - { id: rbal, name: "Balcón derecho", at: [2, 2], text: "Ala americana, con la otra trampa eléctrica." }
+  - { id: power, name: "Sala de energía", at: [1, 3], text: "Fondo del edificio, donde se juntan las dos alas. Tiene el interruptor." }
+  - { id: rup, name: "Planta alta derecha", at: [2, 3], text: "Última sala del ala americana, con Speed Cola." }
+paths: [ger-usa, ger-lbal, lbal-lup, lup-power, usa-back, usa-hall, hall-rbal, rbal-rup, rup-power]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/verruckt/verruckt_guide" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/verruckt/" }
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Verr%C3%BCckt" }
 ---
 
 ## Preparación

@@ -8,10 +8,20 @@ quest: Casimir Mechanism
 players: 4 para la misión
 power: Interruptor en lo alto del edificio central
 pack: Tres módulos lunares y un cohete
+zones:
+  - { id: start, name: "Centrifuge Room", at: [1, 0], text: "Sala inicial de la centrifugadora. Aquí vuelven los tres módulos lunares." }
+  - { id: speed, name: "Speed Cola (módulo Б)", at: [0, 1], text: "Primera estación de módulo lunar, saliendo por el túnel de acceso." }
+  - { id: base, name: "Patio de la base", at: [1, 1], text: "Exterior que reparte hacia la energía, la zona de lanzamiento y Widow's Wine." }
+  - { id: power, name: "Sala de energía", at: [2, 1], text: "Edificio central. El interruptor y el botón del cohete están en el último piso." }
+  - { id: stamin, name: "Stamin-Up (módulo Ф)", at: [0, 2], text: "Estación de la zona de almacenes." }
+  - { id: launch, name: "Zona de lanzamiento", at: [1, 2], text: "Base del cohete, con la sala de Pack-a-Punch." }
+  - { id: widow, name: "Widow's Wine (módulo Д)", at: [2, 2], text: "Estación exterior. También se llega desde el tejado del edificio de energía." }
+paths: [start-speed, start-base, speed-base, speed-stamin, base-power, base-launch, base-widow, power-widow]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/BO1/ascension/ascension_guide?version=bo3" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/ascension/" }
   - { name: "Accelerated Ideas: Ascension", url: "https://www.accelerated-ideas.com/news/ascension-easter-egg-steps-zombies-chronicles-black.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Ascension" }
 ---
 
 ## Preparación

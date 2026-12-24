@@ -8,11 +8,23 @@ quest: For the Good of All
 players: 1 a 4
 power: Cuatro Corruption Engines, 500 puntos cada uno
 pack: Dentro del Apothicon
+zones:
+  - { id: start, name: "Inicio", at: [1, 0], text: "La casa de Samantha. La puerta izquierda va hacia Origins y la derecha, hacia Shangri-La." }
+  - { id: ori, name: "Origins", at: [0, 1], text: "Trincheras, generador 3 y el montículo de la excavación, con un túnel debajo." }
+  - { id: shang, name: "Shangri-La", at: [2, 1], text: "Fragmento del templo, con cinco ventanas." }
+  - { id: mob, name: "Mob of the Dead", at: [0, 2], text: "Bloque de celdas, cafetería y enfermería, con un Corruption Engine." }
+  - { id: nacht, name: "Nacht der Untoten", at: [1, 2], text: "Centro del mapa, con Juggernog y la mesa del escudo. Sus portales se abren con los Corruption Engines." }
+  - { id: de, name: "Der Eisendrache", at: [2, 2], text: "La Undercroft con su baja gravedad y un Corruption Engine." }
+  - { id: apo, name: "Apothicon", at: [1, 3], text: "Interior del monstruo volador, con Pack-a-Punch. Sus salidas llevan al inicio, Mob of the Dead, Verrückt y Der Eisendrache." }
+  - { id: ver, name: "Verrückt", at: [0, 4], text: "Ala americana del manicomio, con un Corruption Engine." }
+  - { id: kino, name: "Kino der Toten", at: [2, 4], text: "Teatro. En la antigua sala de Pack-a-Punch está Widow's Wine." }
+paths: [start~ori, start~shang, ori-mob, shang-de, mob~ver, ver~kino, kino-de, start~nacht, nacht~mob, nacht~de, nacht~ver, nacht~apo]
 sources:
   - { name: "Brand Andrew: Revelations", url: "https://brand-andrew.github.io/BO3/R.html" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-3/revelations/" }
   - { name: "Accelerated Ideas: secretos", url: "https://www.accelerated-ideas.com/news/zombies-revelations-side-easter-eggs.aspx" }
   - { name: "SegmentNext: escudo", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/revelations/dragon-shield" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Revelations_(Map)" }
 ---
 
 ## Preparación

@@ -8,10 +8,18 @@ quest: No tiene; solo secretos
 players: 1 a 4
 power: No hace falta
 pack: No hay máquina
+zones:
+  - { id: main, name: "Edificio central", at: [1, 1], text: "Inicio de la partida, en la planta alta. Tiene Mule Kick." }
+  - { id: storage, name: "Storage Hut", at: [0, 0], text: "Cabaña del noroeste, la más pequeña." }
+  - { id: comm, name: "Comm Room", at: [2, 0], text: "Cabaña del noreste, con el teléfono de la canción." }
+  - { id: doctor, name: "Doctor's Quarters", at: [0, 2], text: "Cabaña del suroeste. Una tirolina de 1.500 puntos la une con la planta alta del edificio central." }
+  - { id: fishing, name: "Fishing Hut", at: [2, 2], text: "Cabaña del sureste, la más amplia. El camino pasa junto a la trampa Flogger." }
+paths: [main-storage, main-comm, main-doctor, main-fishing]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/shi_no_numa/shi_no_numa_guide" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/shi-no-numa/" }
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Shi_No_Numa" }
 ---
 
 ## Preparación

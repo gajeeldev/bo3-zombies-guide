@@ -8,10 +8,22 @@ quest: Apocalypse Averted
 players: 1 a 4; el final completo exige 4
 power: Sin interruptor; cajas eléctricas en modo bestia
 pack: Cuatro rituales y uno final bajo tierra
+zones:
+  - { id: easy, name: "Easy Street", at: [1, 0], text: "Zona inicial. Aquí están la RK5, la Sheiva y el camión con la Summoning Key." }
+  - { id: junction, name: "Junction", at: [1, 1], text: "Cruce central que reparte hacia los tres distritos." }
+  - { id: rift, name: "Underground", at: [2, 0], text: "Zona subterránea con los pedestales y Pack-a-Punch. También se llega por los portales de los tres distritos." }
+  - { id: canal, name: "Canal District", at: [0, 2], text: "Distrito de los canales. Tiene parada de tranvía." }
+  - { id: water, name: "Waterfront District", at: [1, 2], text: "Distrito del muelle. Tiene parada de tranvía." }
+  - { id: foot, name: "Footlight District", at: [2, 2], text: "Distrito de los teatros. Tiene parada de tranvía; la línea también une Footlight con Canal." }
+  - { id: ruby, name: "Ruby Rabbit", at: [0, 3], text: "Club del distrito Canal. En el último piso está la mesa de ritual de Jack." }
+  - { id: anvil, name: "The Anvil", at: [1, 3], text: "Gimnasio de boxeo de Waterfront. El ritual de Floyd se hace en el ring." }
+  - { id: lace, name: "Black Lace", at: [2, 3], text: "Teatro de variedades de Footlight. El ritual de Jessica se hace en el escenario." }
+paths: [easy-junction, junction-rift, junction-canal, junction-water, junction-foot, canal-ruby, water-anvil, foot-lace, canal~water, water~foot]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/BO3/shadows_of_evil/shadows_of_evil_guide" }
   - { name: "Brand Andrew: Shadows of Evil", url: "https://brand-andrew.github.io/BO3/SOE.html" }
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/shadows-of-evil/easter-egg" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Shadows_of_Evil" }
 ---
 
 ## Preparación

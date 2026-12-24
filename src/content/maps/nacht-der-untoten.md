@@ -8,10 +8,16 @@ quest: No tiene; solo secretos
 players: 1 a 4
 power: No hace falta
 pack: No hay máquina
+zones:
+  - { id: start, name: "Sala inicial", at: [0, 0], text: "Planta baja, con cinco ventanas y Mule Kick." }
+  - { id: help, name: "Sala «Help»", at: [1, 0], text: "Sala de la caja misteriosa. La puerta cuesta 1.000 puntos." }
+  - { id: up, name: "Planta alta", at: [0.5, 1], text: "Dos salas con cuatro ventanas, el armario de francotirador y Der Wunderfizz. Se sube despejando la escalera del inicio o la de «Help»." }
+paths: [start-help, start-up, help-up]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/nacht_der_untoten/nacht_der_untoten_guide" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/world-at-war/nacht-der-untoten/" }
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Nacht_der_Untoten" }
 ---
 
 ## Preparación

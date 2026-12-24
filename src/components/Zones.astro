@@ -1,0 +1,42 @@
+---
+// Esquema de zonas: cada zona ocupa una casilla y las líneas unen sus centros.
+import type { CollectionEntry } from 'astro:content';
+
+const { zones, paths } = Astro.props as Pick<CollectionEntry<'maps'>['data'], 'zones' | 'paths'>;
+const cols = Math.max(...zones.map((z) => z.at[0])) + 1;
+const rows = Math.max(...zones.map((z) => z.at[1])) + 1;
+const links = paths.map((path) => {
+  const [a, b] = path.split(/[-~]/).map((id) => zones.find((z) => z.id === id)!);
+  return { a, b, special: path.includes('~') };
+});
+const neighbours = (id: string) =>
+  links.flatMap(({ a, b, special }) => (a.id === id ? [{ zone: b, special }] : b.id === id ? [{ zone: a, special }] : []));
+---
+
+<h2 id="zonas">Zonas del mapa</h2>
+<figure>
+  <div role="img" aria-label="Esquema de las zonas del mapa. La lista de abajo dice con cuáles conecta cada una." class="relative grid" style={`grid-template-columns:repeat(${cols * 2},minmax(0,1fr));grid-template-rows:repeat(${rows},5rem);max-width:${cols * 12}rem`}>
+    <svg viewBox={`0 0 ${cols} ${rows}`} preserveAspectRatio="none" class="absolute inset-0 size-full" aria-hidden="true">
+      {links.map(({ a, b, special }) => (
+        <line x1={a.at[0] + 0.5} y1={a.at[1] + 0.5} x2={b.at[0] + 0.5} y2={b.at[1] + 0.5} vector-effect="non-scaling-stroke" stroke-width="2" stroke-dasharray={special ? '3 6' : undefined} class={special ? 'stroke-(--accent)' : 'stroke-ash'} />
+      ))}
+    </svg>
+    {zones.map((zone, i) => (
+      <div style={`grid-column:${zone.at[0] * 2 + 1}/span 2;grid-row:${zone.at[1] + 1}`} class:list={['relative m-auto flex min-h-12 w-[calc(100%-0.25rem)] items-center justify-center rounded border px-px py-1 text-center text-[0.6875rem] leading-tight font-semibold sm:w-[calc(100%-1.5rem)] sm:text-sm', i === 0 ? 'text-ink border-(--accent) bg-(--accent)' : 'bg-slab border-line']}>
+        {zone.name}
+      </div>
+    ))}
+  </div>
+  <figcaption class="text-ash mt-3 text-sm">
+    Esquema orientativo, sin escala. La casilla de color es el inicio. Línea continua: paso a pie, aunque haya que abrirlo.
+    {links.some((l) => l.special) && ' Línea de puntos: teletransportador, portal, tirolina u otro transporte.'}
+  </figcaption>
+</figure>
+<ul>
+  {zones.map((zone) => (
+    <li>
+      <strong>{zone.name}:</strong> {zone.text}
+      <span class="text-ash block text-sm">Conecta con {neighbours(zone.id).map(({ zone: z }) => z.name).join(', ')}.</span>
+    </li>
+  ))}
+</ul>

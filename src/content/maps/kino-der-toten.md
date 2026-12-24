@@ -8,10 +8,23 @@ quest: No tiene; solo secretos
 players: 1 a 4
 power: Interruptor detrás del escenario
 pack: Teletransportador del escenario
+zones:
+  - { id: lobby, name: "Lobby", at: [1, 0], text: "Vestíbulo inicial de dos plantas, con la plataforma que enlaza el teletransportador." }
+  - { id: upper, name: "Upper Hall", at: [0, 1], text: "Pasillo superior. Se entra desde lo alto del Lobby." }
+  - { id: lower, name: "Lower Hall", at: [2, 1], text: "Pasillo inferior. Se entra desde la planta baja del Lobby." }
+  - { id: foyer, name: "Foyer", at: [0, 2], text: "Sala de dos alturas, con la MP40 y la Argus." }
+  - { id: theater, name: "Theater", at: [1, 2], text: "Patio de butacas, con el Bowie Knife. Se abre al Lobby y al escenario al dar la energía." }
+  - { id: alley, name: "Alley", at: [2, 2], text: "Callejón exterior, con Double Tap y la VMP." }
+  - { id: dress, name: "Dressing Room", at: [0, 3], text: "Camerinos, con la KN-44." }
+  - { id: stage, name: "Stage", at: [1, 3], text: "Escenario, con el interruptor de energía y el teletransportador." }
+  - { id: storage, name: "Storage Room", at: [2, 3], text: "Cuarto entre el callejón y el escenario." }
+  - { id: proj, name: "Projector Room", at: [1, 4], text: "Sala de proyección con Pack-a-Punch. Solo se llega por el teletransportador." }
+paths: [lobby-upper, upper-foyer, foyer-dress, dress-stage, lobby-lower, lower-alley, alley-storage, storage-stage, stage-theater, theater-lobby, stage~proj]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/BO1/kino_der_toten/kino_der_toten_guide" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/kino-der-toten/" }
   - { name: AllThings.How, url: "https://allthings.how/kino-der-toten-every-side-easter-egg-in-bo1-bo3/" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Kino_der_Toten" }
 ---
 
 ## Preparación

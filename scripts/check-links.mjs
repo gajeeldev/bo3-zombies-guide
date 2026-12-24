@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { search } from '../src/lib/search.ts';
 
 const base = '/bo3-zombies-guide/';
-const sections = ['preparación', 'misión-principal', 'armas-especiales', 'artículos', 'secretos-y-canciones', 'curiosidades', 'fuentes'];
+const sections = ['zonas', 'preparación', 'misión-principal', 'armas-especiales', 'artículos', 'secretos-y-canciones', 'curiosidades', 'fuentes'];
 const pages = globSync('dist/**/*.html');
 const html = Object.fromEntries(pages.map((p) => [p.replaceAll('\\', '/'), readFileSync(p, 'utf8')]));
 const errors = [];

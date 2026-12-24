@@ -8,11 +8,22 @@ quest: Paradoxical Prologue (Fly Trap)
 players: 1 a 4
 power: Interruptor junto al teletransportador C
 pack: Enlaza los tres teletransportadores
+zones:
+  - { id: main, name: "Mainframe", at: [1, 0], text: "Zona inicial, con Pack-a-Punch y la plataforma que enlaza los teletransportadores." }
+  - { id: lab, name: "Animal Testing", at: [0, 1], text: "Laboratorio de la izquierda. Tiene la Kuda y la L-CAR 9." }
+  - { id: bridge, name: "Puente", at: [1, 1], text: "Pasarela alta que une los dos lados." }
+  - { id: garage, name: "Garage", at: [2, 1], text: "Garaje de la derecha. Tiene la KRM-262, la VMP y el horno donde aparece el Annihilator." }
+  - { id: a, name: "Teleporter A", at: [0, 2], text: "Al fondo del lado izquierdo, tras una puerta de 1.250 puntos." }
+  - { id: court, name: "Patio", at: [1, 2], text: "Patio central con el interruptor de energía. Se cae a él desde ambos lados, junto al puente." }
+  - { id: b, name: "Teleporter B", at: [2, 2], text: "Subiendo las escaleras del garaje." }
+  - { id: c, name: "Teleporter C", at: [1, 3], text: "Detrás del patio, tras una puerta de 1.250 puntos. Fuera está el Bowie Knife." }
+paths: [main-lab, main-garage, lab-bridge, bridge-garage, lab-a, garage-b, lab-court, garage-court, court-c]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/der_riese/der_riese_guide?version=remake" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-3/the-giant/" }
   - { name: "Brand Andrew: The Giant", url: "https://brand-andrew.github.io/BO3/TG.html" }
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/the-giant/easter-egg" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/The_Giant" }
 ---
 
 ## Preparación

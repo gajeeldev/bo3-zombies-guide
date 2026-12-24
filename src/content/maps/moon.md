@@ -8,10 +8,22 @@ quest: Cryogenic Slumber Party y Big Bang Theory
 players: 1 a 4 en esta versión
 power: Interruptor frente a la pirámide
 pack: Área 51, disponible desde el inicio
+zones:
+  - { id: area, name: "Área 51", at: [1, 0], text: "Inicio de la partida, en la Tierra. Tiene Pack-a-Punch y una perk que alterna entre Juggernog y Speed Cola." }
+  - { id: recv, name: "Receiving Bay", at: [1, 1], text: "Llegada a la Luna, con los trajes P.E.S., Quick Revive y los paneles de las excavadoras." }
+  - { id: land, name: "Exterior de Receiving Bay", at: [1, 2], text: "Superficie sin aire, con las consolas de Samantha Says. Un elevador te devuelve arriba." }
+  - { id: t6, name: "Túnel 6", at: [0, 3], text: "Camino más corto y barato hacia la energía. La excavadora Pi puede dejarlo sin aire." }
+  - { id: t11, name: "Túnel 11", at: [2, 3], text: "Camino más caro, con Stamin-Up. La excavadora Omicron puede dejarlo sin aire." }
+  - { id: power, name: "Sala de la pirámide", at: [1, 4], text: "Interruptor de energía y pirámide M.P.D., sin aire." }
+  - { id: labs, name: "Laboratorios", at: [1, 5], text: "Tres plantas, con Double Tap abajo y Deadshot arriba. El Hacker puede salir en sus mesas." }
+  - { id: tele, name: "Teleporter (exterior)", at: [0, 6], text: "Zona sin aire con Mule Kick y el teletransportador al Área 51. Un hueco permite caer a la sala de la pirámide." }
+  - { id: bio, name: "Bio-Dome", at: [2, 6], text: "Cúpula con plantas, elevadores de gravedad y Widow's Wine." }
+paths: [area~recv, recv-land, land-t6, land-t11, t6-power, t11-power, power-labs, labs-tele, labs-bio, tele-bio]
 sources:
   - { name: "Accelerated Ideas: Moon", url: "https://www.accelerated-ideas.com/news/moon-easter-egg-steps-zombies-chronicles-dlc-5.aspx" }
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops/moon/" }
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Moon" }
 ---
 
 ## Preparación

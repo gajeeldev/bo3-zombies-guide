@@ -1,6 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Zones from '../../components/Zones.astro';
 import Tally from '../../components/Tally.astro';
 
 export async function getStaticPaths() {
@@ -13,6 +14,7 @@ const { data } = map;
 const { Content, headings } = await render(map);
 const base = `${import.meta.env.BASE_URL}/`.replace('//', '/');
 const toc = [
+  { depth: 2, slug: 'zonas', text: 'Zonas del mapa' },
   ...headings.filter((h) => h.depth <= 3),
   ...(data.videos.length ? [{ depth: 2, slug: 'videos', text: 'Videos' }] : []),
   { depth: 2, slug: 'fuentes', text: 'Fuentes' },
@@ -58,6 +60,7 @@ const facts = [
       </nav>
 
       <div class="guide max-w-3xl">
+        <Zones zones={data.zones} paths={data.paths} />
         <Content />
         {data.videos.length > 0 && <h2 id="videos">Videos</h2>}
         {data.videos.map((video) => (

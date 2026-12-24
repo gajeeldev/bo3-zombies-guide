@@ -8,11 +8,29 @@ quest: Seeds of Doubt
 players: 1 a 4
 power: Agua en los generadores de Lab A y Lab B, y luego el búnker
 pack: Repara tres válvulas inundadas
+zones:
+  - { id: start, name: "Inicio", at: [1.5, 0], text: "Playa inicial. Desde aquí se elige entre la jungla y el pantano." }
+  - { id: crash, name: "Restos del avión", at: [0, 1], text: "Avión estrellado junto a la trampa de hélice, con uno de los altares de las calaveras." }
+  - { id: jungle, name: "Jungla", at: [1, 1], text: "Camino hacia Lab A." }
+  - { id: swamp, name: "Pantano", at: [2, 1], text: "Camino hacia Lab B." }
+  - { id: ruins, name: "Ruinas", at: [3, 1], text: "Ruinas con una cueva subterránea debajo." }
+  - { id: lair, name: "Spider Lair", at: [0, 2], text: "Guarida de las arañas, cerrada con telaraña. Se abre con la KT-4." }
+  - { id: laba, name: "Lab A", at: [1, 2], text: "Laboratorio con uno de los dos generadores y agua azul. Tiene la tirolina." }
+  - { id: labb, name: "Lab B", at: [2, 2], text: "Laboratorio con el otro generador y la jaula eléctrica." }
+  - { id: meteor, name: "Meteorito", at: [3, 2], text: "Zona tras Lab B, con agua verde y la salida de la tubería." }
+  - { id: docks, name: "Docks", at: [0, 3], text: "Muelles, pasada la sala de energía. Tienen otro altar." }
+  - { id: bunker, name: "Búnker", at: [1.5, 3], text: "Instalación subterránea. Se abre al poner en marcha los dos laboratorios." }
+  - { id: aa, name: "AA Platform", at: [3, 3], text: "Plataforma del cañón antiaéreo. Entrando en el búnker, a la derecha y arriba." }
+  - { id: power, name: "Sala de energía", at: [0, 4], text: "A la izquierda del búnker. Hay que bucear para arreglar la turbina." }
+  - { id: pap, name: "Operations Room", at: [1, 4], text: "Sala de operaciones con Pack-a-Punch, inundada hasta que pones las tres válvulas." }
+  - { id: tests, name: "Sala de pruebas", at: [2, 4], text: "Salas con cuerpos colgados y capullos, junto a los túneles inundados." }
+paths: [start-jungle, start-swamp, jungle-crash, jungle-laba, swamp-labb, swamp-ruins, laba-lair, labb-meteor, laba-bunker, labb-bunker, bunker-aa, bunker-power, bunker-pap, bunker-tests, power-docks, laba~docks, bunker~meteor]
 sources:
   - { name: Zombies Codex, url: "https://www.zombiescodex.com/black-ops-3/zetsubou-no-shima/" }
   - { name: "Brand Andrew: Zetsubou No Shima", url: "https://brand-andrew.github.io/BO3/ZNS.html" }
   - { name: "Accelerated Ideas: misión principal", url: "https://www.accelerated-ideas.com/news/zombies-zetsubou-no-shima-all-easter-egg-steps.aspx" }
   - { name: "Accelerated Ideas: Skull of Nan Sapwe", url: "https://www.accelerated-ideas.com/news/zombies-zetsubou-no-shima-how-to-get-the-skull-of-nan.aspx" }
+  - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Zetsubou_No_Shima" }
 ---
 
 ## Preparación
