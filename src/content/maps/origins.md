@@ -62,11 +62,11 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio, generador 1 |
-| Speed Cola | 3.000 | Generador 3 |
-| Juggernog | 2.500 | Generador 4 |
-| Stamin-Up | 2.000 | Generador 5 |
-| Mule Kick | 4.000 | Interior de la Excavación |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio, generador 1 |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Generador 3 |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Generador 4 |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Generador 5 |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Interior de la Excavación |
 | Der Wunderfizz | 1.500 | Un sitio por generador |
 
 Double Tap II, Deadshot Daiquiri, Electric Cherry y Widow's Wine solo salen al azar en Der Wunderfizz; Double Tap II también puede ser premio de los Rituals of the Ancients.

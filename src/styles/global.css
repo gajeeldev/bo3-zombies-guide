@@ -177,6 +177,17 @@
     color: var(--color-ash);
     font-weight: 600;
   }
+  .guide table:has(img) td:first-child {
+    position: relative;
+    padding-left: 2.75rem;
+  }
+  .guide td img {
+    position: absolute;
+    top: 0.4rem;
+    left: 0;
+    width: 2rem;
+    height: 2rem;
+  }
   .guide blockquote {
     padding: 0.9rem 1.1rem;
     background: var(--color-slab);

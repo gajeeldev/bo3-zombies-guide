@@ -68,12 +68,12 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Gondola Station |
-| Double Tap II | 2.000 | Gatehouse |
-| Mule Kick | 4.000 | Túnel que sube de la estación a la Clocktower |
-| Juggernog | 2.500 | Entre la estación y la Undercroft |
-| Speed Cola | 3.000 | Church |
-| Stamin-Up | 2.000 | Armory, junto a la energía |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Gondola Station |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Gatehouse |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Túnel que sube de la estación a la Clocktower |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Entre la estación y la Undercroft |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Church |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Armory, junto a la energía |
 | Der Wunderfizz | 1.500 | Varios sitios |
 
 Electric Cherry, Widow's Wine y Deadshot Daiquiri solo salen al azar en Der Wunderfizz.

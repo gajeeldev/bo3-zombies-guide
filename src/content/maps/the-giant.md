@@ -50,13 +50,13 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Sitio al azar |
-| Juggernog | 2.500 | Sitio al azar |
-| Speed Cola | 3.000 | Sitio al azar |
-| Double Tap II | 2.000 | Sitio al azar |
-| Mule Kick | 4.000 | Sitio al azar |
-| Stamin-Up | 2.000 | Bajo la nieve del inicio, si te toca |
-| Deadshot Daiquiri | 1.500 | Bajo la nieve del inicio, si te toca |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Sitio al azar |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Sitio al azar |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Sitio al azar |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Sitio al azar |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Sitio al azar |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Bajo la nieve del inicio, si te toca |
+| ![](../../assets/perks/deadshot.svg) Deadshot Daiquiri | 1.500 | Bajo la nieve del inicio, si te toca |
 
 Las cinco primeras se reparten entre cinco sitios en cada partida. Bajo la nieve solo hay una de las otras dos, y se libera con un secreto.
 

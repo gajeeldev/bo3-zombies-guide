@@ -48,12 +48,12 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Centrifuge Room |
-| Juggernog | 2.500 | Laboratorios, bajando las escaleras |
-| Speed Cola | 3.000 | Módulo Б |
-| Stamin-Up | 2.000 | Módulo Ф |
-| Widow's Wine | 4.000 | Módulo Д |
-| Mule Kick | 4.000 | Bajo la sala de Speed Cola |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Centrifuge Room |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Laboratorios, bajando las escaleras |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Módulo Б |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Módulo Ф |
+| ![](../../assets/perks/widows-wine.svg) Widow's Wine | 4.000 | Módulo Д |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Bajo la sala de Speed Cola |
 | Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
 
 Double Tap II y Deadshot Daiquiri solo salen al azar en Der Wunderfizz.

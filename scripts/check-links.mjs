@@ -22,6 +22,7 @@ for (const [page, text] of Object.entries(html)) {
     else if (hash && !html[target].includes(`id="${decodeURIComponent(hash)}"`)) errors.push(`${page}: falta el ancla ${url}`);
   }
   if (page.includes('/mapas/')) {
+    if (!/<td><img[^>]+> Quick Revive/.test(text) && !page.includes('nacht')) errors.push(`${page}: faltan los iconos de las bebidas`);
     for (const id of sections) if (!text.includes(` id="${id}"`)) errors.push(`${page}: falta la sección ${id}`);
   }
 }

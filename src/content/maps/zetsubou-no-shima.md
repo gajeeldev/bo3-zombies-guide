@@ -65,13 +65,13 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Avión de carga en solitario; búnker en cooperativo |
-| Juggernog | 2.500 | Búnker en solitario; avión de carga en cooperativo |
-| Speed Cola | 3.000 | Al azar: agua azul, agua verde o avión |
-| Double Tap II | 2.000 | Al azar: agua azul, agua verde o avión |
-| Stamin-Up | 2.000 | Al azar: agua azul, agua verde o avión |
-| Mule Kick | 4.000 | Antes de los túneles inundados del búnker |
-| Widow's Wine | Gratis | Spider Lair, al matar a la araña gigante |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Avión de carga en solitario; búnker en cooperativo |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Búnker en solitario; avión de carga en cooperativo |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Al azar: agua azul, agua verde o avión |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Al azar: agua azul, agua verde o avión |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Al azar: agua azul, agua verde o avión |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Antes de los túneles inundados del búnker |
+| ![](../../assets/perks/widows-wine.svg) Widow's Wine | Gratis | Spider Lair, al matar a la araña gigante |
 
 Electric Cherry y Deadshot Daiquiri no tienen máquina: salen de una botella al azar o de la fruta de una planta.
 

@@ -50,11 +50,11 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Lobby |
-| Juggernog | 2.500 | Theater |
-| Speed Cola | 3.000 | Foyer |
-| Double Tap II | 2.000 | Alley |
-| Mule Kick | 4.000 | Upper Hall, junto a la puerta del Foyer |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Lobby |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Theater |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Foyer |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Alley |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Upper Hall, junto a la puerta del Foyer |
 | Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
 
 Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.

@@ -50,13 +50,13 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio |
-| Juggernog | 2.500 | Nacht der Untoten |
-| Double Tap II | 2.000 | Origins, junto al generador 3 |
-| Mule Kick | 4.000 | Mob of the Dead |
-| Speed Cola | 3.000 | Verrückt, planta baja |
-| Stamin-Up | 2.000 | Shangri-La |
-| Widow's Wine | 4.000 | Kino der Toten |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Nacht der Untoten |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Origins, junto al generador 3 |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Mob of the Dead |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Verrückt, planta baja |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Shangri-La |
+| ![](../../assets/perks/widows-wine.svg) Widow's Wine | 4.000 | Kino der Toten |
 | Der Wunderfizz | 1.500 | Kino, Verrückt u Origins |
 
 ### Armas de pared

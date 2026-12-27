@@ -51,12 +51,12 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Belinski Square |
-| Juggernog | 2.500 | Department Store, segunda planta |
-| Mule Kick | 4.000 | Operations Bunker |
-| Stamin-Up | 2.000 | Infirmary, planta alta |
-| Double Tap II | 2.000 | Tank Factory |
-| Speed Cola | 3.000 | Supply Depot, balcón |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Belinski Square |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Department Store, segunda planta |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Operations Bunker |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Infirmary, planta alta |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Tank Factory |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Supply Depot, balcón |
 | Der Wunderfizz | 1.500 | Supply Depot, Dragon Command o tercera planta de Department Store |
 
 Deadshot Daiquiri, Electric Cherry y Widow's Wine no tienen máquina: salen de Der Wunderfizz, de una botella al azar o de las pruebas de las lápidas.

@@ -71,13 +71,13 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Easy Street, a la derecha de la RK5 |
-| Stamin-Up | 2.000 | Junction |
-| Juggernog | 2.500 | Canal, Waterfront o Footlight, al azar |
-| Speed Cola | 3.000 | Canal, Waterfront o Footlight, al azar |
-| Double Tap II | 2.000 | Canal, Waterfront o Footlight, al azar |
-| Mule Kick | 4.000 | Underground |
-| Widow's Wine | 4.000 | Underground |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Easy Street, a la derecha de la RK5 |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Junction |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Canal, Waterfront o Footlight, al azar |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Canal, Waterfront o Footlight, al azar |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Canal, Waterfront o Footlight, al azar |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Underground |
+| ![](../../assets/perks/widows-wine.svg) Widow's Wine | 4.000 | Underground |
 
 ### Armas de pared
 

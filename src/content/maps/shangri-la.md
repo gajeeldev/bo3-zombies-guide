@@ -49,14 +49,14 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio |
-| Juggernog | 2.500 | Junto a la sala de barro o a la mina, al azar |
-| Speed Cola | 3.000 | El sitio que deja libre Juggernog |
-| Double Tap II | 2.000 | Túneles, al azar entre cuatro sitios |
-| Stamin-Up | 2.000 | Túneles, al azar entre cuatro sitios |
-| Deadshot Daiquiri | 1.500 | Túneles, al azar entre cuatro sitios |
-| Widow's Wine | 4.000 | Túneles, al azar entre cuatro sitios |
-| Mule Kick | 4.000 | Cascada |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Inicio |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Junto a la sala de barro o a la mina, al azar |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | El sitio que deja libre Juggernog |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Túneles, al azar entre cuatro sitios |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Túneles, al azar entre cuatro sitios |
+| ![](../../assets/perks/deadshot.svg) Deadshot Daiquiri | 1.500 | Túneles, al azar entre cuatro sitios |
+| ![](../../assets/perks/widows-wine.svg) Widow's Wine | 4.000 | Túneles, al azar entre cuatro sitios |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Cascada |
 
 ### Armas de pared
 

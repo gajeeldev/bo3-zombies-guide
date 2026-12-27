@@ -49,14 +49,14 @@ Todos los precios son en puntos.
 
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
-| Quick Revive | 500 en solitario, 1.500 en cooperativo | Receiving Bay |
-| Juggernog | 2.500 | Área 51, por turnos con Speed Cola |
-| Speed Cola | 3.000 | Área 51, por turnos con Juggernog |
-| Stamin-Up | 2.000 | Túnel 11 |
-| Double Tap II | 2.000 | Laboratorios, planta baja |
-| Deadshot Daiquiri | 1.500 | Laboratorios, planta alta |
-| Mule Kick | 4.000 | Teleporter (exterior) |
-| Widow's Wine | 4.000 | Bio-Dome |
+| ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Receiving Bay |
+| ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Área 51, por turnos con Speed Cola |
+| ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Área 51, por turnos con Juggernog |
+| ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Túnel 11 |
+| ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Laboratorios, planta baja |
+| ![](../../assets/perks/deadshot.svg) Deadshot Daiquiri | 1.500 | Laboratorios, planta alta |
+| ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Teleporter (exterior) |
+| ![](../../assets/perks/widows-wine.svg) Widow's Wine | 4.000 | Bio-Dome |
 
 ### Armas de pared
 

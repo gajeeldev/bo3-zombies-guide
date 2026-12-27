@@ -2,7 +2,7 @@ import { getCollection, render } from 'astro:content';
 import { normalize, type Entry } from '../lib/search';
 
 const base = `${import.meta.env.BASE_URL}/`.replace('//', '/');
-const wordsOf = (text: string) => [...new Set(normalize(text.replace(/<[^>]+>/g, ' ')).split(' '))].join(' ');
+const wordsOf = (text: string) => [...new Set(normalize(text.replace(/<[^>]+>|!\[.*?\]\(.*?\)/g, ' ')).split(' '))].join(' ');
 
 export async function GET() {
   const maps = (await getCollection('maps')).sort((a, b) => a.data.order - b.data.order);
