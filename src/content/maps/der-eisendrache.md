@@ -168,6 +168,8 @@ Los cuatro arcos mejorados acaban igual: pon la flecha reforjada en su caja de l
 
 ### Storm Bow (rayo)
 
+![Ilustración del Storm Bow, azul](../../assets/bows/storm-bow.svg)
+
 1. Dispara cargado a la veleta de la torre del Death Ray y recoge la flecha.
 2. Enciende tres hogueras exteriores con disparos cargados: detrás de la Clocktower, en la montaña lejana tras el Wunderfizz y en la colina de la zona del cohete.
 3. Con baja gravedad, corre por los cinco paneles de viento de la Undercroft **sin tocar el suelo**.
@@ -175,6 +177,8 @@ Los cuatro arcos mejorados acaban igual: pon la flecha reforjada en su caja de l
 5. Interactúa con la pared bajo la veleta para recoger la flecha reforjada.
 
 ### Wolf Bow (lobo)
+
+![Ilustración del Wolf Bow, dorado y verde](../../assets/bows/wolf-bow.svg)
 
 1. Interactúa con los cuatro cuadros en este orden: rey en el trono, a caballo hacia la batalla, luchando contra los Apothicons y muerto con flechas. Los sitios cambian en cada partida: sala de la KRM-262, Clocktower, piso alto de la Church y cuarto de Samantha.
 2. Recoge la flecha rota de la pared que se abre en la Undercroft, al pie de las escaleras.
@@ -184,6 +188,8 @@ Los cuatro arcos mejorados acaban igual: pon la flecha reforjada en su caja de l
 6. Con baja gravedad, corre por la pared que mira el lobo y dispara al símbolo sin tocar el suelo. Aterriza en la plataforma y coloca los huesos.
 
 ### Void Bow (vacío)
+
+![Ilustración del Void Bow, morado](../../assets/bows/void-bow.svg)
 
 1. Dispara al símbolo morado sobre la puerta de la Gatehouse y recoge la flecha.
 2. En la sala redonda bajo la Clocktower, mata a un zombie **con el golpe del arco** sobre la baldosa morada. Interactúa con la urna.
@@ -195,6 +201,8 @@ Los cuatro arcos mejorados acaban igual: pon la flecha reforjada en su caja de l
 8. En la sala de la urna, dispara a los símbolos del suelo en el orden que dijo la urna. Recoge la flecha.
 
 ### Fire Bow (fuego)
+
+![Ilustración del Fire Bow, rojo con bandas amarillas](../../assets/bows/fire-bow.svg)
 
 1. En lo alto de la Clocktower, dispara al símbolo de la pared y recoge la flecha.
 2. Espera una prueba del cohete en el túnel. Al abrirse las puertas, dispara a la roca naranja sobre la VMP antes de unos siete segundos.

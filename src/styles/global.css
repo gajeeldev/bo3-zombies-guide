@@ -188,6 +188,15 @@
     width: 2rem;
     height: 2rem;
   }
+  .guide p > img {
+    float: right;
+    width: clamp(6rem, 24%, 10rem);
+    height: auto;
+    margin-left: 1rem;
+  }
+  .guide :is(h2, h3) {
+    clear: both;
+  }
   .guide blockquote {
     padding: 0.9rem 1.1rem;
     background: var(--color-slab);
