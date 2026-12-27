@@ -45,23 +45,6 @@ Las placas pueden estar frente a Quick Revive, al pie del puente de cuerda, entr
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Inicio → Entrada de la mina | 750 |
-| Inicio → Sala de barro | 750 |
-| Entrada de la mina → Túneles de la mina | 1.000 |
-| Puerta entre los túneles de la mina | 1.000 |
-| Túneles de la mina → Sala de energía | 1.250 |
-| Puente de cuerda → Cascada | 1.000 |
-| Cascada → Cuevas del agua | 1.000 |
-| Cuevas del agua → Sala de energía | 1.250 |
-
-Hay otro paso entre los túneles y las Cuevas del agua del que no encontré el precio. <mark>Por verificar</mark>
-
-Montar en la vagoneta cuesta 250.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |

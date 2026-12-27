@@ -44,23 +44,6 @@ El interruptor está en el último piso del edificio central.
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Centrifuge Room, planta baja → laboratorios | 750 |
-| Centrifuge Room, balcón → túnel de acceso | 750 |
-| Laboratorios → exterior de la energía | 1.250 |
-| Estación de Speed Cola → Patio de la base | 1.250 |
-| Túnel de acceso → almacenes | 1.000 |
-| Almacenes → estación de Stamin-Up | 1.250 |
-| Patio de la base → Zona de lanzamiento | 1.250 |
-| Sala de energía → tejado | 1.000 |
-| Tejado → pasarela | 1.250 |
-| Pasarela → estación de Widow's Wine | 1.250 |
-
-Cada viaje en módulo lunar cuesta 250.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |

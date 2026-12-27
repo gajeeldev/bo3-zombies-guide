@@ -38,17 +38,6 @@ Las perks se reparten al azar entre las cabañas en cada partida. Ábrelas de un
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Escaleras del edificio central | 1.000 |
-| Valla de la planta alta | 1.000 |
-| Camino hacia cada cabaña (son cuatro) | 1.000 |
-| Puerta de cada cabaña (son cuatro) | 750 |
-
-Llegar a una cabaña cuesta 1.750 puntos desde la planta baja. La tirolina cuesta 1.500.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |

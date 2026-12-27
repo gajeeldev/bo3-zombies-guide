@@ -25,7 +25,6 @@ sources:
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Moon" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/moon/" }
-  - { name: "Nazi Zombies Wiki", url: "https://nazizombies.fandom.com/wiki/Moon" }
 ---
 
 ## Preparación
@@ -45,24 +44,6 @@ Sal de Receiving Bay por el túnel 6 o el túnel 11 y sigue hasta la sala de la 
 ## Costos
 
 Todos los precios son en puntos.
-
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Receiving Bay → exterior | 750 |
-| Exterior → Túnel 6 | 750 |
-| Puerta interior del Túnel 6 | 1.000 |
-| Túnel 6 → Sala de la pirámide | 1.250 |
-| Exterior → Túnel 11 | 750 |
-| Puerta interior del Túnel 11 | 1.000 |
-| Túnel 11 → Sala de la pirámide | 750 <mark>Por verificar</mark> |
-| Sala de la pirámide → Laboratorios | 750 |
-| Tercera planta de los Laboratorios | 1.000 |
-| Laboratorios → Teleporter (exterior) | 1.000 |
-| Teleporter (exterior) → Bio-Dome | 1.250 <mark>Por verificar</mark> |
-
-La salida de Receiving Bay tiene dos puertas: al comprar una se abren las dos. No encontré el precio del paso directo de los Laboratorios a Bio-Dome. <mark>Por verificar</mark>
 
 ### Bebidas (perks)
 

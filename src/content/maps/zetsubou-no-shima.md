@@ -32,7 +32,6 @@ sources:
   - { name: "Accelerated Ideas: Skull of Nan Sapwe", url: "https://www.accelerated-ideas.com/news/zombies-zetsubou-no-shima-how-to-get-the-skull-of-nan.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Zetsubou_No_Shima" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/zetsubou-no-shima/" }
-  - { name: "Wiki de r/CODZombies", url: "https://www.reddit.com/r/CODZombies/wiki/zetsubou-no-shima" }
 ---
 
 ## Preparación
@@ -61,22 +60,6 @@ Hay agua azul (Lab A), verde (detrás de Lab B) y morada (búnker). Bajo el agua
 ## Costos
 
 Todos los precios son en puntos.
-
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Inicio → Jungla | 500 |
-| Inicio → Pantano | 500 |
-| Zona extra de cada camino | 750 <mark>Por verificar</mark> |
-| Puerta hacia la zona de cada laboratorio | 1.000 <mark>Por verificar</mark> |
-| Búnker | Gratis, con energía en Lab A y Lab B |
-| Búnker → AA Platform | 1.500 <mark>Por verificar</mark> |
-| Escombros de la AA Platform hacia Lab B | 500 |
-
-Las puertas de 1.250 y 1.500 cuestan 250 menos en solitario. No encontré el precio de las demás puertas del búnker. <mark>Por verificar</mark>
-
-La tirolina cuesta 250 y la tubería, 500.
 
 ### Bebidas (perks)
 

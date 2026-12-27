@@ -30,7 +30,6 @@ sources:
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-2/maps/origins/easter-egg" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Origins" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/origins/" }
-  - { name: "Game Creation Blueprint (Black Ops 2)", url: "https://gamecreationblueprint.blogspot.com/2017/04/the-ultimate-guide-to-black-ops-2.html" }
 ---
 
 ## Preparación
@@ -58,22 +57,6 @@ Recoge una y cava en los montones de tierra. Da armas, potenciadores y piezas.
 ## Costos
 
 Todos los precios son en puntos.
-
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Inicio → trinchera del generador 2 | 750 |
-| Inicio → trinchera del generador 3 | 750 |
-| Segunda puerta de cada trinchera | 1.000 <mark>Por verificar</mark> |
-| Entrada al Workshop | 1.250 <mark>Por verificar</mark> |
-| Workshop → Tierra de nadie | 1.500 <mark>Por verificar</mark> |
-| Barrera de la iglesia | 1.500 <mark>Por verificar</mark> |
-| Excavación | 2.500 <mark>Por verificar</mark> |
-
-En solitario, cada puerta de 750 o más cuesta 250 menos. Los precios marcados vienen de una guía de la versión de Black Ops 2, y no encontré el de los escombros del generador 5.
-
-Activar un generador cuesta 200 por jugador y montar en el tanque, 500.
 
 ### Bebidas (perks)
 

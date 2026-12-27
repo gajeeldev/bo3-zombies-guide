@@ -10,7 +10,7 @@ power: No hace falta
 pack: No hay máquina
 zones:
   - { id: start, name: "Sala inicial", at: [0, 0], text: "Planta baja, con cinco ventanas y Mule Kick." }
-  - { id: help, name: "Sala «Help»", at: [1, 0], text: "Sala de la caja misteriosa. La puerta cuesta 1.000 puntos." }
+  - { id: help, name: "Sala «Help»", at: [1, 0], text: "Sala de la caja misteriosa." }
   - { id: up, name: "Planta alta", at: [0.5, 1], text: "Dos salas con cuatro ventanas, el armario de francotirador y Der Wunderfizz. Se sube despejando la escalera del inicio o la de «Help»." }
 paths: [start-help, start-up, help-up]
 sources:
@@ -34,14 +34,6 @@ La sala de la caja misteriosa se abre por 1.000 puntos. Desde ahí o desde el in
 ## Costos
 
 Todos los precios son en puntos.
-
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Sala inicial → Sala «Help» | 1.000 |
-| Sala inicial → Planta alta | 1.000 |
-| Sala «Help» → Planta alta | 1.000 |
 
 ### Bebidas (perks)
 
@@ -87,7 +79,7 @@ Para aguantar muchas rondas:
 
 ### Caja misteriosa
 
-Está en la sala «Help», al otro lado de la puerta de 1.000 puntos. De ella salen la **Ray Gun** y las demás armas potentes.
+Está en la sala «Help», al otro lado de la puerta. De ella salen la **Ray Gun** y las demás armas potentes.
 
 ### Armario de francotirador
 

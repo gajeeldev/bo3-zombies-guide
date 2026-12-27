@@ -47,24 +47,6 @@ Entra en Dragon Command y acciona el interruptor de la planta baja, junto a la g
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Belinski Square → Department Store | 500 |
-| Department Store, tercera planta | 750 |
-| Tercera planta → Infirmary | 1.000 |
-| Tercera planta → Armory | 1.000 |
-| Operations Bunker → Infirmary | 1.000 |
-| Operations Bunker → Armory | 1.000 |
-| Infirmary o Armory → Dragon Command | 1.250 |
-| Entrada a Tank Factory | 1.500 |
-| Entrada a Supply Depot | 1.500 |
-
-En cooperativo cada puerta sube 250 puntos. Tomo los de la tabla como precios en solitario, aunque la guía no lo dice. <mark>Por verificar</mark>
-
-Llamar al dragón para ir a la Hatchery cuesta 500.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |

@@ -46,22 +46,6 @@ Avanza por cualquiera de los dos lados hasta el escenario. El interruptor está 
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Lobby → Upper Hall | 750 |
-| Upper Hall → Foyer | 1.000 |
-| Foyer → Dressing Room | 1.250 |
-| Dressing Room → Stage | 1.250 |
-| Lobby → Lower Hall | 750 |
-| Lower Hall → Alley | 1.000 |
-| Alley → Storage Room | 1.250 |
-| Storage Room → Stage | 1.250 |
-| Theater → Lobby y Stage | Gratis, con la energía |
-
-Llegar a la energía cuesta 4.250 puntos por cualquiera de los dos lados.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |

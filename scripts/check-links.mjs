@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { search } from '../src/lib/search.ts';
 
 const base = '/bo3-zombies-guide/';
-const sections = ['zonas', 'preparación', 'costos', 'puertas', 'bebidas-perks', 'armas-de-pared', 'caja-misteriosa', 'misión-principal', 'armas-especiales', 'artículos', 'secretos-y-canciones', 'curiosidades', 'fuentes'];
+const sections = ['zonas', 'preparación', 'costos', 'bebidas-perks', 'armas-de-pared', 'caja-misteriosa', 'misión-principal', 'armas-especiales', 'artículos', 'secretos-y-canciones', 'curiosidades', 'fuentes'];
 const pages = globSync('dist/**/*.html');
 const html = Object.fromEntries(pages.map((p) => [p.replaceAll('\\', '/'), readFileSync(p, 'utf8')]));
 const errors = [];
@@ -39,7 +39,7 @@ assert.equal(first('arco de rayo'), 'mapas/der-eisendrache/#storm-bow-rayo');
 assert.equal(first('BASTÓNES origins')?.split('#')[0], 'mapas/origins/');
 assert.equal(first('sophia')?.split('#')[0], 'mapas/gorod-krovi/');
 assert.equal(first('moon'), 'mapas/moon/');
-assert.equal(first('puertas kino'), 'mapas/kino-der-toten/#puertas');
+assert.equal(first('bebidas kino'), 'mapas/kino-der-toten/#bebidas-perks');
 assert.deepEqual(search(index, '  ¿?'), []);
 assert.deepEqual(search(index, 'xyzxyz'), []);
 assert.equal(pages.filter((p) => p.includes('mapas')).length, 14, 'deben existir 14 mapas');

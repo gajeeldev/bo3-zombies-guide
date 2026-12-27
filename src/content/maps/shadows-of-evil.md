@@ -67,16 +67,6 @@ Canals, Waterfront y Footlight tienen un portal cada uno, oculto tras una puerta
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Easy Street → Junction | 500 |
-
-No encontré ninguna fuente fiable con el precio de las demás: las puertas de Canal, Waterfront y Footlight y las que hay dentro de cada distrito. <mark>Por verificar</mark>
-
-Las escaleras eléctricas y las puertas con cadenas no cuestan puntos: se abren en forma de Bestia.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |

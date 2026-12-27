@@ -29,7 +29,6 @@ sources:
   - { name: "Accelerated Ideas: Wrath of the Ancients", url: "https://www.accelerated-ideas.com/news/zombies-der-eisendrache-how-to-get-wrath-of-the-ancients.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Der_Eisendrache" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/der-eisendrache/" }
-  - { name: "SegmentNext: energía", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/der-eisendrache/power" }
 ---
 
 ## Preparación
@@ -64,19 +63,6 @@ Las esferas te lanzan a una zona de aterrizaje. Activa antes la plataforma de de
 ## Costos
 
 Todos los precios son en puntos.
-
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Gondola Station → Gatehouse | 750 |
-| Gatehouse → Lower Courtyard | 1.000 |
-| Escombros azules de Living Quarters | 1.250 |
-| Puerta de la Armory, donde está la energía | 1.500 |
-
-Es la ruta más corta a la energía: 4.500 puntos. No encontré ninguna fuente fiable con el precio de los caminos por Trophy Room, Upper Courtyard, Clocktower, Church y Undercroft. <mark>Por verificar</mark>
-
-Cada viaje en teletransportador o en Wundersphere cuesta 500.
 
 ### Bebidas (perks)
 

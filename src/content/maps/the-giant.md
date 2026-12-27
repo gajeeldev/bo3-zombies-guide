@@ -13,10 +13,10 @@ zones:
   - { id: lab, name: "Animal Testing", at: [0, 1], text: "Laboratorio de la izquierda. Tiene la Kuda y la L-CAR 9." }
   - { id: bridge, name: "Puente", at: [1, 1], text: "Pasarela alta que une los dos lados." }
   - { id: garage, name: "Garage", at: [2, 1], text: "Garaje de la derecha. Tiene la KRM-262, la VMP y el horno donde aparece el Annihilator." }
-  - { id: a, name: "Teleporter A", at: [0, 2], text: "Al fondo del lado izquierdo, tras una puerta de 1.250 puntos." }
+  - { id: a, name: "Teleporter A", at: [0, 2], text: "Al fondo del lado izquierdo, tras una puerta." }
   - { id: court, name: "Patio", at: [1, 2], text: "Patio central con el interruptor de energía. Se cae a él desde ambos lados, junto al puente." }
   - { id: b, name: "Teleporter B", at: [2, 2], text: "Subiendo las escaleras del garaje." }
-  - { id: c, name: "Teleporter C", at: [1, 3], text: "Detrás del patio, tras una puerta de 1.250 puntos. Fuera está el Bowie Knife." }
+  - { id: c, name: "Teleporter C", at: [1, 3], text: "Detrás del patio, tras una puerta. Fuera está el Bowie Knife." }
 paths: [main-lab, main-garage, lab-bridge, bridge-garage, lab-a, garage-b, lab-court, garage-court, court-c]
 sources:
   - { name: MMMrKennedy Zombies Guides, url: "https://mmmrkennedyzombiesguides.pages.dev/games/WAW/der_riese/der_riese_guide?version=remake" }
@@ -25,7 +25,6 @@ sources:
   - { name: SegmentNext, url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/the-giant/easter-egg" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/The_Giant" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/the-giant/" }
-  - { name: "Wiki de r/CODZombies", url: "https://www.reddit.com/r/CODZombies/wiki/the-giant" }
 ---
 
 ## Preparación
@@ -46,21 +45,6 @@ Abre camino hasta el patio del fondo, junto al teletransportador C, y acciona el
 ## Costos
 
 Todos los precios son en puntos.
-
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Mainframe → pasillo izquierdo | 750 |
-| Mainframe → pasillo derecho | 750 |
-| Pasillo izquierdo → Animal Testing | 750 <mark>Por verificar</mark> |
-| Pasillo derecho → Garage | 750 <mark>Por verificar</mark> |
-| Escaleras a la segunda planta, en cada lado | 1.000 |
-| Animal Testing → Teletransportador A | 1.250 |
-| Garage → Teletransportador B | 750 <mark>Por verificar</mark> |
-| Patio → Teletransportador C | 1.250 |
-
-Una guía da 1.000 puntos para la segunda puerta de cada lado en vez de 750. El precio del Teletransportador B viene de Der Riese, el mapa original. El puente baja gratis con la energía.
 
 ### Bebidas (perks)
 

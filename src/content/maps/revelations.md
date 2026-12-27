@@ -46,23 +46,6 @@ Hay cuatro: inicio, Verrückt, Mob of the Dead y Der Eisendrache. Paga 500 punto
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Inicio → Origins | 500 |
-| Inicio → Shangri-La | 750 |
-| Trincheras de Origins → generador 3 | 750 |
-| Generador 3 → montículo | 1.000 |
-| Shangri-La → Der Eisendrache | 750 |
-| Der Eisendrache, estatuas → sala de la pirámide | 1.250 |
-| Nacht der Untoten, planta alta | 750 |
-| Verrückt, planta baja → Corruption Engine | 1.250 |
-
-En cooperativo cada puerta sube 250 puntos. Tomo los de la tabla como precios en solitario, aunque las guías no lo dicen. <mark>Por verificar</mark>
-
-Activar cada Corruption Engine cuesta 500.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |

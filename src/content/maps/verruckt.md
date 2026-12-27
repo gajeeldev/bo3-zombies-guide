@@ -43,23 +43,6 @@ Compra Juggernog primero: los zombies corren pronto y pueden golpearte a través
 
 Todos los precios son en puntos.
 
-### Puertas
-
-| Puerta | Costo |
-| --- | --- |
-| Inicio alemán → Balcón izquierdo | 1.000 |
-| Balcón izquierdo → Planta alta izquierda | 750 |
-| Planta alta izquierda → Sala de energía | 750 <mark>Por verificar</mark> |
-| Inicio americano → Sala trasera | 750 |
-| Inicio americano → Pasillo derecho | 750 |
-| Pasillo derecho → Balcón derecho | 1.000 |
-| Balcón derecho → Planta alta derecha | 750 |
-| Planta alta derecha → cocina | 1.000 |
-| Cocina → Sala de energía | 750 <mark>Por verificar</mark> |
-| Puerta eléctrica entre los dos inicios | Gratis, con la energía |
-
-La wiki da 1.000 puntos para entrar en la sala de energía por el lado alemán; los datos del mapa original, 750.
-
 ### Bebidas (perks)
 
 | Bebida | Costo | Dónde |
