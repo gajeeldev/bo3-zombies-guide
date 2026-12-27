@@ -74,7 +74,7 @@ Todos los precios son en puntos.
 | ![](../../assets/perks/juggernog.svg) Juggernog | 2.500 | Entre la estación y la Undercroft |
 | ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Church |
 | ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Armory, junto a la energía |
-| Der Wunderfizz | 1.500 | Varios sitios |
+| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | Varios sitios |
 
 Electric Cherry, Widow's Wine y Deadshot Daiquiri solo salen al azar en Der Wunderfizz.
 

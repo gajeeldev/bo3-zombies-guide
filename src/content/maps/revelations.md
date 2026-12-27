@@ -57,7 +57,7 @@ Todos los precios son en puntos.
 | ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Verrückt, planta baja |
 | ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Shangri-La |
 | ![](../../assets/perks/widows-wine.svg) Widow's Wine | 4.000 | Kino der Toten |
-| Der Wunderfizz | 1.500 | Kino, Verrückt u Origins |
+| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | Kino, Verrückt u Origins |
 
 ### Armas de pared
 

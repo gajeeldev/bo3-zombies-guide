@@ -40,7 +40,7 @@ Todos los precios son en puntos.
 | Bebida | Costo | Dónde |
 | --- | --- | --- |
 | ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Sala inicial |
-| Der Wunderfizz | 1.500 | Planta alta |
+| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | Planta alta |
 
 Juggernog, Quick Revive, Speed Cola, Double Tap II, Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
 

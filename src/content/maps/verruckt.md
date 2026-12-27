@@ -52,7 +52,7 @@ Todos los precios son en puntos.
 | ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Balcón izquierdo |
 | ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Pasillo derecho, junto a la escalera |
 | ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Planta alta derecha |
-| Der Wunderfizz | 1.500 | Fuera de la sala de energía |
+| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | Fuera de la sala de energía |
 
 Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
 

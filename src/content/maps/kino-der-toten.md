@@ -55,7 +55,7 @@ Todos los precios son en puntos.
 | ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Foyer |
 | ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Alley |
 | ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Upper Hall, junto a la puerta del Foyer |
-| Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
+| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
 
 Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
 
