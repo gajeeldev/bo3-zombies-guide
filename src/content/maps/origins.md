@@ -174,16 +174,22 @@ Los cuatro tienen el mismo final: en la cámara inferior, gira los anillos con l
 
 #### Fuego: Kagutsuchi's Blood
 
+![Ilustración del bastón de fuego, con cristal naranja](../../assets/staffs/fire-staff.svg)
+
 1. En Crazy Place, mata zombies con este bastón sobre las rejillas de los cuatro calderos hasta encenderlos.
 2. En la planta alta de la iglesia hay siete símbolos y cuatro iluminados. De derecha a izquierda valen **11, 5, 9, 7, 6, 3 y 4**. <mark>Por verificar</mark>
 3. Abajo, dispara a las antorchas con esos números. La que está sobre la mancha de sangre es siempre el 4.
 
 #### Hielo: Ull's Arrow
 
+![Ilustración del bastón de hielo, con cristal azul](../../assets/staffs/ice-staff.svg)
+
 1. En Crazy Place, dispara a la losa del techo que tenga el mismo valor que el símbolo azul de la pared. Repite hasta girar las seis. Un error las reinicia; salen al azar.
 2. Congela con el bastón y rompe con otra arma tres lápidas mojadas: cerca del generador 4, en el camino entre la excavación y ese generador, y detrás del generador 2.
 
 #### Rayo: Kimat's Bite
+
+![Ilustración del bastón de rayo, con cristal morado](../../assets/staffs/lightning-staff.svg)
 
 1. En Crazy Place, usa solo los triángulos de la fila de **abajo**, numerados del 1 al 7. Dispara **1-3-6**, después **3-5-7** y después **2-4-6**.
 2. Gira siete paneles eléctricos hasta que dejen de soltar chispas:
@@ -199,6 +205,8 @@ Los cuatro tienen el mismo final: en la cámara inferior, gira los anillos con l
 | Entre la excavación y la iglesia | Arriba |
 
 #### Viento: Boreas' Fury
+
+![Ilustración del bastón de viento, con cristal amarillo](../../assets/staffs/wind-staff.svg)
 
 1. En Crazy Place, dispara a los cuatro anillos sobre el portal hasta que los símbolos queden alineados. La solución es siempre la misma; una guía la describe como la palabra FILL. <mark>Por verificar</mark>
 2. Dispara a tres bolas de piedra humeantes para que el humo apunte a la excavación: tierra de nadie detrás de la iglesia, generador 4 y generador 5.
