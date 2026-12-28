@@ -34,6 +34,8 @@ sources:
   - { name: "Call of Duty Wiki: Seeds of Doubt", url: "https://callofduty.fandom.com/wiki/Seeds_of_Doubt" }
   - { name: "margwa.net", url: "https://margwa.net/zetsubou-no-shima" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/zetsubou-no-shima/" }
+  - { name: "ZFRR: piezas del escudo", url: "https://zfrr.me/es/hub/zetsubou-no-shima-shield-parts/" }
+  - { name: "CODZombies.app: piezas del escudo", url: "https://www.codzombies.app/bo3/zetsubou-no-shima/shield-locations" }
 ---
 
 ## Preparación
@@ -155,7 +157,15 @@ Se monta en la mesa del laboratorio inferior del búnker, cerca de Mule Kick.
 
 ### Escudo zombie y su versión eléctrica
 
-Las tres piezas están por Lab A, Lab B y la zona del cañón antiaéreo. Los puntos exactos cambian según la fuente. <mark>Por verificar</mark>
+Hay una pieza en cada zona, y en cada partida sale en uno de estos tres puntos:
+
+| Zona | Dónde mirar |
+|---|---|
+| Debajo de Lab A | Pilar junto a la Kuda de la pared, pilar con luz azul o pilar con luz amarillenta |
+| Alrededores de Lab B | Base del árbol grande junto al camino, árbol al bajar la cuesta o árbol al subirla |
+| Sala del cañón antiaéreo, en el búnker | Esquina izquierda al entrar, junto a la maleza; escombros al subir a la izquierda; o escombros del lado opuesto |
+
+Móntalo en una mesa de trabajo, como las de Lab A y Lab B.
 
 Para electrificarlo, completa antes las pruebas del pilar. Cada dos minutos cae un rayo en el altar central: quédate cerca con el escudo equipado y pasa por la zona cargada.
 
