@@ -138,4 +138,4 @@ Interactúa con tres frascos con cerebros. Dejan de sonar cuando los activas.
 
 - Es una versión nueva de **Der Riese**, el mapa de World at War donde debutó Pack-a-Punch. En aquel, la misma secuencia de juguetes la comentaba Samantha y no daba ningún arma.
 - Hay radios y teléfonos con grabaciones del Grupo 935, además de textos cifrados repartidos por el mapa.
-- Tumbarte frente a una máquina de perk da unos pocos puntos, una vez por máquina. <mark>Por verificar</mark>
+- Si te tumbas cuerpo a tierra frente a una máquina de perk, ganas **100 puntos** gratis, una vez por máquina en cada partida.
