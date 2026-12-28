@@ -28,7 +28,10 @@ sources:
   - { name: "ZFRR: zonas", url: "https://zfrr.me/hub/revelations-areas/" }
   - { name: "Call of Duty Wiki: For The Good Of All", url: "https://callofduty.fandom.com/wiki/For_The_Good_Of_All" }
   - { name: "margwa.net", url: "https://margwa.net/revelations" }
-  - { name: "Scripts del juego: misión principal", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
+  - { name: "Call of Duty Wiki: Apothicon Servant", url: "https://callofduty.fandom.com/wiki/Apothicon_Servant" }
+  - { name: "Call of Duty Wiki: Path of Sorrows", url: "https://callofduty.fandom.com/wiki/Path_of_Sorrows" }
+  - { name: "ZFRR: armas maravillosas", url: "https://zfrr.me/es/hub/revelations-wonder-weapons/" }
+  - { name: "Scripts del juego: misión principal y armas", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
 ---
 
 ## Preparación
@@ -90,7 +93,7 @@ Todos los precios son en puntos.
 
 ### Caja misteriosa
 
-Cada tirada cuesta 950 y te da al azar una de estas: SVG-100, Locus, Drakon, Sheiva, Man-O-War, ICR-1, M8A7, HVK-30, Peacekeeper MK2, Argus, 205 Brecci, Haymaker 12, Banshii, Dingo, BRM, Gorgon, 48 Dredge, Pharo, Weevil, VMP, M1927, XM-53, Ray Gun, Thundergun, Apothicon Servant, Li'l Arnie.
+Cada tirada cuesta 950 y te da al azar una de estas: SVG-100, Locus, Drakon, Sheiva, Man-O-War, ICR-1, M8A7, HVK-30, Peacekeeper MK2, Argus, 205 Brecci, Haymaker 12, Banshii, Dingo, BRM, Gorgon, 48 Dredge, Pharo, Weevil, VMP, M1927, XM-53, Ray Gun, Thundergun, Apothicon Servant, Ragnarok DG-4, Li'l Arnie.
 
 ## Misión principal
 
@@ -122,7 +125,7 @@ Solo cuenta después de poner la primera cinta en Nacht. Deja vivo un último zo
 
 Los huesos solo reaccionan después de poner la segunda cinta en Kino.
 
-1. Mejora el Apothicon Servant a **Estulla Astoth** (ver Armas especiales).
+1. Mejora el Apothicon Servant a **Estoom-oth** (ver Armas especiales).
 2. En cada lugar, dispara a la roca con otra arma mejorada para soltar el hueso y absórbelo con el Servant.
 3. Vuelve a Nacht y dispara el Servant al montón de huesos junto a Juggernog. Dispara otra vez al cuerpo.
 4. Pon la cinta que suelta en el reproductor de la excavación de Origins.
@@ -183,19 +186,42 @@ Lanza la llave a estos siete objetos, en el orden que quieras. Si aciertas, sale
 
 ## Armas especiales
 
-### Apothicon Servant y Estulla Astoth
+### Apothicon Servant y Estoom-oth
 
-El Servant sale de la caja misteriosa. Para mejorarlo:
+El Servant, que aquí se llama **Estulla Astoth**, sale de la caja misteriosa. Pack-a-Punch no lo acepta hasta que le das con él a cinco **paneles azules** que flotan en el cielo, en el orden que quieras:
 
-1. Dispara el Servant a cinco piedras azules que flotan fuera del mapa: sobre el templo de Shangri-La, desde la planta alta de Nacht, encima del Corruption Engine de Mob of the Dead, desde la plataforma de salto de Verrückt y desde su Corruption Engine, a la derecha. La guía de Codex cita el inicio en vez de Nacht. <mark>Por verificar</mark>
-2. Mejóralo en Pack-a-Punch.
+- **Inicio:** sobre la plataforma de salto que va a Shangri-La.
+- **Shangri-La:** detrás de la puerta hacia Der Eisendrache. Se ve desde lo alto de la gran escalera.
+- **Origins y Mob of the Dead:** hacia la plataforma de salto a Verrückt. Se ve desde lo alto de la excavación.
+- **Verrückt:** junto a la plataforma de salto a la cafetería, mira hacia el pasillo de los tubos de ensayo y luego arriba.
+- **Nacht:** sobre la cabeza del Apothicon atrapado, al lado de una gran roca. Se ve desde lo alto de las escaleras que bajan hacia él.
+
+Si aciertas, el panel desaparece, pero no suena nada. Con los cinco, mejora el arma en Pack-a-Punch para tener el **Estoom-oth**.
+
+### Lil' Arnies mejorados
+
+1. Consigue los Lil' Arnies en la caja misteriosa y mata con ellos a **150 enemigos** entre todos los jugadores. El código del juego pide solo 100, pero las guías dan 150.
+2. En el inicio, lanza uno por la ventana del campanario de la iglesia.
+3. Cuando Samantha se ríe, todos los que lleven Lil' Arnies los reciben mejorados: duran más y matan más rápido.
+
+### Ragnarok DG-4
+
+Es el arma de especialista del mapa y sale de la caja misteriosa. Se carga con bajas. Golpea el suelo para matar a los que tienes cerca, o déjala clavada como trampa eléctrica.
+
+### Thundergun
+
+También sale de la caja. Lanza una ráfaga de aire que barre hordas y ayuda mucho contra los Margwas. Mejorada se llama **Zeus Cannon**.
 
 ### Katana de Takeo
 
-1. Ten completadas las misiones de los cinco mapas anteriores y avanza hasta abrir el cuarto de Samantha.
-2. Recoge la luz azul de los faros del camión del inicio.
-3. Entra en el cuarto e interactúa con la caja del signo de interrogación.
-4. Recoge la katana en la pared de lo alto de las escaleras de Shangri-La.
+Su nombre es **Path of Sorrows**. Alguien de la partida debe tener completadas las misiones principales de Shadows of Evil, The Giant, Der Eisendrache, Zetsubou No Shima y Gorod Krovi.
+
+1. Avanza en la misión hasta que el teletransportador de Kino te lleve al cuarto de Samantha.
+2. Recoge la chispa azul del faro del camión del inicio. **Que no te golpeen:** si recibes daño, la pierdes para el resto de la partida.
+3. Ve al cuarto de Samantha desde Kino y ponla en la caja con el signo de interrogación.
+4. Compra la katana por **500 puntos** en la pared de lo alto de la gran escalera de Shangri-La.
+
+Desde ese momento, todas las armas de pared y de la caja salen ya mejoradas.
 
 ### M1927
 
@@ -247,7 +273,18 @@ Las cifras vienen de una sola guía. <mark>Por verificar</mark>
 
 ### Armas contrarreloj
 
-Se recogen en lo alto de las escaleras de Shangri-La: **Nunchucks** (ronda 5 en 5 minutos), **Skull Splitter** (10 en 12), **Buzz Cut** (15 en 19) y **Nightbreaker** (20 en 32).
+Termina la ronda antes del tiempo límite y el arma aparece en la pared de lo alto de la gran escalera de Shangri-La. El límite, en minutos, cambia según los jugadores:
+
+- **Nunchucks** (ronda 5, 100 puntos): 5:00 en solitario, 4:30 con dos, 4:10 con tres y 4:00 con cuatro.
+- **Skull Splitter** (ronda 10, 200 puntos): 12:00 en solitario, 11:30 con dos, 11:10 con tres y 11:00 con cuatro.
+- **Buzz Cut** (ronda 15, 300 puntos): 19:00 en solitario, 19:30 con dos, 17:00 con tres y 15:45 con cuatro.
+- **Nightbreaker** (ronda 20, 500 puntos): 32:00 en solitario, 30:00 con dos, 28:40 con tres y 28:00 con cuatro.
+
+Ten en cuenta:
+
+- Cada ronda cuenta por separado: si fallas una, puedes ganar la siguiente.
+- Solo hay un hueco en la pared, así que cada arma nueva sustituye a la anterior.
+- Al conseguir la katana de Takeo dejan de aparecer.
 
 ## Secretos y canciones
 
