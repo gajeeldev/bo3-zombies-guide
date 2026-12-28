@@ -25,6 +25,8 @@ sources:
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Verr%C3%BCckt" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/verruckt-first-rooms/" }
+  - { name: "ZFRR: Verrückt en Black Ops 3", url: "https://zfrr.me/hub/verruckt-bo3/" }
+  - { name: "Call of Duty Wiki: Bootlegger", url: "https://callofduty.fandom.com/wiki/Bootlegger" }
 ---
 
 ## Preparación
@@ -70,11 +72,11 @@ Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz
 | STG-44 | 1.400 |
 | ICR-1 | 1.500 |
 | HVK-30 | 1.600 |
-| Bootlegger | 5.000 <mark>Por verificar</mark> |
+| Bootlegger | 5.000 |
 | Trip Mine | 1.000 |
 | Granadas de fragmentación | 250 |
 
-En Shadows of Evil la Bootlegger cuesta 2.000; el precio de aquí solo lo da una wiki.
+La Bootlegger está en el cuarto pequeño del lado de Quick Revive, donde antes estaba la BAR. Aquí cuesta mucho más que en Shadows of Evil, donde vale 2.000.
 
 Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
 
