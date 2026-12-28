@@ -290,7 +290,13 @@ Tres rocas verdes de 115: junto a las literas del inicio, bajo una cama de la se
 
 ### «Shepherd of Fire»
 
-Tres radios rojas: andamio de madera del interior de la excavación, encima de los bastones; borde de la zona de fuego de Crazy Place, hacia la del rayo; e interior de la cabeza de Freya.
+Activa tres radios rojas, en cualquier orden:
+
+- **Excavación:** en el andamio de madera que baja hacia los bastones, encima de uno de los sitios de los rotores del Maxis Drone.
+- **Crazy Place:** en el borde izquierdo de la zona de fuego, entre esta y la del rayo.
+- **Cabeza de Freya**, el robot de la iglesia: en el lado opuesto al audio.
+
+No sale ningún aviso en pantalla: pégate a la radio, mírala y mantén pulsado el botón de interactuar hasta oír un sonido. Si ya suena otra canción, no responde; espera a que termine.
 
 ### «Aether»
 
