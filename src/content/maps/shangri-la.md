@@ -74,7 +74,7 @@ Todos los precios son en puntos.
 | Granadas de fragmentación | 250 | Tras la sala del tobogán |
 | Bowie Knife | 3.000 | Sala de energía |
 
-La wiki da 750 puntos para la Pharo aquí, pero en los demás mapas cuesta 700.
+El precio de la Pharo no está claro: la ficha del arma en la wiki da 700, como en los demás mapas, pero la página del mapa en la misma wiki y ZFRR dan 750.
 
 Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
 

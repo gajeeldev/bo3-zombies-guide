@@ -117,11 +117,11 @@ En la segunda sala de la Comm Room, interactúa tres veces seguidas con el telé
 
 ### «Samantha's Sorrow»
 
-1. Conserva la pistola inicial.
-2. En la Fishing Hut, dispara con ella a las cuatro sartenes de la pared.
-3. Interactúa con la muñeca de Samantha. Una guía la sitúa fuera, en la basura con pescado junto a la entrada; otra, en el suelo de la sala del fondo a la izquierda. <mark>Por verificar</mark>
-4. Dispara a las muñecas que van apareciendo en los postes del puente de madera.
-5. Vuelve a la primera muñeca y recoge el Max Ammo.
+1. Conserva la pistola inicial: las sartenes no reaccionan a ninguna otra arma.
+2. En la Fishing Hut, dispara con ella a las cuatro sartenes colgadas de las paredes.
+3. Ve al cuarto abierto del fondo de la cabaña e interactúa con la muñeca de Samantha, en el montón de basura, redes y pescado del suelo.
+4. En el puente de madera de la entrada, dispara a las cinco muñecas que aparecen de una en una en los postes. Guíate por la música; los explosivos no cuentan. Tienes 90 segundos para cada una en solitario y menos en cooperativo. Si se acaba el tiempo, vuelve a empezar desde la muñeca de la cabaña.
+5. Vuelve a la muñeca de la cabaña e interactúa otra vez. Una mano la arrastra bajo el suelo, aparece un Max Ammo y suena la canción.
 
 ### Las radios de Peter
 

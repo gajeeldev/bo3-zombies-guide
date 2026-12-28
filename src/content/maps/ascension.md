@@ -54,7 +54,7 @@ Todos los precios son en puntos.
 | ![](../../assets/perks/stamin-up.svg) Stamin-Up | 2.000 | Módulo Ф |
 | ![](../../assets/perks/widows-wine.svg) Widow's Wine | 4.000 | Módulo Д |
 | ![](../../assets/perks/mule-kick.svg) Mule Kick | 4.000 | Bajo la sala de Speed Cola |
-| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
+| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | Exterior, junto a la torreta, frente a la puerta que lleva a Stamin-Up |
 
 Double Tap II y Deadshot Daiquiri solo salen al azar en Der Wunderfizz.
 
