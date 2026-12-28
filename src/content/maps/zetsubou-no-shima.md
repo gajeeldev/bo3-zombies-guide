@@ -34,10 +34,11 @@ sources:
   - { name: "Call of Duty Wiki: Seeds of Doubt", url: "https://callofduty.fandom.com/wiki/Seeds_of_Doubt" }
   - { name: "margwa.net", url: "https://margwa.net/zetsubou-no-shima" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/zetsubou-no-shima/" }
+  - { name: "ZFRR: canciones", url: "https://zfrr.me/es/hub/zetsubou-no-shima-song-easter-egg/" }
   - { name: "ZFRR: piezas del escudo", url: "https://zfrr.me/es/hub/zetsubou-no-shima-shield-parts/" }
   - { name: "Call of Duty Wiki: Bucket", url: "https://callofduty.fandom.com/wiki/Bucket" }
   - { name: "Steam: guía de las plantas", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=705034546" }
-  - { name: "Scripts del juego: plantas y cubo dorado", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
+  - { name: "Scripts del juego: plantas, cubo dorado y canciones", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
   - { name: "CODZombies.app: piezas del escudo", url: "https://www.codzombies.app/bo3/zetsubou-no-shima/shield-locations" }
 ---
 
@@ -228,11 +229,31 @@ Guarda tus armas, perks, puntos, GobbleGum y escudo. Si te desangras, reapareces
 
 ### «Dead Flowers»
 
-Interactúa con tres peluches: generador junto al estanque azul de Lab A, sala pequeña de la planta alta de Lab B y mesa de la zona de sujetos de prueba del búnker. Otra fuente pide un objeto final para que suene. <mark>Por verificar</mark>
+Mantén pulsado el botón de interactuar en tres monos de calcetín, en cualquier orden. Al tercero suena la canción.
+
+- **Lab A:** sobre el generador que hay junto al agua azul, a la izquierda de la máquina de perk.
+- **Lab B:** planta alta, en una mesa a la izquierda de un foco.
+- **Búnker:** en una mesa, entre el banco de la KT-4 y el de la Masamune.
 
 ### Nana de Samantha
 
-Con agua morada, llena los bulbos de la pared del búnker en el orden 1, 3, 5, 6, 7, 5 y activa el bulbo que reproduce la melodía. La secuencia viene de una sola fuente. <mark>Por verificar</mark>
+En la pared junto al agua morada del búnker hay siete bulbos. Los seis primeros son las notas y el último, a la derecha, reproduce la melodía.
+
+1. Golpea con el cuchillo los bulbos que ya hayas llenado, para vaciarlos.
+2. Llénalos de izquierda a derecha. Cada pulsación gasta un tercio del cubo y sirve cualquier agua:
+
+| Bulbo | Pulsaciones | Cubos |
+|---|---|---|
+| 1 | 1 | ⅓ |
+| 2 | 3 | 1 |
+| 3 | 5 | 1 y ⅔ |
+| 4 | 6 | 2 |
+| 5 | 7 | 2 y ⅓ |
+| 6 | 5 | 1 y ⅔ |
+
+3. Interactúa con el séptimo bulbo. Si está bien, suena la canción; si no, solo oyes las notas.
+
+> Si te pasas en uno, vacíalo con el cuchillo y vuelve a llenar solo ese. Con el cubo dorado no tienes que ir a por más agua.
 
 ## Curiosidades
 
