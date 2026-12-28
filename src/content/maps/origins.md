@@ -137,7 +137,7 @@ En la cámara inferior, mata a puñetazos a unos 20 templarios de brazos brillan
 
 ### Montar los bastones
 
-Cada bastón necesita su disco, tres piezas y un cristal. Para el cristal, lleva el gramófono al túnel indicado, abre el portal y recógelo en el pedestal de su color en Crazy Place. Se monta en la cámara inferior de la excavación. Cada jugador lleva un solo bastón.
+Cada bastón necesita su disco, tres piezas y un cristal. Para el cristal, lleva el gramófono al túnel indicado, abre el portal y recógelo en el pedestal de su color en Crazy Place; solo puedes cogerlo si entraste por el túnel de ese elemento. Se monta en la cámara inferior de la excavación. Cada jugador lleva un solo bastón.
 
 | Bastón | Portal | Disco |
 |---|---|---|
@@ -150,7 +150,7 @@ Cada bastón necesita su disco, tres piezas y un cristal. Para el cristal, lleva
 
 - La suelta el primer Panzersoldat, desde la ronda 8 aproximadamente.
 - Cofre de recompensa del generador 6.
-- Avión en llamas sobre la excavación: derríbalo y busca la pieza en el suelo.
+- Avión en llamas: aparece en la ronda siguiente a abrir el paso a la iglesia. Derríbalo y recoge la pieza junto al cofre de almas más cercano a la excavación.
 
 #### Piezas de hielo
 
@@ -170,15 +170,15 @@ Hay una en la cabeza de cada robot. Entra por el pie iluminado.
 
 ### Mejorar los bastones
 
-Los cuatro tienen el mismo final: en la cámara inferior, gira los anillos con las palancas hasta que todas las gemas sean de su color y dispara al orbe. Luego deja el bastón en su pedestal de Crazy Place y mata entre 20 y 30 zombies cerca.
+Los cuatro tienen el mismo final: en la cámara inferior, gira los anillos con las palancas hasta que todas las gemas sean de su color y dispara al orbe. Luego deja el bastón en su pedestal de Crazy Place y mata 20 zombies cerca.
 
 #### Fuego: Kagutsuchi's Blood
 
 ![Ilustración del bastón de fuego, con cristal naranja](../../assets/staffs/fire-staff.svg)
 
-1. En Crazy Place, mata zombies con este bastón sobre las rejillas de los cuatro calderos hasta encenderlos.
-2. En la planta alta de la iglesia hay siete símbolos y cuatro iluminados. De derecha a izquierda valen **11, 5, 9, 7, 6, 3 y 4**. <mark>Por verificar</mark>
-3. Abajo, dispara a las antorchas con esos números. La que está sobre la mancha de sangre es siempre el 4.
+1. En la zona de fuego de Crazy Place, mata unos 30 zombies sobre las rejillas metálicas y dispara ahí el bastón: los cuerpos tienen que arder para contar. Termina cuando se encienden los cuatro calderos.
+2. En la pared del fondo de la planta alta de la iglesia hay sitio para siete símbolos, pero solo se iluminan cuatro. De izquierda a derecha, cada sitio vale **11, 5, 9, 7, 6, 3 y 4**. El primero iluminado es siempre el 11 o el 5, y el último, el 4.
+3. En la planta baja, dispara con el bastón a las antorchas de esos cuatro números; la de la mancha de sangre es el 4. El orden no importa, pero cada una se apaga a los 15 segundos: las cuatro tienen que arder a la vez. Si enciendes una equivocada, espera a que se apague.
 
 #### Hielo: Ull's Arrow
 
