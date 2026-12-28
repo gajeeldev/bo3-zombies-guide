@@ -26,6 +26,7 @@ sources:
   - { name: "SegmentNext: escudo", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/revelations/dragon-shield" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Revelations_(Map)" }
   - { name: "ZFRR: zonas", url: "https://zfrr.me/hub/revelations-areas/" }
+  - { name: "Scripts del juego: misión principal", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
 ---
 
 ## Preparación
@@ -104,7 +105,20 @@ Dispara a las cuatro lápidas del cementerio inicial en este orden: **Richtofen,
 3. Defiéndelo entre dos y tres minutos mientras hace el ritual. Mata a los Panzer en cuanto aparezcan.
 4. Recoge la cinta y ponla en el reproductor junto a Juggernog, en Nacht.
 
-### 3. Segunda cinta: los huesos de Sophia
+### 3. Segunda cinta: los Lil' Arnies
+
+Solo cuenta después de poner la primera cinta en Nacht. Deja vivo un último zombie de la ronda para trabajar tranquilo.
+
+1. Entra en el Apothicon y lanza un Lil' Arnie en cada uno de los **nueve agujeros** de las paredes, en el orden que quieras y sin repetir. Túmbate delante para acertar: si entra bien, el agujero se lo traga.
+2. Cada tres agujeros salen tres Margwas: primero normales, luego de fuego y al final de sombra. Mátalos a todos para guardar ese grupo.
+3. Con los tres grupos hechos, recoge la cinta en el puente superior.
+4. Ponla en el reproductor de Kino, a la derecha del escenario.
+
+> No dejes el Apothicon vacío a mitad de un grupo: pierdes los agujeros de ese grupo, pero conservas los grupos ya terminados. En cooperativo basta con que se quede un jugador.
+
+### 4. Tercera cinta: los huesos de Sophia
+
+Los huesos solo reaccionan después de poner la segunda cinta en Kino.
 
 1. Mejora el Apothicon Servant a **Estulla Astoth** (ver Armas especiales).
 2. En cada lugar, dispara a la roca con otra arma mejorada para soltar el hueso y absórbelo con el Servant.
@@ -119,14 +133,6 @@ Los seis huesos:
 - **Inicio:** entre los restos flotantes de la iglesia.
 - **Nacht:** bajo el techo de piedra lejano, sobre el portal de Der Eisendrache.
 - **Der Eisendrache:** en la tercera pared de la ruta de la perk gratis.
-
-### 4. Tercera cinta: los Lil' Arnies
-
-1. Dentro del Apothicon, lanza un Lil' Arnie en cada uno de los nueve agujeros de las paredes. Túmbate delante para acertar.
-2. Cada tres salen tres Margwas. No salgas hasta matarlos o ese grupo se reinicia.
-3. Recoge la cinta en el puente superior y ponla en el reproductor de Kino, a la derecha del escenario.
-
-> Una guía lista estas cintas en otro orden. La más reciente indica que cada una debe colocarse antes de la siguiente. <mark>Por verificar</mark>
 
 ### 5. Despertar a S.O.P.H.I.A.
 
