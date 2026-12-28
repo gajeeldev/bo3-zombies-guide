@@ -233,7 +233,36 @@ Llena los cofres de almas de las huellas de los robots con unas 30 bajas cercana
 
 ### Maxis Drone
 
-Lleva el cerebro, que está en la mesa del nivel bajo del inicio, junto con el armazón y el rotor, a una mesa de trabajo. Las posiciones de esas dos piezas y las del escudo zombie están <mark>Por verificar</mark>
+Dron que dispara a los zombies y te revive si está activo cuando caes. Hace falta para la misión principal. Reúne tres piezas; el armazón y los rotores salen al azar en uno de sus tres sitios.
+
+- **Cerebro:** siempre en la mesa de los planos, en el nivel bajo del inicio.
+- **Armazón:**
+  - Camino de barro del tanque entre la iglesia y el generador 4, junto a un cartel de calavera.
+  - Camino de barro del tanque entre la iglesia y el generador 5, junto a otro cartel de calavera.
+  - Fondo del túnel del hielo, frente al portal.
+- **Rotores**, todos en la excavación:
+  - Arriba, cerca de Pack-a-Punch y de la máquina de GobbleGum.
+  - A la izquierda de donde se recoge el gramófono.
+  - Abajo, sobre una caja al final del andamio de madera, antes de llegar a los pedestales de los bastones.
+
+Móntalo en una mesa de trabajo: hay una en la planta baja de la iglesia, detrás del tanque, y otra en el túnel del viento. Ocupa el mismo hueco que las Trip Mines: si coges uno, pierdes el otro.
+
+### Escudo zombie
+
+Se monta en las mismas mesas que el Maxis Drone. Cada pieza sale al azar en uno de estos sitios:
+
+- **Asas:**
+  - Sala a la derecha entre el inicio y el generador 2.
+  - Parte alta de la Tank Station.
+  - Final de la trinchera, pasado el generador 2.
+- **Visor:**
+  - Junto al portal del túnel del fuego.
+  - Sala de la trinchera a la derecha, yendo del inicio al generador 3.
+  - Trinchera de Speed Cola, antes de entrar al Workshop.
+- **Armazón**, en huellas de robot:
+  - Detrás del generador 4, donde está el cofre de almas.
+  - Entre el generador 4 y la excavación, hacia la iglesia.
+  - Entre el generador 5 y la excavación, hacia la iglesia.
 
 ### Rituals of the Ancients
 
@@ -261,7 +290,7 @@ Tres rocas verdes de 115: junto a las literas del inicio, bajo una cama de la se
 
 ### «Shepherd of Fire»
 
-Tres radios rojas: pasarela inferior de la excavación o encima de las piezas del dron, según la guía <mark>Por verificar</mark>; zona de fuego de Crazy Place; e interior de la cabeza de Freya.
+Tres radios rojas: andamio de madera del interior de la excavación, encima de los bastones; borde de la zona de fuego de Crazy Place, hacia la del rayo; e interior de la cabeza de Freya.
 
 ### «Aether»
 
