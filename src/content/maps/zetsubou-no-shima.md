@@ -35,6 +35,9 @@ sources:
   - { name: "margwa.net", url: "https://margwa.net/zetsubou-no-shima" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/zetsubou-no-shima/" }
   - { name: "ZFRR: piezas del escudo", url: "https://zfrr.me/es/hub/zetsubou-no-shima-shield-parts/" }
+  - { name: "Call of Duty Wiki: Bucket", url: "https://callofduty.fandom.com/wiki/Bucket" }
+  - { name: "Steam: guía de las plantas", url: "https://steamcommunity.com/sharedfiles/filedetails/?id=705034546" }
+  - { name: "Scripts del juego: plantas y cubo dorado", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
   - { name: "CODZombies.app: piezas del escudo", url: "https://www.codzombies.app/bo3/zetsubou-no-shima/shield-locations" }
 ---
 
@@ -195,9 +198,31 @@ Las semillas caen como potenciadores azules. Plántalas en la tierra y riégalas
 
 > Come la fruta solo si te queda un hueco de perk libre; si no, se pierde.
 
-### Cubo dorado y planta de clonación
+### Cubo dorado
 
-El **cubo dorado** guarda todos los tipos de agua. La **planta de clonación** guarda tus armas y perks y te devuelve a la partida si mueres. No encontré los pasos completos de ninguno. <mark>Por verificar</mark>
+Da agua infinita. Cambias entre azul, verde y morada pulsando a la vez esprintar y cuerpo a cuerpo.
+
+1. Consigue la Skull of Nan Sapwe.
+2. Cultiva en la misma partida las cinco plantas básicas. No hace falta la KT-4:
+   - Sin regar.
+   - Azul × 3.
+   - Verde × 3.
+   - Morada × 3.
+   - Fruta: una ronda con cada color. No sale siempre; repite si crece otra planta.
+3. Debajo de Lab B, apunta con la Skull a las enredaderas de la pared: se retiran y dejan ver un hueco de cultivo. La pista está en el póster roto junto al agua morada, que también se revela con la Skull.
+4. Coloca tu cubo en el hueco. Aparecen otros tres huecos: planta una semilla en cada uno y crecerán plantas carnívoras al instante.
+5. Atrae zombies hasta que las plantas maten a **50** entre todas. Tienes unos 10 minutos, y si todos se alejan durante 2 minutos, las plantas mueren. Si mueren las tres, la cuenta vuelve a cero y hay que plantar otra vez.
+6. Cuando las plantas se escondan, abre la que creció sobre tu cubo y recoge el cubo dorado.
+
+### Planta de clonación
+
+Guarda tus armas, perks, puntos, GobbleGum y escudo. Si te desangras, reapareces en ella con todo lo guardado.
+
+1. Planta una semilla y riégala durante tres rondas seguidas. El color del agua no cambia la probabilidad.
+2. Dispárale con la KT-4 o la Masamune **una vez en cada una de esas rondas**. Con tres disparos hay un **20 %** de que salga; con dos, un 10 %, y con uno, un 5 %.
+3. Si crece, interactúa con ella para guardar tu estado.
+
+> Cultiva varias a la vez. Salen cuatro como máximo por partida, y cada jugador solo puede tener una activa: si usas otra, pierdes la anterior.
 
 ## Secretos y canciones
 
