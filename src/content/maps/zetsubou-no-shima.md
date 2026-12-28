@@ -31,6 +31,8 @@ sources:
   - { name: "Accelerated Ideas: misión principal", url: "https://www.accelerated-ideas.com/news/zombies-zetsubou-no-shima-all-easter-egg-steps.aspx" }
   - { name: "Accelerated Ideas: Skull of Nan Sapwe", url: "https://www.accelerated-ideas.com/news/zombies-zetsubou-no-shima-how-to-get-the-skull-of-nan.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Zetsubou_No_Shima" }
+  - { name: "Call of Duty Wiki: Seeds of Doubt", url: "https://callofduty.fandom.com/wiki/Seeds_of_Doubt" }
+  - { name: "margwa.net", url: "https://margwa.net/zetsubou-no-shima" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/zetsubou-no-shima/" }
 ---
 
@@ -111,7 +113,9 @@ Cada tirada cuesta 950 y te da al azar una de estas: SVG-100, Locus, Drakon, MX 
 ### 2. Los tres engranajes
 
 1. **Sala del dragón:** desde la cámara cerrada del búnker, bajo Lab A, usa Anywhere But Here!. Te llevará a una sala secreta con un huevo de dragón. Recoge el engranaje antes de salir.
-2. **Muelle oculto:** golpea con el escudo electrificado el panel de la tirolina de Lab A. Úsala entre Lab A y los Docks y suéltate con un golpe cuerpo a cuerpo para caer en la plataforma baja. Las fuentes no coinciden en el sentido del viaje. <mark>Por verificar</mark>
+2. **Muelle oculto:** el engranaje está en una plataforma baja, bajo la tirolina que une Lab A y los Docks. Sirve cualquiera de los dos sentidos, pero sal desde los **Docks**: pasas por encima del muelle nada más subir. Si caes fuera, mueres.
+   - **En solitario:** golpea el panel de la tirolina con el escudo electrificado, súbete y pulsa el botón de cuerpo a cuerpo justo encima del muelle para soltarte.
+   - **En cooperativo:** un jugador viaja en la tirolina y otro golpea el panel con el escudo electrificado cuando su compañero pasa sobre el muelle. La descarga lo hace caer.
 3. **El avión:** riega una semilla con agua **azul** una vez por ronda durante tres rondas y dispara a la planta con la KT-4 tras cada riego. Puede dar un proyectil antiaéreo; cultiva dos a la vez para tener más opciones. Cárgalo en el cañón, derriba el avión que pasa y recoge el engranaje humeante.
 
 ### 3. El combate final
