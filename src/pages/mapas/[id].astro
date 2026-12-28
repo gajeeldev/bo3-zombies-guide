@@ -68,10 +68,10 @@ const facts = [
         ))}
         <h2 id="fuentes">Fuentes</h2>
         <p>
-          La guía está redactada a partir de estas páginas. La marca <mark>Por verificar</mark> señala lo que solo dice una fuente o en lo que no coinciden.
+          La guía está redactada a partir de estas páginas, que se abren en otra pestaña. La marca <mark>Por verificar</mark> señala lo que solo dice una fuente o en lo que no coinciden.
         </p>
         <ul>
-          {data.sources.map((source) => <li><a href={source.url} rel="noopener">{source.name}</a></li>)}
+          {data.sources.map((source) => <li><a href={source.url} target="_blank" rel="noopener">{source.name}</a></li>)}
         </ul>
       </div>
     </div>
