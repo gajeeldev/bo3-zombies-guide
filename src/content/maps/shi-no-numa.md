@@ -21,6 +21,8 @@ sources:
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Shi_No_Numa" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/shi-no-numa-perks-and-huts/" }
+  - { name: "ZFRR: armas en Black Ops 3", url: "https://zfrr.me/hub/shi-no-numa-bo3-weapons/" }
+  - { name: "Call of Duty Wiki: Der Wunderfizz", url: "https://callofduty.fandom.com/wiki/Der_Wunderfizz" }
 ---
 
 ## Preparación
@@ -47,7 +49,7 @@ Todos los precios son en puntos.
 | ![](../../assets/perks/quick-revive.svg) Quick Revive | 500 en solitario, 1.500 en cooperativo | Una de las cabañas, al azar |
 | ![](../../assets/perks/speed-cola.svg) Speed Cola | 3.000 | Una de las cabañas, al azar |
 | ![](../../assets/perks/double-tap.svg) Double Tap II | 2.000 | Una de las cabañas, al azar |
-| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | <mark>Por verificar</mark> |
+| ![](../../assets/perks/der-wunderfizz.svg) Der Wunderfizz | 1.500 | Storage Hut, a la derecha al entrar |
 
 Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz.
 
@@ -68,10 +70,12 @@ Stamin-Up, Deadshot Daiquiri y Widow's Wine solo salen al azar en Der Wunderfizz
 | KN-44 | 1.400 | Doctor's Quarters |
 | STG-44 | 1.400 | Comm Room |
 | M8A7 | 1.500 | Storage Hut |
-| ICR-1 | 1.500 | <mark>Por verificar</mark> |
 | HVK-30 | 1.600 | <mark>Por verificar</mark> |
 | Trip Mine | 1.000 | Fuera del edificio central |
 | Granadas de fragmentación | 250 | Edificio central, planta alta |
+
+- **ICR-1:** búscala en la caja misteriosa. Una wiki la da en pared por 1.500, pero los jugadores no la encuentran en ninguna.
+- **HVK-30:** hay quien la sitúa en Doctor's Quarters, donde estaba la BAR, pero dos guías ponen ahí la KN-44. También sale en la caja.
 
 Son los precios de Black Ops 3, iguales en todos los mapas salvo que se indique. En las versiones originales, armas como la MP40 costaban otra cosa.
 
