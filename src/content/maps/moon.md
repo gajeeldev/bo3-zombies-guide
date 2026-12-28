@@ -26,6 +26,7 @@ sources:
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Moon" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/moon/" }
   - { name: "ZFRR (versión de Black Ops 3)", url: "https://zfrr.me/hub/moon-bo3/" }
+  - { name: CoD Zombie Guides, url: "https://www.codzombieguides.com/moon-remastered" }
 ---
 
 ## Preparación
@@ -170,11 +171,19 @@ Pi rompe el túnel 6, Omicron el túnel 11 y Epsilon el Biodome. Las zonas rotas
 
 ### «Coming Home»
 
-Tres osos con casco: cajas bajo Receiving Bay, esclusa junto a la sala de energía y pared rota cerca de Stamin-Up. Una lista sitúa el último en el Biodome. <mark>Por verificar</mark>
+Interactúa con tres osos con casco, en cualquier orden. Solo suena una vez por partida.
+
+- **Exterior:** sobre unas cajas apiladas justo debajo de Receiving Bay, junto a la plataforma de salto.
+- **Final del túnel 6:** en la sala de los trajes, pasada la puerta junto a la Kuda. Está a la derecha, dentro de una jaula.
+- **Túnel 11:** en la sala de Stamin-Up, en un hueco de la pared de enfrente de la máquina.
 
 ### Música en los ordenadores
 
-Interactúa con el ordenador del laboratorio junto a la puerta del Biodome, la consola del túnel 11 y el ordenador de la planta baja del laboratorio. Suenan versiones de «Damned», «Coming Home» y «Pareidolia».
+Con la energía encendida, interactúa tres veces con uno de estos ordenadores. Cada uno pone una canción en 8 bits:
+
+- **«Coming Home»:** Receiving Bay, la sala de Quick Revive.
+- **«Re-Damned»:** última sala del túnel 11, junto a la puerta de la sala de energía.
+- **«Pareidolia»:** laboratorio, en la sala de Deadshot Daiquiri, junto a la puerta del Biodome.
 
 ### Nana de Samantha
 
