@@ -19,6 +19,8 @@ sources:
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Nacht_der_Untoten" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/nacht-der-untoten/" }
+  - { name: "Call of Duty Wiki: Undone", url: "https://callofduty.fandom.com/wiki/Undone" }
+  - { name: "Scripts del juego: barriles", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
 ---
 
 ## Preparación
@@ -105,7 +107,14 @@ No hay objetos que montar: ni escudo ni piezas. Los únicos recursos son la caja
 
 ### «Undone»
 
-Dispara a **todos** los barriles rojos que rodean el búnker. Basta con dañarlos. Las guías cuentan 28 o 30. <mark>Por verificar</mark>
+Haz explotar **todos** los barriles rojos que rodean el búnker. La canción empieza al reventar el último.
+
+1. Abre la planta de arriba: desde abajo no se ven todos.
+2. Lleva un arma precisa, mejor con mira, porque muchos están lejos.
+3. Dispara **una vez** a cada barril. Con eso arde y explota solo a los pocos segundos. El cuchillo no sirve.
+4. Recorre todas las ventanas de las dos plantas y mira junto al tanque, los árboles, los carteles y las zonas altas.
+
+La Call of Duty Wiki cuenta 28 barriles y MMMrKennedy, 30. Si no suena, te falta alguno: busca uno que no esté quemado.
 
 ### La radio
 
