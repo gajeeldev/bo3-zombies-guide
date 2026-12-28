@@ -30,6 +30,8 @@ sources:
   - { name: "margwa.net", url: "https://margwa.net/revelations" }
   - { name: "Call of Duty Wiki: Apothicon Servant", url: "https://callofduty.fandom.com/wiki/Apothicon_Servant" }
   - { name: "Call of Duty Wiki: Path of Sorrows", url: "https://callofduty.fandom.com/wiki/Path_of_Sorrows" }
+  - { name: "Call of Duty Wiki: cascos", url: "https://callofduty.fandom.com/wiki/Revelations_(map)/Hats_and_Helmets" }
+  - { name: "ZFRR: cascos", url: "https://zfrr.me/hub/revelations-hats-and-trials/" }
   - { name: "ZFRR: armas maravillosas", url: "https://zfrr.me/es/hub/revelations-wonder-weapons/" }
   - { name: "Scripts del juego: misión principal y armas", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
 ---
@@ -257,19 +259,16 @@ En Der Eisendrache, activa la antigravedad y corre por las paredes **hacia arrib
 
 ### Cascos
 
-Se recogen en el escenario de Kino.
+Hay ocho. Menos el sombrero de Al, todos aparecen en los maniquíes del escenario de Kino al cumplir su reto. El progreso es de todo el equipo, cualquiera puede ponérselos y solo se lleva uno a la vez. No ocupan espacio de perk.
 
-| Casco | Requisito | Ventaja |
-|---|---|---|
-| Margwa | Mata dos Margwas con una bala por ojo | La mitad de su daño y más carrera |
-| Keeper | 25 bajas del Keeper Protector | Un golpe extra |
-| Caballero | Más de 30 bajas con las trampas de Origins y Verrückt, y un Panzer | La mitad del daño de jefes |
-| Furia | Más de 10 Furies de un tiro en la cabeza | Un golpe extra |
-| Lobo | Granada a la tumba de lo alto en Der Eisendrache y bajas con antigravedad | Más carrera |
-| Vikingo | Reloj de Der Eisendrache en orden 9, 3, 5 y cuatro urnas con tiros en la cabeza | Un golpe extra |
-| Dios Apothicon | Con gas dentro del Apothicon: 5 Keepers, 10 Furies, 20 arañas, 50 zombies, 2 Margwas elementales con el escudo y 1 Panzer | Golpe extra, más carrera y 50 % más de daño |
-
-Las cifras vienen de una sola guía. <mark>Por verificar</mark>
+- **Máscara Apothicon:** dentro del Apothicon, de pie en el ácido y mientras haya **niebla verde**, mata 50 zombies, 10 Furies, 5 Keepers, 5 parásitos, 5 arañas y 3 Margwas de al menos dos tipos. **Da** un golpe extra, correr más tiempo, 50 % más de daño y un 33 % menos de daño recibido. Es la mejor.
+- **Casco del Rey:** a un Panzer rómpele el núcleo del pecho y sigue disparando ahí hasta oír el aviso; rompe también la placa de la cara, a ese o a otro. Suma 50 bajas con las trampas de Origins y Verrückt. **Da** correr más tiempo, la mitad de daño de Panzers y Margwas, un 33 % más de daño contra ellos e inmunidad a los zombies elementales.
+- **Casco de Siegfried:** dispara al reloj de Der Eisendrache en orden **IX, III, V**. Luego llena cuatro urnas con 5 o 6 bajas de tiro en la cabeza cerca de cada una: el pasillo hacia las estatuas de Der Eisendrache, junto a la Pharo en Origins, la cocina de Verrückt y la sala del proyector de Kino. **Da** un golpe extra.
+- **Cabeza de lobo:** lanza una granada al agujero alto de la pared en Der Eisendrache, cerca de la Kuda. Cae una calavera: mata a 15 zombies cerca de ella con la antigravedad activa. **Da** correr más tiempo.
+- **Cráneo de Keeper:** el Keeper Protector tiene que matar a 30 zombies. Además, mata Keepers con la torreta de un Corruption Engine: 10 según el código del juego, unos 7 según las guías. Con la cabeza de lobo te saltas esa segunda parte. **Da** un golpe extra, la mitad de daño de los Keepers, un 33 % más de daño contra ellos y 30 segundos más de Keeper Protector.
+- **Cabeza de Margwa:** mata un Margwa normal, uno de fuego y uno de vacío, rompiendo cada cabeza de un disparo. Usa un **francotirador**, sobre todo con el normal, y no uses armas maravillosas. **Da** correr más tiempo, la mitad de daño de los Margwas y un 33 % más de daño contra ellos.
+- **Cabeza de Furia:** con los cuatro Corruption Engines activados, mata Furies con armas de balas. Las guías piden unas 15 bajas de tiro en la cabeza; el código cuenta 40 bajas, en cualquier parte del cuerpo. **Da** un golpe extra, un 33 % menos de daño de las Furies y un 50 % más contra ellas.
+- **Sombrero de Al:** está desde el principio en una celda de la segunda planta de Mob of the Dead. Es solo decorativo.
 
 ### Armas contrarreloj
 
@@ -303,5 +302,4 @@ Si has completado todas las misiones anteriores y el Gateworm de The Giant, term
 ## Curiosidades
 
 - Las zonas son trozos de Nacht der Untoten, Verrückt, Kino, Shangri-La, Origins, Mob of the Dead y Der Eisendrache.
-- El sombrero de Al está sobre el retrete de una celda de Mob of the Dead. Se puede llevar, pero no da ventajas.
 - El orden de las lápidas es el mismo en que se recogen las almas durante la historia.
