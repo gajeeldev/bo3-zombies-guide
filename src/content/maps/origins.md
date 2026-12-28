@@ -208,8 +208,15 @@ Los cuatro tienen el mismo final: en la cámara inferior, gira los anillos con l
 
 ![Ilustración del bastón de viento, con cristal amarillo](../../assets/staffs/wind-staff.svg)
 
-1. En Crazy Place, dispara a los cuatro anillos sobre el portal hasta que los símbolos queden alineados. La solución es siempre la misma; una guía la describe como la palabra FILL. <mark>Por verificar</mark>
-2. Dispara a tres bolas de piedra humeantes para que el humo apunte a la excavación: tierra de nadie detrás de la iglesia, generador 4 y generador 5.
+1. En la zona de viento de Crazy Place, dispara con el bastón a los cuatro anillos que hay sobre el portal. Cada disparo gira un cuarto de vuelta el anillo que tocas. Empiezan al azar, pero la solución es siempre la misma: estos símbolos en una sola fila, de fuera hacia dentro.
+   - **Anillo exterior:** una F con un triángulo suelto al lado.
+   - **Segundo:** un solo triángulo pequeño.
+   - **Tercero:** dos L.
+   - **Anillo interior:** dos palos verticales.
+2. Dispara con el bastón a tres bolas de piedra humeantes. El humo sigue la dirección del disparo, así que ponte detrás de cada bola y apunta hacia la excavación.
+   - Entre el generador 4 y el túnel del viento.
+   - Generador 5, junto a Stamin-Up.
+   - Camino de vuelta del tanque, saliendo por detrás de la iglesia.
 
 ## Artículos
 
