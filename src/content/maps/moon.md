@@ -25,6 +25,7 @@ sources:
   - { name: "Accelerated Ideas: secretos de Chronicles", url: "https://www.accelerated-ideas.com/news/zombies-chronicles-all-new-easter-eggs-black-ops-3-remastered.aspx" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Moon" }
   - { name: "ZFRR", url: "https://zfrr.me/hub/moon/" }
+  - { name: "ZFRR (versión de Black Ops 3)", url: "https://zfrr.me/hub/moon-bo3/" }
 ---
 
 ## Preparación
@@ -84,11 +85,11 @@ Cada tirada cuesta 950 y te da al azar una de estas: L-CAR 9, Vesper, VMP, Kuda,
 
 **Antes de empezar:** Wave Gun, Gersch Device, Quantum Entanglement Device (QED) y Hacker. La segunda parte necesita que alguien juegue como **Richtofen**, que en esta versión ya empieza con los objetos de la historia.
 
-> Las fuentes dicen que en Chronicles se puede hacer entera en solitario, aunque una de ellas conserva una frase del juego original que pide equipo desde la segunda parte. <mark>Por verificar</mark>
+> Se puede hacer entera en solitario: si juegas solo, siempre eres Richtofen. Tampoco hace falta completar antes otros mapas.
 
 ### 1. Simon Says
 
-En los cuatro terminales fuera de Receiving Bay, interactúa con uno para empezar. Repite la secuencia de colores. De izquierda a derecha: **rojo, verde, azul y amarillo**. Son cinco rondas y un fallo reinicia el juego.
+Con la energía encendida, ve a los cuatro terminales fuera de Receiving Bay, por el lado del túnel 6, e interactúa con uno para empezar. Repite la secuencia de colores. De izquierda a derecha: **rojo, verde, azul y amarillo**. Son seis rondas y la secuencia crece de uno a seis colores. Si fallas o tardas demasiado, vuelves a la primera ronda. Al terminar, las pantallas parpadean en verde.
 
 ### 2. Hackear el laboratorio
 
@@ -110,30 +111,30 @@ En los cuatro terminales fuera de Receiving Bay, interactúa con uno para empeza
 
 ### 5. Abrir la pirámide
 
-1. Mata 25 zombies junto al recipiente que sale de la base.
+1. Mata 25 zombies junto al recipiente que sale de la base. En cooperativo son más: 33 con dos jugadores, 41 con tres y 49 con cuatro.
 2. Acciona el interruptor. Samantha aparece y todos reciben una Death Machine de 90 segundos. Aquí termina **Cryogenic Slumber Party**.
 
 ### 6. Las placas
 
-1. En el Área 51, mira fuera del mapa por el lado del teletransportador. Tira con granadas las dos placas hexagonales de la estantería.
+1. En el Área 51, mira fuera del mapa, a la derecha del teletransportador. Tira las dos placas hexagonales de la estantería con granadas u otro explosivo; las balas no sirven.
 2. Lanza una Gersch Device para llevarlas al teletransportador y viaja con ellas.
 3. En Receiving Bay, lanza una QED a las placas, junto a Quick Revive, para moverlas a la máquina del rincón opuesto.
 
 ### 7. Cargar la vara
 
-1. Busca el cable en el laboratorio o sus alrededores: suelo, mesas y esquinas.
+1. Busca el cable en forma de S. Aparece en un solo sitio al azar: esquinas, suelo y mesas de las plantas del laboratorio, lo alto de la escalera, junto a Deadshot Daiquiri, un estante bajo junto a la puerta del Biodome o fuera, frente a Mule Kick.
 2. Colócalo entre el ordenador y la máquina de las placas.
-3. Richtofen pone la vara dorada y pulsa el ordenador varias veces hasta que la pantalla quede en verde. Después la recoge.
+3. Richtofen pone la vara dorada y pulsa el ordenador unas 65 veces, con pausas mientras habla con Maxis, hasta que la pantalla quede en verde. Después la recoge.
 
 ### 8. El cambio de almas
 
-1. Interactúa con la pirámide y llena los cuatro recipientes de las esquinas con 25 bajas cada uno.
-2. Richtofen inserta la vara. Intercambia su cuerpo con Samantha y recibe todas las perks.
+1. Richtofen se acerca a la pirámide y salen cuatro recipientes en las esquinas. Llena cada uno con 25 bajas, o más en cooperativo, como en el paso 5.
+2. Richtofen inserta la vara en la pirámide. Intercambia su cuerpo con Samantha y recibe todas las perks de forma permanente.
 
 ### 9. Destruir la Tierra
 
 1. Lanza una QED a la esfera de la base de la pirámide para devolverla a los terminales.
-2. Supera otra vez Simon Says. Suelen ser tres juegos más largos, uno por cohete.
+2. Supera otra vez Simon Says. Son tres juegos seguidos, de seis, siete y ocho colores, y cada uno prepara un cohete.
 3. Con los tres cohetes listos, lanza una Gersch Device a la esfera, junto a los terminales.
 4. Los cohetes destruyen la Tierra y todos reciben todas las perks. Termina **Big Bang Theory**.
 
