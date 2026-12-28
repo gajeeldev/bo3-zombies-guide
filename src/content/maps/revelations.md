@@ -26,6 +26,8 @@ sources:
   - { name: "SegmentNext: escudo", url: "https://segmentnext.com/call-of-duty-black-ops-3/maps/revelations/dragon-shield" }
   - { name: Call of Duty Wiki, url: "https://callofduty.fandom.com/wiki/Revelations_(Map)" }
   - { name: "ZFRR: zonas", url: "https://zfrr.me/hub/revelations-areas/" }
+  - { name: "Call of Duty Wiki: For The Good Of All", url: "https://callofduty.fandom.com/wiki/For_The_Good_Of_All" }
+  - { name: "margwa.net", url: "https://margwa.net/revelations" }
   - { name: "Scripts del juego: misión principal", url: "https://github.com/shiversoftdev/t7-source/tree/main/scripts/zm" }
 ---
 
@@ -160,15 +162,17 @@ Sube a la torreta de cada Corruption Engine y apunta el rayo al cristal alargado
 
 ### 9. Siete lanzamientos
 
-Lanza la llave a cada objeto y espera a que vuelva:
+Lanza la llave a estos siete objetos, en el orden que quieras. Si aciertas, sale una luz, el objeto se eleva y la llave vuelve a ti.
 
-1. **Kino:** la gran lámpara.
-2. **Der Eisendrache:** el reloj sobre el Corruption Engine.
-3. **Shangri-La:** la Focusing Stone, arriba a la izquierda.
-4. **Origins:** la lápida en lo alto de la excavación.
-5. **Mob of the Dead:** el póster dentro de la celda.
-6. **Nacht:** el barril rojo junto al camión.
-7. **Verrückt:** la fuente a la izquierda del Corruption Engine o la ametralladora MG42; las guías no coinciden. <mark>Por verificar</mark>
+- **Kino:** la radio de la gran lámpara del techo. Se ve desde el atril del escenario.
+- **Der Eisendrache:** el reloj sobre la Undercroft, arriba a la izquierda desde el Corruption Engine.
+- **Shangri-La:** la Focusing Stone, arriba a la izquierda.
+- **Origins:** la lápida en lo alto de la excavación.
+- **Mob of the Dead:** el póster dentro de una celda abierta, al otro lado de la pasarela.
+- **Verrückt:** la ametralladora MG42 montada sobre la fuente, fuera del mapa, cerca del Corruption Engine.
+- **Nacht:** el barril rojo junto al camión, por la ventana a la izquierda del portal al inicio.
+
+> Muévete con las plataformas de salto y deja **Nacht para el final**: al cruzar su portal con la llave en la mano, a veces desaparece por un fallo del juego. Si te pasa, coger una Death Machine te la devuelve.
 
 ### 10. El Shadowman
 
