@@ -41,6 +41,11 @@ assert.equal(first('BASTÓNES origins')?.split('#')[0], 'mapas/origins/');
 assert.equal(first('sophia')?.split('#')[0], 'mapas/gorod-krovi/');
 assert.equal(first('moon'), 'mapas/moon/');
 assert.equal(first('bebidas kino'), 'mapas/kino-der-toten/#bebidas-perks');
+// Los alias y las erratas dan lo mismo que el nombre correcto.
+for (const [query, name] of [['juggernaut', 'juggernog'], ['jugernog', 'juggernog'], ['ray gun mark 2', 'ray gun mark ii'], ['raygun mk2', 'ray gun mark ii'], ['PaP', 'pack-a-punch'], ['wonderfizz', 'wunderfizz'], ['ice staff', 'bastón de hielo'], ['eisendrahce', 'eisendrache']]) {
+  assert.ok(first(name), name);
+  assert.deepEqual(search(index, query), search(index, name), query);
+}
 assert.deepEqual(search(index, '  ¿?'), []);
 assert.deepEqual(search(index, 'xyzxyz'), []);
 assert.equal(pages.filter((p) => p.includes('mapas')).length, 14, 'deben existir 14 mapas');
